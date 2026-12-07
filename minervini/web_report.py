@@ -72,6 +72,23 @@ def save_buy_history(path: Path, history: dict[str, dict], as_of: str) -> None:
     path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 
 
+def _buy_signal(pct_from_pivot: float, status: str, actionable: bool) -> str:
+    """Classify how close the name is to a Minervini pivot buy."""
+    text = (status or "").lower()
+    if pct_from_pivot > 0.05:
+        return "extended"
+    if pct_from_pivot > 0:
+        if "volume is expanding" in text or "buy zone" in text:
+            return "breakout"
+        return "through"
+    if actionable and pct_from_pivot >= -0.08:
+        return "setup"
+    return "watch"
+
+
+_SIGNAL_RANK = {"breakout": 0, "through": 1, "setup": 2, "watch": 3, "extended": 4}
+
+
 def _buy_cards(reports: list[StockReport], history: dict[str, dict] | None = None) -> list[dict]:
     history = history or {}
     cards = []
@@ -81,6 +98,7 @@ def _buy_cards(reports: list[StockReport], history: dict[str, dict] | None = Non
         setup = report.setup
         prior = history.get(report.symbol.upper(), {})
         suggested_on = prior.get("first_suggested") or report.as_of
+        signal = _buy_signal(setup.pct_from_pivot, setup.status, setup.actionable)
         cards.append(
             {
                 "symbol": report.symbol,
@@ -94,6 +112,7 @@ def _buy_cards(reports: list[StockReport], history: dict[str, dict] | None = Non
                 "status": setup.status,
                 "volume": setup.volume_note,
                 "actionable": setup.actionable,
+                "signal": signal,
                 "trend": report.trend.summary(),
                 "rs_rank": report.trend.rs_rank,
                 "details": setup.details[:6],
@@ -101,7 +120,7 @@ def _buy_cards(reports: list[StockReport], history: dict[str, dict] | None = Non
                 "sentence": classify(report),
             }
         )
-    cards.sort(key=lambda item: (not item["actionable"], item["symbol"]))
+    cards.sort(key=lambda item: (_SIGNAL_RANK.get(item["signal"], 9), item["symbol"]))
     return cards
 
 
@@ -140,6 +159,8 @@ def build_payload(
     buys = _buy_cards(reports, history=history)
     sells = _sell_cards(reports)
     excluded = [r.symbol for r in reports if _is_excluded_buy(r)]
+    breakouts = sum(1 for b in buys if b["signal"] == "breakout")
+    setups = sum(1 for b in buys if b["signal"] == "setup")
     return {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "as_of": as_of,
@@ -147,6 +168,8 @@ def build_payload(
         "counts": {
             "symbols": len(reports),
             "buys": len(buys),
+            "breakouts": breakouts,
+            "setups": setups,
             "sells": len(sells),
             "excluded_buys": len(excluded),
         },
@@ -199,7 +222,7 @@ def render_html(payload: dict) -> str:
     .sub {{ color: var(--muted); font-size: 0.86rem; margin-top: 0.25rem; }}
     .stats {{
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 0.55rem;
       padding: 0.85rem 1rem 0;
     }}
@@ -207,11 +230,37 @@ def render_html(payload: dict) -> str:
       background: var(--panel);
       border: 1px solid var(--line);
       border-radius: 12px;
-      padding: 0.7rem 0.65rem;
+      padding: 0.7rem 0.45rem;
       text-align: center;
     }}
-    .stat b {{ display: block; font-size: 1.25rem; }}
-    .stat span {{ color: var(--muted); font-size: 0.75rem; }}
+    .stat b {{ display: block; font-size: 1.15rem; }}
+    .stat span {{ color: var(--muted); font-size: 0.7rem; }}
+    .filters {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      padding: 0 1rem 0.35rem;
+    }}
+    .filters button {{
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 0.35rem 0.7rem;
+      font-size: 0.78rem;
+    }}
+    .filters button.active {{
+      background: #1d3a2c;
+      border-color: #2f6b4d;
+      color: #d7ffe9;
+    }}
+    .section-label {{
+      color: var(--muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0.85rem 0 0.25rem;
+    }}
     nav {{
       display: flex;
       gap: 0.5rem;
@@ -262,6 +311,11 @@ def render_html(payload: dict) -> str:
     .chip.sell {{ background: color-mix(in srgb, var(--sell) 40%, var(--panel)); color: #ffd6d6; }}
     .chip.trim {{ background: color-mix(in srgb, var(--trim) 40%, var(--panel)); color: #ffe4b8; }}
     .chip.tighten {{ background: color-mix(in srgb, var(--tighten) 40%, var(--panel)); color: #d4ecff; }}
+    .chip.breakout {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
+    .chip.through {{ background: #3d5a2e; color: #e5ffcf; }}
+    .chip.setup {{ background: #2b3f55; color: #dcefff; }}
+    .chip.extended {{ background: #5a3a12; color: #ffe4b8; }}
+    .chip.watch {{ background: var(--chip); color: var(--muted); }}
     .chip.date {{
       background: #2b3f55;
       color: #dcefff;
@@ -289,6 +343,11 @@ def render_html(payload: dict) -> str:
     <button type="button" data-tab="sells">Sells</button>
     <button type="button" data-tab="about">About</button>
   </nav>
+  <div class="filters" id="buy-filters" hidden>
+    <button type="button" class="active" data-filter="breakout">Through pivot + vol</button>
+    <button type="button" data-filter="setup">Under pivot</button>
+    <button type="button" data-filter="all">All buys</button>
+  </div>
   <main>
     <section id="buys" class="active"></section>
     <section id="sells"></section>
@@ -318,9 +377,18 @@ def render_html(payload: dict) -> str:
       return `${{Number(parts[2])}} ${{month}} ${{parts[0]}}`;
     }}
 
+    const SIGNAL_LABEL = {{
+      breakout: 'breakout + vol',
+      through: 'through pivot',
+      setup: 'under pivot',
+      extended: 'extended',
+      watch: 'watch',
+    }};
+
     function buyCard(item) {{
       const details = (item.details || []).map(d => `<li>${{escapeHtml(d)}}</li>`).join('');
       const suggested = formatDate(item.suggested_on || item.as_of || '');
+      const signal = item.signal || (item.actionable ? 'setup' : 'watch');
       return `
         <article class="card">
           <div class="row">
@@ -331,9 +399,9 @@ def render_html(payload: dict) -> str:
             <div class="px">${{money(item.price)}}</div>
           </div>
           <div class="chips">
+            <span class="chip ${{signal}}">${{SIGNAL_LABEL[signal] || signal}}</span>
             <span class="chip buy">${{escapeHtml(item.primary)}}</span>
             <span class="chip">${{escapeHtml(item.footprint || '')}}</span>
-            <span class="chip">${{item.actionable ? 'pivot ready' : 'watch'}}</span>
           </div>
           <div class="meta">Pivot ${{money(item.pivot)}} · ${{pct(item.pct_from_pivot)}} · ${{escapeHtml(item.trend)}}</div>
           <div class="meta">${{escapeHtml(item.status || '')}}</div>
@@ -341,6 +409,48 @@ def render_html(payload: dict) -> str:
           ${{item.fundamentals ? `<div class="meta">${{escapeHtml(item.fundamentals)}}</div>` : ''}}
           ${{details ? `<ul class="details">${{details}}</ul>` : ''}}
         </article>`;
+    }}
+
+    function matchesBuyFilter(item, filter) {{
+      const signal = item.signal || (item.actionable ? 'setup' : 'watch');
+      if (filter === 'all') return true;
+      if (filter === 'breakout') return signal === 'breakout' || signal === 'through';
+      if (filter === 'setup') return signal === 'setup';
+      return signal === filter;
+    }}
+
+    function renderBuys(filter) {{
+      const buys = document.getElementById('buys');
+      const items = (DATA.buys || []).filter(item => matchesBuyFilter(item, filter));
+      if (!items.length) {{
+        const empty = filter === 'breakout'
+          ? 'No names through the pivot with volume today. Check Under pivot for setups waiting on the break.'
+          : 'No buy setups in this filter today.';
+        buys.innerHTML = `<div class="empty">${{empty}}</div>`;
+        return;
+      }}
+      const breakouts = items.filter(i => (i.signal || '') === 'breakout' || (i.signal || '') === 'through');
+      const setups = items.filter(i => (i.signal || '') === 'setup');
+      const other = items.filter(i => !['breakout', 'through', 'setup'].includes(i.signal || ''));
+      let html = '';
+      if (filter === 'all' || filter === 'breakout') {{
+        if (breakouts.length) {{
+          html += `<div class="section-label">Through the pivot</div>`;
+          html += breakouts.map(buyCard).join('');
+        }}
+      }}
+      if (filter === 'all' || filter === 'setup') {{
+        if (setups.length) {{
+          html += `<div class="section-label">Under the pivot (waiting on break)</div>`;
+          html += setups.map(buyCard).join('');
+        }}
+      }}
+      if (filter === 'all' && other.length) {{
+        html += `<div class="section-label">Extended / watch</div>`;
+        html += other.map(buyCard).join('');
+      }}
+      if (!html) html = items.map(buyCard).join('');
+      buys.innerHTML = html;
     }}
 
     function sellCard(item) {{
@@ -374,15 +484,26 @@ def render_html(payload: dict) -> str:
     document.getElementById('subtitle').textContent =
       `As of ${{DATA.as_of || '—'}} · updated ${{DATA.generated_at || ''}}`;
 
+    const counts = DATA.counts || {{}};
     document.getElementById('stats').innerHTML = `
-      <div class="stat"><b>${{DATA.counts.buys}}</b><span>Buys</span></div>
-      <div class="stat"><b>${{DATA.counts.sells}}</b><span>Sells</span></div>
-      <div class="stat"><b>${{DATA.counts.symbols}}</b><span>Scanned</span></div>`;
+      <div class="stat"><b>${{counts.breakouts || 0}}</b><span>Breakouts</span></div>
+      <div class="stat"><b>${{counts.setups || 0}}</b><span>Under pivot</span></div>
+      <div class="stat"><b>${{counts.sells || 0}}</b><span>Sells</span></div>
+      <div class="stat"><b>${{counts.symbols || 0}}</b><span>Scanned</span></div>`;
 
-    const buys = document.getElementById('buys');
-    buys.innerHTML = DATA.buys.length
-      ? DATA.buys.map(buyCard).join('')
-      : '<div class="empty">No buy setups today.</div>';
+    const buyFilters = document.getElementById('buy-filters');
+    let buyFilter = 'breakout';
+    buyFilters.hidden = false;
+    renderBuys(buyFilter);
+
+    buyFilters.querySelectorAll('button').forEach(btn => {{
+      btn.addEventListener('click', () => {{
+        buyFilters.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        buyFilter = btn.dataset.filter;
+        renderBuys(buyFilter);
+      }});
+    }});
 
     const sells = document.getElementById('sells');
     sells.innerHTML = DATA.sells.length
@@ -393,9 +514,10 @@ def render_html(payload: dict) -> str:
       <article class="card">
         <div class="meta">${{escapeHtml(DATA.note || '')}}</div>
         <div class="meta" style="margin-top:0.7rem">
-          Buy setups need Stage 2 + a finished pattern. Sell setups cover climax tops,
-          failed breakouts, 50-day breaks, fresh Stage 3/4 damage, trailing give-backs,
-          and late-stage bases.
+          <b>Breakout + vol</b> means price cleared the pivot with expanding volume — that is the Minervini buy zone.
+          <b>Under pivot</b> means the pattern is ready; wait for the break.
+          Sell setups cover climax tops, failed breakouts, 50-day breaks, fresh Stage 3/4 damage,
+          trailing give-backs, and late-stage bases.
         </div>
         <div class="meta">Runs automatically on trading days after the NSE close. Open this page on your phone anytime.</div>
       </article>`;
@@ -406,6 +528,7 @@ def render_html(payload: dict) -> str:
         document.querySelectorAll('main section').forEach(s => s.classList.remove('active'));
         btn.classList.add('active');
         document.getElementById(btn.dataset.tab).classList.add('active');
+        buyFilters.hidden = btn.dataset.tab !== 'buys';
       }});
     }});
   </script>

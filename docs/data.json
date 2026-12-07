@@ -6,9 +6,34 @@
     "symbols": 496,
     "buys": 19,
     "sells": 83,
-    "excluded_buys": 3
+    "excluded_buys": 3,
+    "breakouts": 1,
+    "setups": 9
   },
   "buys": [
+    {
+      "symbol": "NEULANDLAB",
+      "price": 22220.0,
+      "as_of": "2026-12-07",
+      "primary": "VCP",
+      "footprint": "12W 21/6 3T",
+      "pivot": 21720.0,
+      "pct_from_pivot": 0.023020257826887658,
+      "status": "Buy zone. Price is 2.3% through the pivot and volume is expanding.",
+      "volume": "pivot-area volume is 0.95x the 50-day average, with a session down to 0.48x; the latest bar expanded to 1.79x",
+      "actionable": true,
+      "trend": "Trend Template PASS (8/8)",
+      "rs_rank": 85,
+      "details": [
+        "Base count: base 2 (forming, early).",
+        "Classic VCP, 3 contractions (21% \u2192 8% \u2192 6%). Each pullback is smaller than the one before it.",
+        "Stop 20480.00 is 5.7% under the pivot."
+      ],
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales -13%.",
+      "sentence": "NEULANDLAB was identified under VCP. Stage 2 Trend Template passed.",
+      "suggested_on": "2026-12-07",
+      "signal": "breakout"
+    },
     {
       "symbol": "ABCAPITAL",
       "price": 414.0,
@@ -29,7 +54,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +50%.",
       "sentence": "ABCAPITAL was identified under Cup with Handle. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "setup"
     },
     {
       "symbol": "BAJFINANCE",
@@ -51,7 +77,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +23%.",
       "sentence": "BAJFINANCE was identified under VCP. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "setup"
     },
     {
       "symbol": "CPPLUS",
@@ -73,7 +100,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +90%.",
       "sentence": "CPPLUS was identified under VCP. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "setup"
     },
     {
       "symbol": "DIVISLAB",
@@ -95,7 +123,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +53%.",
       "sentence": "DIVISLAB was identified under Flat Base. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "setup"
     },
     {
       "symbol": "ENGINERSIN",
@@ -118,29 +147,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales -11%.",
       "sentence": "ENGINERSIN was identified under VCP. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
-    },
-    {
-      "symbol": "NEULANDLAB",
-      "price": 22220.0,
-      "as_of": "2026-12-07",
-      "primary": "VCP",
-      "footprint": "12W 21/6 3T",
-      "pivot": 21720.0,
-      "pct_from_pivot": 0.023020257826887658,
-      "status": "Buy zone. Price is 2.3% through the pivot and volume is expanding.",
-      "volume": "pivot-area volume is 0.95x the 50-day average, with a session down to 0.48x; the latest bar expanded to 1.79x",
-      "actionable": true,
-      "trend": "Trend Template PASS (8/8)",
-      "rs_rank": 85,
-      "details": [
-        "Base count: base 2 (forming, early).",
-        "Classic VCP, 3 contractions (21% \u2192 8% \u2192 6%). Each pullback is smaller than the one before it.",
-        "Stop 20480.00 is 5.7% under the pivot."
-      ],
-      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales -13%.",
-      "sentence": "NEULANDLAB was identified under VCP. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "setup"
     },
     {
       "symbol": "PERSISTENT",
@@ -162,7 +170,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +40%.",
       "sentence": "PERSISTENT was identified under Cup with Handle. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "setup"
     },
     {
       "symbol": "PPLPHARMA",
@@ -184,7 +193,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +35%.",
       "sentence": "PPLPHARMA was identified under Flat Base. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "setup"
     },
     {
       "symbol": "PWL",
@@ -206,7 +216,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +18%.",
       "sentence": "PWL was identified under VCP. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "setup"
     },
     {
       "symbol": "RBLBANK",
@@ -229,51 +240,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +26%.",
       "sentence": "RBLBANK was identified under VCP. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
-    },
-    {
-      "symbol": "AEGISLOG",
-      "price": 1408.6,
-      "as_of": "2026-12-07",
-      "primary": "VCP",
-      "footprint": "9W 28/10 2T",
-      "pivot": 1269.0,
-      "pct_from_pivot": 0.11000788022064611,
-      "status": "Extended 11.0% past the pivot. He buys close to the pivot, not after a chase.",
-      "volume": "pivot-area volume is 0.95x the 50-day average, with a session down to 0.27x",
-      "actionable": false,
-      "trend": "Trend Template PASS (8/8)",
-      "rs_rank": 96,
-      "details": [
-        "Base count: base 2 (forming, early).",
-        "Classic VCP, 2 contractions (28% \u2192 10%). Each pullback is smaller than the one before it.",
-        "Stop 1140.00 is 10.2% under the pivot, wider than the 7\u20138% maximum loss he sizes for at the entry."
-      ],
-      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales -4%.",
-      "sentence": "AEGISLOG was identified under VCP. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
-    },
-    {
-      "symbol": "GLAXO",
-      "price": 2985.1,
-      "as_of": "2026-12-07",
-      "primary": "VCP",
-      "footprint": "14W 24/6 2T",
-      "pivot": 2770.0,
-      "pct_from_pivot": 0.07765342960288812,
-      "status": "Extended 7.8% past the pivot. He buys close to the pivot, not after a chase.",
-      "volume": "pivot-area volume is 0.77x the 50-day average, with a session down to 0.43x",
-      "actionable": false,
-      "trend": "Trend Template PASS (8/8)",
-      "rs_rank": 75,
-      "details": [
-        "Base count: base 1 (forming, early).",
-        "Classic VCP, 2 contractions (24% \u2192 6%). Each pullback is smaller than the one before it.",
-        "Stop 2595.90 is 6.3% under the pivot."
-      ],
-      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +47%.",
-      "sentence": "GLAXO was identified under VCP. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "setup"
     },
     {
       "symbol": "INOXINDIA",
@@ -295,7 +263,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +34%.",
       "sentence": "INOXINDIA was identified under Flat Base. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "watch"
     },
     {
       "symbol": "KALYANKJIL",
@@ -317,7 +286,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +31%.",
       "sentence": "KALYANKJIL was identified under 3-C. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "watch"
     },
     {
       "symbol": "KPRMILL",
@@ -339,7 +309,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +11%.",
       "sentence": "KPRMILL was identified under 3-C. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "watch"
     },
     {
       "symbol": "LENSKART",
@@ -361,7 +332,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +36%.",
       "sentence": "LENSKART was identified under 3-C. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "watch"
     },
     {
       "symbol": "MEDANTA",
@@ -383,7 +355,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +34%.",
       "sentence": "MEDANTA was identified under Flat Base. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "watch"
     },
     {
       "symbol": "PNB",
@@ -405,7 +378,54 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales -5%.",
       "sentence": "PNB was identified under Flat Base. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "watch"
+    },
+    {
+      "symbol": "AEGISLOG",
+      "price": 1408.6,
+      "as_of": "2026-12-07",
+      "primary": "VCP",
+      "footprint": "9W 28/10 2T",
+      "pivot": 1269.0,
+      "pct_from_pivot": 0.11000788022064611,
+      "status": "Extended 11.0% past the pivot. He buys close to the pivot, not after a chase.",
+      "volume": "pivot-area volume is 0.95x the 50-day average, with a session down to 0.27x",
+      "actionable": false,
+      "trend": "Trend Template PASS (8/8)",
+      "rs_rank": 96,
+      "details": [
+        "Base count: base 2 (forming, early).",
+        "Classic VCP, 2 contractions (28% \u2192 10%). Each pullback is smaller than the one before it.",
+        "Stop 1140.00 is 10.2% under the pivot, wider than the 7\u20138% maximum loss he sizes for at the entry."
+      ],
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales -4%.",
+      "sentence": "AEGISLOG was identified under VCP. Stage 2 Trend Template passed.",
+      "suggested_on": "2026-12-07",
+      "signal": "extended"
+    },
+    {
+      "symbol": "GLAXO",
+      "price": 2985.1,
+      "as_of": "2026-12-07",
+      "primary": "VCP",
+      "footprint": "14W 24/6 2T",
+      "pivot": 2770.0,
+      "pct_from_pivot": 0.07765342960288812,
+      "status": "Extended 7.8% past the pivot. He buys close to the pivot, not after a chase.",
+      "volume": "pivot-area volume is 0.77x the 50-day average, with a session down to 0.43x",
+      "actionable": false,
+      "trend": "Trend Template PASS (8/8)",
+      "rs_rank": 75,
+      "details": [
+        "Base count: base 1 (forming, early).",
+        "Classic VCP, 2 contractions (24% \u2192 6%). Each pullback is smaller than the one before it.",
+        "Stop 2595.90 is 6.3% under the pivot."
+      ],
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +47%.",
+      "sentence": "GLAXO was identified under VCP. Stage 2 Trend Template passed.",
+      "suggested_on": "2026-12-07",
+      "signal": "extended"
     },
     {
       "symbol": "SYRMA",
@@ -429,7 +449,8 @@
       ],
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +73%.",
       "sentence": "SYRMA was identified under 3-C, VCP. Stage 2 Trend Template passed.",
-      "suggested_on": "2026-12-07"
+      "suggested_on": "2026-12-07",
+      "signal": "extended"
     }
   ],
   "sells": [
