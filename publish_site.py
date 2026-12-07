@@ -34,7 +34,7 @@ def _frames_for_rsi(symbols: list[str], source: str):
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Publish Minervini + RSI scanner site")
-    parser.add_argument("--file", default="nifty500.txt")
+    parser.add_argument("--file", default="nifty1000.txt")
     parser.add_argument("--source", choices=("yahoo", "angel"), default="angel")
     parser.add_argument("--out", default="site")
     parser.add_argument("--csv", default="site/latest.csv")
@@ -56,8 +56,9 @@ def main() -> int:
             with_fundamentals=not args.no_fundamentals,
             source=args.source,
         )
+        universe = Path(args.file).stem.replace("_", " ").replace("-", " ")
         note = (
-            f"Nifty 500 · prices from {'Angel One' if args.source == 'angel' else 'Yahoo'} · "
+            f"{universe} · prices from {'Angel One' if args.source == 'angel' else 'Yahoo'} · "
             f"{len(reports)} symbols with data. Educational scan only."
         )
         html_path = write_site(
@@ -84,8 +85,9 @@ def main() -> int:
         with_fundamentals=not args.no_fundamentals,
         source="angel" if args.source == "angel" else "yahoo",
     )
+    universe = Path(args.file).stem.replace("_", " ").replace("-", " ")
     rsi_note = (
-        f"Nifty 500 · separate lists: daily RSI < 30, weekly RSI < 35 · "
+        f"{universe} · separate lists: daily RSI < 30, weekly RSI < 35 · "
         f"SEPA earnings/sales from NSE filings · {len(frames)} symbols with data. "
         "Educational scan only."
     )

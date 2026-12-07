@@ -50,7 +50,7 @@ jobs:
           ANGEL_PIN: ${{ secrets.ANGEL_PIN }}
           ANGEL_TOTP_SECRET: ${{ secrets.ANGEL_TOTP_SECRET }}
         run: |
-          python publish_site.py --file nifty500.txt --source angel --out docs --csv docs/latest.csv
+          python publish_site.py --file nifty1000.txt --source angel --out docs --csv docs/latest.csv
 
       - name: Verify site artifacts exist
         run: |

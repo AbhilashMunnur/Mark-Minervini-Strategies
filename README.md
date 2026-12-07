@@ -1,6 +1,6 @@
 # Mark Minervini Strategies Scanner
 
-Educational scanner for published Minervini **buy** and **sell** setups on Nifty 500 (Angel One daily candles) and US lists (Yahoo).
+Educational scanner for published Minervini **buy** and **sell** setups on Nifty 1000 (Angel One daily candles; includes mid/small/micro caps) and US lists (Yahoo). Also includes a separate RSI oversold page.
 
 Not investment advice.
 
@@ -10,8 +10,8 @@ Not investment advice.
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python scan.py --file nifty500.txt --source angel --only-setups
-python publish_site.py --file nifty500.txt --source angel
+python scan.py --file nifty1000.txt --source angel --only-setups
+python publish_site.py --file nifty1000.txt --source angel
 ```
 
 Angel login can come from:
@@ -24,7 +24,7 @@ Required keys: `ANGEL_API_KEY`, `ANGEL_CLIENT_CODE`, `ANGEL_PIN`, `ANGEL_TOTP_SE
 
 ## Mobile web page (GitHub Pages)
 
-A GitHub Action runs **Mon–Fri at 3:45 pm IST**, scans Nifty 500, and publishes a phone-friendly page.
+A GitHub Action runs **Mon–Fri at 3:45 pm IST**, scans Nifty 1000, and publishes a phone-friendly page.
 
 1. Add the four Angel secrets in the repo settings.
 2. Enable **Settings → Pages → Deploy from a branch → `main` / `docs`**.
