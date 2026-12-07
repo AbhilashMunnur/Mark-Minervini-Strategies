@@ -6,6 +6,9 @@ least 20 to 25 percent year-over-year earnings increases; the real leaders
 often do 30 to 40 percent or much more, and the growth should be accelerating.
 Sales should show the same strong, accelerating character. A power play is the
 one setup he will take without that fundamental proof.
+
+India names use NSE Integrated Filing XBRL (as-filed quarterly EPS and sales).
+US and fallback names use Yahoo Finance.
 """
 
 from __future__ import annotations
@@ -22,6 +25,12 @@ class Fundamentals:
     sales_growth: float | None = None
     accelerating: bool | None = None
     leadership: bool = False
+    source: str = ""
+
+
+def _india_symbol(symbol: str) -> bool:
+    upper = symbol.upper()
+    return upper.endswith(".NS") or upper.endswith(".BO")
 
 
 def _row(frame: pd.DataFrame, names: tuple[str, ...]) -> pd.Series | None:
@@ -85,18 +94,18 @@ def _from_info(symbol: str) -> tuple[float | None, float | None]:
     return earnings, sales
 
 
-def load_fundamentals(symbol: str) -> Fundamentals:
-    earnings = sales = prior = None
-    try:
-        earnings, sales, prior = _from_statements(symbol)
-    except Exception:
-        earnings = sales = prior = None
-    if earnings is None and sales is None:
-        try:
-            earnings, sales = _from_info(symbol)
-        except Exception:
-            return Fundamentals("Fundamentals unavailable from the data feed.")
+def _from_nse(symbol: str) -> tuple[float | None, float | None, float | None]:
+    from minervini.nse_fundamentals import from_nse
 
+    return from_nse(symbol)
+
+
+def _build(
+    earnings: float | None,
+    sales: float | None,
+    prior: float | None,
+    source: str,
+) -> Fundamentals:
     accelerating = None
     if earnings is not None and prior is not None:
         accelerating = earnings > prior + 0.05
@@ -120,6 +129,8 @@ def load_fundamentals(symbol: str) -> Fundamentals:
         parts.append("earnings are accelerating")
     elif accelerating is False:
         parts.append("earnings are not accelerating")
+    if source:
+        parts.append(f"source {source}")
 
     if leadership and accelerating:
         tone = "SEPA leadership: strong and accelerating, with sales confirming."
@@ -127,6 +138,13 @@ def load_fundamentals(symbol: str) -> Fundamentals:
         tone = "SEPA leadership: earnings and sales both clear the 25% / 20% floor."
     elif earnings is not None and earnings >= 0.25 and (sales is None or sales < 0.20):
         tone = "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings."
+    elif (
+        sales is not None
+        and sales >= 0.20
+        and (earnings is None or earnings < 0.20)
+        and (earnings is None or earnings >= 0)
+    ):
+        tone = "Sales look strong, but earnings are not yet showing the SEPA leadership profile."
     elif earnings is not None and earnings >= 0.20:
         tone = "Earnings clear the 20% area many growth managers use as a minimum. Not a full leadership profile."
     elif earnings is not None and earnings < 0:
@@ -139,4 +157,40 @@ def load_fundamentals(symbol: str) -> Fundamentals:
         sales_growth=sales,
         accelerating=accelerating,
         leadership=bool(leadership),
+        source=source,
     )
+
+
+def load_fundamentals(symbol: str) -> Fundamentals:
+    earnings = sales = prior = None
+    source = ""
+
+    if _india_symbol(symbol):
+        try:
+            earnings, sales, prior = _from_nse(symbol)
+            if earnings is not None or sales is not None:
+                source = "NSE filings"
+        except Exception:
+            earnings = sales = prior = None
+
+    if earnings is None and sales is None:
+        try:
+            earnings, sales, prior = _from_statements(symbol)
+            if earnings is not None or sales is not None:
+                source = "Yahoo"
+        except Exception:
+            earnings = sales = prior = None
+
+    if earnings is None and sales is None:
+        try:
+            earnings, sales = _from_info(symbol)
+            prior = None
+            if earnings is not None or sales is not None:
+                source = "Yahoo"
+        except Exception:
+            return Fundamentals("Fundamentals unavailable from the data feed.")
+
+    if earnings is None and sales is None:
+        return Fundamentals("Fundamentals unavailable from the data feed.")
+
+    return _build(earnings, sales, prior, source)

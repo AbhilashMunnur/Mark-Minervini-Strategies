@@ -516,6 +516,8 @@ def render_html(payload: dict) -> str:
         <div class="meta" style="margin-top:0.7rem">
           <b>Breakout + vol</b> means price cleared the pivot with expanding volume — that is the Minervini buy zone.
           <b>Under pivot</b> means the pattern is ready; wait for the break.
+          India fundamentals use NSE Integrated Filing XBRL for quarterly earnings and sales YoY
+          (SEPA looks for roughly 25%+ earnings with 20%+ sales confirming).
           Sell setups cover climax tops, failed breakouts, 50-day breaks, fresh Stage 3/4 damage,
           trailing give-backs, and late-stage bases.
         </div>
