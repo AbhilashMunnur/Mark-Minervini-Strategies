@@ -43,11 +43,18 @@ def main() -> int:
         f"Nifty 500 · prices from {'Angel One' if args.source == 'angel' else 'Yahoo'} · "
         f"{len(reports)} symbols with data. Educational scan only."
     )
-    html_path = write_site(reports, note, args.out)
+    out = Path(args.out)
+    html_path = write_site(
+        reports,
+        note,
+        out,
+        history_path=out / "buy_history.json",
+    )
     Path(args.csv).parent.mkdir(parents=True, exist_ok=True)
     write_csv(args.csv, reports)
     print(f"Wrote {html_path}")
     print(f"Wrote {args.csv}")
+    print(f"Wrote {out / 'buy_history.json'}")
     return 0
 
 

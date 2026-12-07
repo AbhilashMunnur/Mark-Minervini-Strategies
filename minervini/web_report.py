@@ -18,17 +18,75 @@ def _money(value: float) -> str:
     return f"₹{value:,.2f}"
 
 
-def _buy_cards(reports: list[StockReport]) -> list[dict]:
+def load_buy_history(path: Path) -> dict[str, dict]:
+    if not path.exists():
+        return {}
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return {}
+    if isinstance(raw, dict) and isinstance(raw.get("buys"), dict):
+        raw = raw["buys"]
+    history: dict[str, dict] = {}
+    if not isinstance(raw, dict):
+        return history
+    for symbol, value in raw.items():
+        key = str(symbol).upper()
+        if isinstance(value, str):
+            history[key] = {"first_suggested": value, "last_suggested": value}
+        elif isinstance(value, dict) and value.get("first_suggested"):
+            history[key] = {
+                "first_suggested": str(value["first_suggested"]),
+                "last_suggested": str(value.get("last_suggested") or value["first_suggested"]),
+            }
+    return history
+
+
+def update_buy_history(
+    history: dict[str, dict],
+    buy_symbols: list[str],
+    as_of: str,
+) -> dict[str, dict]:
+    updated = {key: dict(value) for key, value in history.items()}
+    for symbol in buy_symbols:
+        key = symbol.upper()
+        if key in updated and updated[key].get("first_suggested"):
+            updated[key]["last_suggested"] = as_of
+        else:
+            updated[key] = {"first_suggested": as_of, "last_suggested": as_of}
+    return updated
+
+
+def save_buy_history(path: Path, history: dict[str, dict], as_of: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "updated_as_of": as_of,
+        "buys": {
+            symbol: {
+                "first_suggested": meta["first_suggested"],
+                "last_suggested": meta.get("last_suggested", meta["first_suggested"]),
+            }
+            for symbol, meta in sorted(history.items())
+        },
+    }
+    path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+
+
+def _buy_cards(reports: list[StockReport], history: dict[str, dict] | None = None) -> list[dict]:
+    history = history or {}
     cards = []
     for report in reports:
         if not _is_buy(report) or report.setup is None:
             continue
         setup = report.setup
+        prior = history.get(report.symbol.upper(), {})
+        suggested_on = prior.get("first_suggested") or report.as_of
         cards.append(
             {
                 "symbol": report.symbol,
                 "price": report.price,
                 "as_of": report.as_of,
+                "suggested_on": suggested_on,
                 "primary": setup.primary,
                 "footprint": setup.footprint,
                 "pivot": setup.pivot,
@@ -72,11 +130,16 @@ def _sell_cards(reports: list[StockReport]) -> list[dict]:
     return cards
 
 
-def build_payload(reports: list[StockReport], note: str) -> dict:
-    buys = _buy_cards(reports)
+def build_payload(
+    reports: list[StockReport],
+    note: str,
+    history: dict[str, dict] | None = None,
+) -> dict:
+    as_of = max((r.as_of for r in reports), default="")
+    history = history or {}
+    buys = _buy_cards(reports, history=history)
     sells = _sell_cards(reports)
     excluded = [r.symbol for r in reports if _is_excluded_buy(r)]
-    as_of = max((r.as_of for r in reports), default="")
     return {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "as_of": as_of,
@@ -241,10 +304,14 @@ def render_html(payload: dict) -> str:
 
     function buyCard(item) {{
       const details = (item.details || []).map(d => `<li>${{escapeHtml(d)}}</li>`).join('');
+      const suggested = item.suggested_on || item.as_of || '';
       return `
         <article class="card">
           <div class="row">
-            <div class="sym">${{escapeHtml(item.symbol)}}</div>
+            <div>
+              <div class="sym">${{escapeHtml(item.symbol)}}</div>
+              <div class="meta">Suggested ${{escapeHtml(suggested)}}</div>
+            </div>
             <div class="px">${{money(item.price)}}</div>
           </div>
           <div class="chips">
@@ -331,10 +398,21 @@ def render_html(payload: dict) -> str:
 """
 
 
-def write_site(reports: list[StockReport], note: str, out_dir: str | Path) -> Path:
+def write_site(
+    reports: list[StockReport],
+    note: str,
+    out_dir: str | Path,
+    history_path: str | Path | None = None,
+) -> Path:
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    payload = build_payload(reports, note)
+    hist_file = Path(history_path) if history_path else out / "buy_history.json"
+    as_of = max((r.as_of for r in reports), default="")
+    history = load_buy_history(hist_file)
+    current_buys = [r.symbol for r in reports if _is_buy(r)]
+    history = update_buy_history(history, current_buys, as_of or datetime.now().date().isoformat())
+    payload = build_payload(reports, note, history=history)
+    save_buy_history(hist_file, history, as_of or datetime.now().date().isoformat())
     (out / "data.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
     (out / "index.html").write_text(render_html(payload), encoding="utf-8")
     return out / "index.html"
