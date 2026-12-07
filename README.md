@@ -27,8 +27,10 @@ Required keys: `ANGEL_API_KEY`, `ANGEL_CLIENT_CODE`, `ANGEL_PIN`, `ANGEL_TOTP_SE
 A GitHub Action runs **Mon–Fri at 3:45 pm IST**, scans Nifty 500, and publishes a phone-friendly page.
 
 1. Add the four Angel secrets in the repo settings.
-2. Enable **Settings → Pages → Source: GitHub Actions**.
+2. Enable **Settings → Pages → Deploy from a branch → `main` / `docs`**.
 3. Open the Pages URL on your phone (add to Home Screen).
 4. Optional: **Actions → Daily Minervini scan → Run workflow** for a manual refresh.
+
+The Action writes `docs/index.html`, `docs/data.json`, and `docs/latest.csv`, then commits them to `main`. That is enough for branch-based Pages; no `pages:write` deploy step is required.
 
 Candle history is cached between runs so Angel rate limits are less painful.

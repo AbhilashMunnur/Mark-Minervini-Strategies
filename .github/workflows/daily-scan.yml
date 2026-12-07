@@ -6,6 +6,9 @@ on:
     - cron: "15 10 * * 1-5"
   workflow_dispatch:
 
+# Pages is configured as legacy source: branch main, folder /docs.
+# Publishing is a normal git push into docs/, so contents:write is enough.
+# pages:write is only required for actions/deploy-pages artifact deploys.
 permissions:
   contents: write
 
@@ -49,15 +52,32 @@ jobs:
         run: |
           python publish_site.py --file nifty500.txt --source angel --out docs --csv docs/latest.csv
 
-      - name: Publish docs to GitHub Pages branch folder
+      - name: Verify site artifacts exist
+        run: |
+          missing=0
+          for path in docs/index.html docs/data.json docs/latest.csv; do
+            if [ ! -s "$path" ]; then
+              echo "::error::Missing or empty publish artifact: $path"
+              missing=1
+            else
+              echo "ok $path ($(wc -c < "$path") bytes)"
+            fi
+          done
+          if [ "$missing" -ne 0 ]; then
+            echo "publish_site.py did not produce the required docs/ files"
+            exit 1
+          fi
+
+      - name: Publish docs to GitHub Pages folder
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # publish_site.py writes index.html, data.json, and latest.csv under docs/
+          # Force-add all generated docs artifacts (index.html, data.json, latest.csv).
           git add -f docs/index.html docs/data.json docs/latest.csv
           if git diff --cached --quiet; then
-            echo "No site changes to publish"
+            echo "Site artifacts unchanged from the last publish; nothing new to commit."
             exit 0
           fi
           git commit -m "Publish scanner site $(date -u +%Y-%m-%d)"
           git push
+          echo "Published to main:/docs (GitHub Pages source)."
