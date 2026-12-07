@@ -7,4 +7,7 @@ _extract/
 .env
 logs/
 site/
+# docs/ is published to GitHub Pages; keep generated CSV out of git locally if present
+docs/latest.csv
+docs/data.json
 .DS_Store
