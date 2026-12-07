@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#0f1419" />
   <title>Minervini Scanner</title>
+  <meta http-equiv="Cache-Control" content="no-cache" />
   <style>
     :root {
       --bg: #0f1419;
@@ -88,6 +89,7 @@
       align-items: baseline;
     }
     .sym { font-size: 1.08rem; font-weight: 700; letter-spacing: 0.02em; }
+    .sym-wrap { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
     .px { color: var(--muted); font-variant-numeric: tabular-nums; }
     .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0; }
     .chip {
@@ -101,6 +103,12 @@
     .chip.sell { background: color-mix(in srgb, var(--sell) 40%, var(--panel)); color: #ffd6d6; }
     .chip.trim { background: color-mix(in srgb, var(--trim) 40%, var(--panel)); color: #ffe4b8; }
     .chip.tighten { background: color-mix(in srgb, var(--tighten) 40%, var(--panel)); color: #d4ecff; }
+    .chip.date {
+      background: #2b3f55;
+      color: #dcefff;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
     .meta { color: var(--muted); font-size: 0.86rem; margin: 0.2rem 0; }
     .details { margin: 0.55rem 0 0; padding-left: 1.05rem; color: var(--muted); font-size: 0.84rem; }
     .empty { color: var(--muted); padding: 1.2rem 0.2rem; }
@@ -142,15 +150,24 @@
       return (n >= 0 ? '+' : '') + n.toFixed(1) + '%';
     }
 
+    function formatDate(value) {
+      if (!value) return '';
+      const parts = String(value).slice(0, 10).split('-');
+      if (parts.length !== 3) return String(value);
+      const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+      const month = months[Number(parts[1]) - 1] || parts[1];
+      return `${Number(parts[2])} ${month} ${parts[0]}`;
+    }
+
     function buyCard(item) {
       const details = (item.details || []).map(d => `<li>${escapeHtml(d)}</li>`).join('');
-      const suggested = item.suggested_on || item.as_of || '';
+      const suggested = formatDate(item.suggested_on || item.as_of || '');
       return `
         <article class="card">
           <div class="row">
-            <div>
+            <div class="sym-wrap">
               <div class="sym">${escapeHtml(item.symbol)}</div>
-              <div class="meta">Suggested ${escapeHtml(suggested)}</div>
+              <span class="chip date">Buy since ${escapeHtml(suggested)}</span>
             </div>
             <div class="px">${money(item.price)}</div>
           </div>
