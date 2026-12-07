@@ -8,12 +8,14 @@ from pathlib import Path
 
 from minervini.rsi import DAILY_THRESHOLD, WEEKLY_THRESHOLD
 from minervini.rsi_scan import RsiReport
+from minervini.taxonomy import classify_symbol
 
 
 def _cards(reports: list[RsiReport]) -> list[dict]:
     cards = []
     for report in reports:
         fund = report.fundamentals
+        tags = classify_symbol(report.symbol)
         cards.append(
             {
                 "symbol": report.symbol,
@@ -24,6 +26,8 @@ def _cards(reports: list[RsiReport]) -> list[dict]:
                 "daily_oversold": report.rsi.daily_oversold,
                 "weekly_oversold": report.rsi.weekly_oversold,
                 "status": report.rsi.status,
+                "sector": tags["sector"],
+                "cap": tags["cap"],
                 "trend": report.trend.summary(),
                 "trend_passed": report.trend.passed,
                 "rs_rank": report.trend.rs_rank,
@@ -201,6 +205,12 @@ def render_html(payload: dict) -> str:
     .chip.eps.na, .chip.sales.na {{ background: var(--chip); color: var(--muted); }}
     .chip.sepa-pass {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
     .chip.sepa-fail {{ background: #5a3a12; color: #ffe4b8; font-weight: 700; }}
+    .chip.sector {{ background: #2b3f55; color: #dcefff; font-weight: 600; }}
+    .chip.cap-large {{ background: #245b8a; color: #d4ecff; font-weight: 700; }}
+    .chip.cap-mid {{ background: #3d5a2e; color: #e5ffcf; font-weight: 700; }}
+    .chip.cap-small {{ background: #5a3a12; color: #ffe4b8; font-weight: 700; }}
+    .chip.cap-micro {{ background: #4a2f55; color: #f0d9ff; font-weight: 700; }}
+    .chip.cap-other {{ background: var(--chip); color: var(--muted); font-weight: 600; }}
     .fund-box {{
       margin-top: 0.55rem;
       padding: 0.55rem 0.65rem;
@@ -274,6 +284,23 @@ def render_html(payload: dict) -> str:
       return `<span class="chip ${{kind}} ${{cls}}">${{label}} ${{pct(n)}}</span>`;
     }}
 
+    function capClass(cap) {{
+      const value = String(cap || '').toLowerCase();
+      if (value.includes('large')) return 'cap-large';
+      if (value.includes('mid')) return 'cap-mid';
+      if (value.includes('small')) return 'cap-small';
+      if (value.includes('micro')) return 'cap-micro';
+      return 'cap-other';
+    }}
+
+    function categoryChips(item) {{
+      const sector = item.sector ? `<span class="chip sector">${{escapeHtml(item.sector)}}</span>` : '';
+      const cap = item.cap
+        ? `<span class="chip ${{capClass(item.cap)}}">${{escapeHtml(item.cap)}}</span>`
+        : '';
+      return sector + cap;
+    }}
+
     function fundBlock(item) {{
       const hasAny = item.fundamentals || item.earnings_growth != null || item.sales_growth != null;
       if (!hasAny) return '';
@@ -310,6 +337,7 @@ def render_html(payload: dict) -> str:
             <div class="px">${{money(item.price)}}</div>
           </div>
           <div class="chips">
+            ${{categoryChips(item)}}
             ${{badge}}
             <span class="chip rsi ${{dailyHot ? '' : 'muted'}}">Daily RSI ${{Number(item.rsi_daily).toFixed(1)}}</span>
             <span class="chip rsi ${{weeklyHot ? '' : 'muted'}}">Weekly RSI ${{Number(item.rsi_weekly).toFixed(1)}}</span>

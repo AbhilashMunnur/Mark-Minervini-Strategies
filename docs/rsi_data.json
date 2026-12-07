@@ -29,7 +29,9 @@
       "earnings_growth": 0.32640949554896137,
       "sales_growth": 0.15614974026252426,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "IT",
+      "cap": "Large Cap"
     },
     {
       "symbol": "LLOYDSME",
@@ -47,7 +49,9 @@
       "earnings_growth": 0.6820652173913044,
       "sales_growth": 0.5535432100455995,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Metals",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "IONEXCHANG",
@@ -65,7 +69,9 @@
       "earnings_growth": -2.6363636363636367,
       "sales_growth": -0.08067416955064444,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Utilities",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "RRKABEL",
@@ -83,7 +89,9 @@
       "earnings_growth": 0.5535019455252921,
       "sales_growth": 0.5177206128688936,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Small Cap"
     },
     {
       "symbol": "PICCADIL",
@@ -101,7 +109,9 @@
       "earnings_growth": -0.12408759124087598,
       "sales_growth": 0.19419104148187882,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "FMCG",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "VAIBHAVGBL",
@@ -119,7 +129,9 @@
       "earnings_growth": -0.12631578947368416,
       "sales_growth": 0.06959145056154781,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Durables",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "BUILDPRO",
@@ -137,7 +149,9 @@
       "earnings_growth": null,
       "sales_growth": 0.4541941408292627,
       "leadership": false,
-      "fund_source": "Yahoo"
+      "fund_source": "Yahoo",
+      "sector": "Services",
+      "cap": "Other"
     },
     {
       "symbol": "TMB",
@@ -155,7 +169,9 @@
       "earnings_growth": 0.42094763092269316,
       "sales_growth": 0.2877974232165219,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Bank",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "EQUITASBNK",
@@ -173,7 +189,9 @@
       "earnings_growth": 8.095238095238095,
       "sales_growth": 0.27739894026347134,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Bank",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "FIVESTAR",
@@ -191,7 +209,9 @@
       "earnings_growth": 0.043209876543209846,
       "sales_growth": 0.07386326323093306,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Finance",
+      "cap": "Small Cap"
     },
     {
       "symbol": "HOMEFIRST",
@@ -209,7 +229,9 @@
       "earnings_growth": 0.27586206896551735,
       "sales_growth": 0.18786767786809677,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Finance",
+      "cap": "Small Cap"
     },
     {
       "symbol": "CGCL",
@@ -227,7 +249,9 @@
       "earnings_growth": 0.7755102040816324,
       "sales_growth": 0.5923281685430832,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Finance",
+      "cap": "Small Cap"
     },
     {
       "symbol": "PNCINFRA",
@@ -245,7 +269,9 @@
       "earnings_growth": -0.46848989298454224,
       "sales_growth": 0.17277678805086616,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Construction",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "FEDFINA",
@@ -263,7 +289,9 @@
       "earnings_growth": 0.6558139534883722,
       "sales_growth": 0.3437371586536666,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Bank",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "GRMOVER",
@@ -281,7 +309,9 @@
       "earnings_growth": -0.6348547717842323,
       "sales_growth": 0.24892012766153515,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "FMCG",
+      "cap": "Other"
     },
     {
       "symbol": "HDBFS",
@@ -299,7 +329,9 @@
       "earnings_growth": 0.3395149786019973,
       "sales_growth": 0.10118603684172323,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Finance",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "APLAPOLLO",
@@ -317,7 +349,9 @@
       "earnings_growth": 0.2541436464088398,
       "sales_growth": 0.34485142999827123,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "KEC",
@@ -335,7 +369,9 @@
       "earnings_growth": -0.814569536423841,
       "sales_growth": -0.10241218998089163,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Construction",
+      "cap": "Small Cap"
     },
     {
       "symbol": "CHENNPETRO",
@@ -353,7 +389,9 @@
       "earnings_growth": 2.1242236024844723,
       "sales_growth": 0.10092185036952883,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Oil & Gas",
+      "cap": "Small Cap"
     },
     {
       "symbol": "INOXWIND",
@@ -371,7 +409,9 @@
       "earnings_growth": -0.5142857142857142,
       "sales_growth": 0.2100823817437767,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Small Cap"
     },
     {
       "symbol": "RATEGAIN",
@@ -389,7 +429,9 @@
       "earnings_growth": 0.4606481481481479,
       "sales_growth": 1.526281184441078,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "IT",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "CREDITACC",
@@ -407,7 +449,9 @@
       "earnings_growth": 2.9733163913595932,
       "sales_growth": 0.2621341200649716,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Finance",
+      "cap": "Small Cap"
     },
     {
       "symbol": "TRUALT",
@@ -425,7 +469,9 @@
       "earnings_growth": -1.7523277467411544,
       "sales_growth": 6.061745098500144,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "FMCG",
+      "cap": "Other"
     },
     {
       "symbol": "VSTTILLERS",
@@ -443,7 +489,9 @@
       "earnings_growth": -0.10380622837370246,
       "sales_growth": 0.020625099159130578,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Other"
     },
     {
       "symbol": "THANGAMAYL",
@@ -461,7 +509,9 @@
       "earnings_growth": 0.016471838469712896,
       "sales_growth": 0.3967323712307873,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Durables",
+      "cap": "Small Cap"
     },
     {
       "symbol": "STOVEKRAFT",
@@ -479,7 +529,9 @@
       "earnings_growth": 0.3544891640866874,
       "sales_growth": 0.23238059103747744,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Durables",
+      "cap": "Other"
     },
     {
       "symbol": "IMFA",
@@ -497,7 +549,9 @@
       "earnings_growth": 0.5146651909241837,
       "sales_growth": 0.34720656787031245,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Metals",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "INDOTHAI",
@@ -515,7 +569,9 @@
       "earnings_growth": -3.2500000000000004,
       "sales_growth": -0.6813131206645723,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Finance",
+      "cap": "Other"
     },
     {
       "symbol": "CARYSIL",
@@ -533,7 +589,9 @@
       "earnings_growth": 0.042887029288702916,
       "sales_growth": 0.14567665267794072,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Durables",
+      "cap": "Other"
     },
     {
       "symbol": "DBREALTY",
@@ -551,7 +609,9 @@
       "earnings_growth": -0.3157894736842105,
       "sales_growth": 0.14297019487432805,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Realty",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "RALLIS",
@@ -569,7 +629,9 @@
       "earnings_growth": -0.1644359464627152,
       "sales_growth": -0.0034843205574912606,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Chemicals",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "CHAMBLFERT",
@@ -587,7 +649,9 @@
       "earnings_growth": -0.025941939468807962,
       "sales_growth": 0.09148946787342727,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Chemicals",
+      "cap": "Small Cap"
     },
     {
       "symbol": "UTKARSHBNK",
@@ -605,7 +669,9 @@
       "earnings_growth": -0.8765822784810127,
       "sales_growth": 0.08248587301577848,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Bank",
+      "cap": "Other"
     },
     {
       "symbol": "SUZLON",
@@ -623,7 +689,9 @@
       "earnings_growth": -0.6881720430107527,
       "sales_growth": 0.25961692475418396,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "APTUS",
@@ -641,7 +709,9 @@
       "earnings_growth": 0.17621145374449343,
       "sales_growth": 0.14620240449099087,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Finance",
+      "cap": "Small Cap"
     },
     {
       "symbol": "AIAENG",
@@ -659,7 +729,9 @@
       "earnings_growth": -0.09989909182643786,
       "sales_growth": 0.06204345635085762,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "AAVAS",
@@ -677,7 +749,9 @@
       "earnings_growth": 0.10526315789473673,
       "sales_growth": 0.10387043237931182,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Finance",
+      "cap": "Small Cap"
     },
     {
       "symbol": "PIIND",
@@ -695,7 +769,9 @@
       "earnings_growth": -0.7016308376575241,
       "sales_growth": -0.09106446616461039,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Chemicals",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "INDIACEM",
@@ -713,7 +789,9 @@
       "earnings_growth": 3.4642857142857135,
       "sales_growth": 0.02237162500895229,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Cement",
+      "cap": "Small Cap"
     },
     {
       "symbol": "RTNINDIA",
@@ -731,7 +809,9 @@
       "earnings_growth": -0.9372822299651568,
       "sales_growth": -0.029310453605082665,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Services",
+      "cap": "Other"
     },
     {
       "symbol": "ATUL",
@@ -749,7 +829,9 @@
       "earnings_growth": -0.1312417871222077,
       "sales_growth": 0.2095498920643104,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Chemicals",
+      "cap": "Small Cap"
     },
     {
       "symbol": "GKENERGY",
@@ -767,7 +849,9 @@
       "earnings_growth": 0.051948051948051965,
       "sales_growth": 0.011407145243722772,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Construction",
+      "cap": "Other"
     },
     {
       "symbol": "HIRECT",
@@ -785,7 +869,9 @@
       "earnings_growth": -0.8624708624708625,
       "sales_growth": 0.38978723029579965,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Other"
     },
     {
       "symbol": "VIPIND",
@@ -803,7 +889,9 @@
       "earnings_growth": -0.7867063492063492,
       "sales_growth": 0.1520401634099522,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Durables",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "BATAINDIA",
@@ -821,7 +909,9 @@
       "earnings_growth": 0.30555555555555536,
       "sales_growth": 0.07543421344907375,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Durables",
+      "cap": "Small Cap"
     },
     {
       "symbol": "ASTRAL",
@@ -839,7 +929,9 @@
       "earnings_growth": -0.05776892430278868,
       "sales_growth": 0.26049194877646764,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "CMRGREEN",
@@ -857,7 +949,9 @@
       "earnings_growth": null,
       "sales_growth": 0.5921827420479142,
       "leadership": false,
-      "fund_source": "Yahoo"
+      "fund_source": "Yahoo",
+      "sector": "Capital Goods",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "HONAUT",
@@ -875,7 +969,9 @@
       "earnings_growth": 0.11870051061940345,
       "sales_growth": 0.06481642596137105,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Small Cap"
     },
     {
       "symbol": "POCL",
@@ -893,7 +989,9 @@
       "earnings_growth": -0.7756521739130435,
       "sales_growth": 0.10636074754942348,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Metals",
+      "cap": "Other"
     },
     {
       "symbol": "RHETAN",
@@ -911,7 +1009,9 @@
       "earnings_growth": 0.0,
       "sales_growth": -0.23666897870819936,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Other"
     },
     {
       "symbol": "JBMA",
@@ -929,7 +1029,9 @@
       "earnings_growth": 0.11659192825112119,
       "sales_growth": 0.21058440039759097,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Auto",
+      "cap": "Small Cap"
     },
     {
       "symbol": "KEI",
@@ -947,7 +1049,9 @@
       "earnings_growth": 0.288732394366197,
       "sales_growth": 0.38515575225328824,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "VSTIND",
@@ -965,7 +1069,9 @@
       "earnings_growth": -0.3094555873925502,
       "sales_growth": 0.8741479228190154,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "FMCG",
+      "cap": "Other"
     },
     {
       "symbol": "HPL",
@@ -983,7 +1089,9 @@
       "earnings_growth": 0.052023121387283267,
       "sales_growth": 0.4001917835083677,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Other"
     },
     {
       "symbol": "SWIGGY",
@@ -1001,7 +1109,9 @@
       "earnings_growth": -0.24836601307189532,
       "sales_growth": 0.3614457831325302,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Services",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "REFEX",
@@ -1019,7 +1129,9 @@
       "earnings_growth": 0.31785714285714284,
       "sales_growth": 0.7835563685330842,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Utilities",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "KPEL",
@@ -1037,7 +1149,9 @@
       "earnings_growth": -0.25373134328358216,
       "sales_growth": 0.7914757448031229,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Power",
+      "cap": "Other"
     },
     {
       "symbol": "ASHAPURMIN",
@@ -1055,7 +1169,9 @@
       "earnings_growth": -0.4648862512363996,
       "sales_growth": 0.11643044619422582,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Metals",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "KSB",
@@ -1073,7 +1189,9 @@
       "earnings_growth": -0.1030927835051546,
       "sales_growth": 0.18950123152709364,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Small Cap"
     },
     {
       "symbol": "CAMLINFINE",
@@ -1091,7 +1209,9 @@
       "earnings_growth": 0.9078947368421051,
       "sales_growth": 0.06880436964431613,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Chemicals",
+      "cap": "Other"
     },
     {
       "symbol": "ABFRL",
@@ -1109,7 +1229,9 @@
       "earnings_growth": 0.29953917050691237,
       "sales_growth": 0.02440882896157759,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Services",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "EPACK",
@@ -1127,7 +1249,9 @@
       "earnings_growth": 0.12068965517241392,
       "sales_growth": 1.060060695124227,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Durables",
+      "cap": "Other"
     },
     {
       "symbol": "TIRUMALCHM",
@@ -1145,7 +1269,9 @@
       "earnings_growth": -0.07166123778501621,
       "sales_growth": 0.3392684734041358,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Chemicals",
+      "cap": "Other"
     },
     {
       "symbol": "NLCINDIA",
@@ -1163,7 +1289,9 @@
       "earnings_growth": 0.904397705544933,
       "sales_growth": 0.13257195919021836,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Power",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "INDIAGLYCO",
@@ -1181,7 +1309,9 @@
       "earnings_growth": -0.6641294005708849,
       "sales_growth": -0.8497678660255348,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "FMCG",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "INDIAMART",
@@ -1199,7 +1329,9 @@
       "earnings_growth": 0.0958605664488017,
       "sales_growth": 0.0961636828644501,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Services",
+      "cap": "Small Cap"
     },
     {
       "symbol": "V2RETAIL",
@@ -1217,7 +1349,9 @@
       "earnings_growth": -0.898989898989899,
       "sales_growth": 0.2779475953878161,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Services",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "THERMAX",
@@ -1235,7 +1369,9 @@
       "earnings_growth": -0.04237288135593209,
       "sales_growth": 0.11397792958486597,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "RAYMONDLSL",
@@ -1253,7 +1389,9 @@
       "earnings_growth": -0.10210696920583462,
       "sales_growth": 0.13244924688932547,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Textiles",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "TMPV",
@@ -1271,7 +1409,9 @@
       "earnings_growth": -0.1417142857142858,
       "sales_growth": 0.33961768649186586,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Auto",
+      "cap": "Large Cap"
     },
     {
       "symbol": "SERVOTECH",
@@ -1289,7 +1429,9 @@
       "earnings_growth": 5.833333333333333,
       "sales_growth": 0.5698060835180849,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Other"
     },
     {
       "symbol": "RPOWER",
@@ -1307,7 +1449,9 @@
       "earnings_growth": -0.6666666666666666,
       "sales_growth": -0.07294215386797565,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Power",
+      "cap": "Small Cap"
     },
     {
       "symbol": "SYMPHONY",
@@ -1325,7 +1469,9 @@
       "earnings_growth": 0.2898550724637683,
       "sales_growth": 0.6871165644171779,
       "leadership": true,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Durables",
+      "cap": "Other"
     },
     {
       "symbol": "VESUVIUS",
@@ -1343,7 +1489,9 @@
       "earnings_growth": -0.06930693069306926,
       "sales_growth": 0.03619479379935653,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Capital Goods",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SHILCTECH",
@@ -1361,7 +1509,9 @@
       "earnings_growth": null,
       "sales_growth": 0.21332003769477303,
       "leadership": false,
-      "fund_source": "Yahoo"
+      "fund_source": "Yahoo",
+      "sector": "Capital Goods",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "NMDC",
@@ -1379,7 +1529,9 @@
       "earnings_growth": -0.015544041450777257,
       "sales_growth": 0.0407832414304552,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Metals",
+      "cap": "Mid Cap"
     },
     {
       "symbol": "TURTLEMINT",
@@ -1397,7 +1549,9 @@
       "earnings_growth": null,
       "sales_growth": 0.3533855402626167,
       "leadership": false,
-      "fund_source": "Yahoo"
+      "fund_source": "Yahoo",
+      "sector": "Finance",
+      "cap": "Other"
     },
     {
       "symbol": "IPL",
@@ -1415,7 +1569,9 @@
       "earnings_growth": -0.416058394160584,
       "sales_growth": -0.21232263397162143,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Chemicals",
+      "cap": "Other"
     },
     {
       "symbol": "FISCHER",
@@ -1433,7 +1589,9 @@
       "earnings_growth": -0.9953488372093023,
       "sales_growth": 0.24484243725472243,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Healthcare",
+      "cap": "Other"
     },
     {
       "symbol": "RTNPOWER",
@@ -1451,7 +1609,9 @@
       "earnings_growth": -2.166666666666667,
       "sales_growth": 0.07515450039772387,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Power",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "MEDPLUS",
@@ -1469,7 +1629,9 @@
       "earnings_growth": 0.02159827213822907,
       "sales_growth": 0.21304878317470854,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Services",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "CESC",
@@ -1487,7 +1649,9 @@
       "earnings_growth": -0.0031152647975076775,
       "sales_growth": 0.06455287640022789,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Power",
+      "cap": "Small Cap"
     },
     {
       "symbol": "AFCONS",
@@ -1505,7 +1669,9 @@
       "earnings_growth": -0.6083916083916083,
       "sales_growth": -0.11817065376339764,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Construction",
+      "cap": "Small Cap"
     },
     {
       "symbol": "LATENTVIEW",
@@ -1523,7 +1689,9 @@
       "earnings_growth": 0.09302325581395365,
       "sales_growth": 0.14182541100092405,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "IT",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "HGINFRA",
@@ -1541,7 +1709,9 @@
       "earnings_growth": 0.5396226415094341,
       "sales_growth": 0.0763778561265136,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Construction",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "BAJAJELEC",
@@ -1559,7 +1729,9 @@
       "earnings_growth": 1.6588235294117646,
       "sales_growth": 0.014614231262532362,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Durables",
+      "cap": "Other"
     },
     {
       "symbol": "JSLL",
@@ -1577,7 +1749,9 @@
       "earnings_growth": -0.37632135306553915,
       "sales_growth": 0.23853130789259236,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Consumer Services",
+      "cap": "Micro Cap"
     },
     {
       "symbol": "AQYLON",
@@ -1595,7 +1769,9 @@
       "earnings_growth": -0.9748201438848921,
       "sales_growth": 0.8996960486322187,
       "leadership": false,
-      "fund_source": "NSE filings"
+      "fund_source": "NSE filings",
+      "sector": "Media",
+      "cap": "Other"
     }
   ]
 }

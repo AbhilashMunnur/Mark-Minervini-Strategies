@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from minervini.report import StockReport, _is_buy, _is_excluded_buy, classify, classify_sell
+from minervini.taxonomy import classify_symbol
 
 
 def _esc(value: object) -> str:
@@ -99,6 +100,7 @@ def _buy_cards(reports: list[StockReport], history: dict[str, dict] | None = Non
         prior = history.get(report.symbol.upper(), {})
         suggested_on = prior.get("first_suggested") or report.as_of
         signal = _buy_signal(setup.pct_from_pivot, setup.status, setup.actionable)
+        tags = classify_symbol(report.symbol)
         cards.append(
             {
                 "symbol": report.symbol,
@@ -113,6 +115,8 @@ def _buy_cards(reports: list[StockReport], history: dict[str, dict] | None = Non
                 "volume": setup.volume_note,
                 "actionable": setup.actionable,
                 "signal": signal,
+                "sector": tags["sector"],
+                "cap": tags["cap"],
                 "trend": report.trend.summary(),
                 "rs_rank": report.trend.rs_rank,
                 "details": setup.details[:6],
@@ -136,6 +140,7 @@ def _sell_cards(reports: list[StockReport]) -> list[dict]:
             continue
         sell = report.sell
         fund = report.fundamentals
+        tags = classify_symbol(report.symbol)
         cards.append(
             {
                 "symbol": report.symbol,
@@ -145,6 +150,8 @@ def _sell_cards(reports: list[StockReport]) -> list[dict]:
                 "labels": sell.labels,
                 "urgency": sell.urgency,
                 "status": sell.status,
+                "sector": tags["sector"],
+                "cap": tags["cap"],
                 "trend": report.trend.summary(),
                 "details": sell.details[:6],
                 "fundamentals": fund.summary if fund else "",
@@ -361,6 +368,12 @@ def render_html(payload: dict) -> str:
     .chip.eps.na, .chip.sales.na {{ background: var(--chip); color: var(--muted); }}
     .chip.sepa-pass {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
     .chip.sepa-fail {{ background: #5a3a12; color: #ffe4b8; font-weight: 700; }}
+    .chip.sector {{ background: #2b3f55; color: #dcefff; font-weight: 600; }}
+    .chip.cap-large {{ background: #245b8a; color: #d4ecff; font-weight: 700; }}
+    .chip.cap-mid {{ background: #3d5a2e; color: #e5ffcf; font-weight: 700; }}
+    .chip.cap-small {{ background: #5a3a12; color: #ffe4b8; font-weight: 700; }}
+    .chip.cap-micro {{ background: #4a2f55; color: #f0d9ff; font-weight: 700; }}
+    .chip.cap-other {{ background: var(--chip); color: var(--muted); font-weight: 600; }}
     .fund-box {{
       margin-top: 0.55rem;
       padding: 0.55rem 0.65rem;
@@ -451,6 +464,23 @@ def render_html(payload: dict) -> str:
       return `<span class="chip ${{kind}} ${{cls}}">${{label}} ${{pct(n)}}</span>`;
     }}
 
+    function capClass(cap) {{
+      const value = String(cap || '').toLowerCase();
+      if (value.includes('large')) return 'cap-large';
+      if (value.includes('mid')) return 'cap-mid';
+      if (value.includes('small')) return 'cap-small';
+      if (value.includes('micro')) return 'cap-micro';
+      return 'cap-other';
+    }}
+
+    function categoryChips(item) {{
+      const sector = item.sector ? `<span class="chip sector">${{escapeHtml(item.sector)}}</span>` : '';
+      const cap = item.cap
+        ? `<span class="chip ${{capClass(item.cap)}}">${{escapeHtml(item.cap)}}</span>`
+        : '';
+      return sector + cap;
+    }}
+
     function fundBlock(item) {{
       const hasAny = item.fundamentals || item.earnings_growth != null || item.sales_growth != null;
       if (!hasAny) return '';
@@ -485,6 +515,7 @@ def render_html(payload: dict) -> str:
             <div class="px">${{money(item.price)}}</div>
           </div>
           <div class="chips">
+            ${{categoryChips(item)}}
             <span class="chip ${{signal}}">${{SIGNAL_LABEL[signal] || signal}}</span>
             <span class="chip buy">${{escapeHtml(item.primary)}}</span>
             <span class="chip">${{escapeHtml(item.footprint || '')}}</span>
@@ -549,6 +580,7 @@ def render_html(payload: dict) -> str:
             <div class="px">${{money(item.price)}}</div>
           </div>
           <div class="chips">
+            ${{categoryChips(item)}}
             <span class="chip ${{urgency}}">${{escapeHtml(urgency)}}</span>
             <span class="chip sell">${{escapeHtml(item.primary)}}</span>
           </div>
