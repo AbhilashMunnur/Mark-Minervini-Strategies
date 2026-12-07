@@ -160,8 +160,9 @@ def scan(
         setup = detect_setup(frame)
         sell = detect_sell(frame, spy_close=spy_close)
         fundamentals = None
-        worth_it = setup is not None and (trend.passed or "Power Play" in setup.labels)
-        if with_fundamentals and worth_it:
+        buy_candidate = setup is not None and (trend.passed or "Power Play" in setup.labels)
+        sell_candidate = sell is not None and bool(sell.labels)
+        if with_fundamentals and (buy_candidate or sell_candidate):
             yahoo_symbol = f"{symbol}.NS" if source == "angel" else symbol
             fundamentals = load_fundamentals(yahoo_symbol)
         as_of = frame.index[-1].strftime("%Y-%m-%d")

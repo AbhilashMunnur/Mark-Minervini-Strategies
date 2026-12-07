@@ -135,6 +135,7 @@ def _sell_cards(reports: list[StockReport]) -> list[dict]:
         if report.sell is None or not report.sell.labels:
             continue
         sell = report.sell
+        fund = report.fundamentals
         cards.append(
             {
                 "symbol": report.symbol,
@@ -146,6 +147,11 @@ def _sell_cards(reports: list[StockReport]) -> list[dict]:
                 "status": sell.status,
                 "trend": report.trend.summary(),
                 "details": sell.details[:6],
+                "fundamentals": fund.summary if fund else "",
+                "earnings_growth": fund.earnings_growth if fund else None,
+                "sales_growth": fund.sales_growth if fund else None,
+                "leadership": bool(fund.leadership) if fund else False,
+                "fund_source": fund.source if fund else "",
                 "sentence": classify_sell(report),
             }
         )
@@ -526,6 +532,7 @@ def render_html(payload: dict) -> str:
           <div class="meta">${{escapeHtml((item.labels || []).join(', '))}}</div>
           <div class="meta">${{escapeHtml(item.status || '')}}</div>
           <div class="meta">${{escapeHtml(item.trend || '')}}</div>
+          ${{fundBlock(item)}}
           ${{details ? `<ul class="details">${{details}}</ul>` : ''}}
         </article>`;
     }}

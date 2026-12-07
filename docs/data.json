@@ -546,7 +546,12 @@
         "A failed breakout is sold; he does not average down into the base.",
         "Price undercut the breakout bar's low."
       ],
-      "sentence": "ABREL was flagged under Failed Breakout. Urgency: sell."
+      "sentence": "ABREL was flagged under Failed Breakout. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -5520%, sales +743%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -55.20279720279721,
+      "sales_growth": 7.432440719542109,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ADANIENSOL",
@@ -563,7 +568,12 @@
         "Price 1335.00 is under the 150-day (1466.46) and 200-day (1370.87).",
         "It spent 82 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "ADANIENSOL was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "ADANIENSOL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +78%, sales +53%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.7786752827140548,
+      "sales_growth": 0.5275621112126905,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ADANIGREEN",
@@ -585,7 +595,12 @@
         "A clear 50-day violation after a run is a standard sell / tighten trigger.",
         "Relative-strength line is down 19% over the last month."
       ],
-      "sentence": "ADANIGREEN was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell."
+      "sentence": "ADANIGREEN was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
+      "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings +16%, sales +42%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.16279069767441867,
+      "sales_growth": 0.41555851063829796,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ADANIPOWER",
@@ -602,7 +617,12 @@
         "Price 197.76 is under the 150-day (210.99) and 200-day (199.25).",
         "It spent 79 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "ADANIPOWER was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "ADANIPOWER was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +135%, sales +44%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 1.3464052287581696,
+      "sales_growth": 0.4445204074656457,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "AFCONS",
@@ -620,7 +640,12 @@
         "A failed breakout is sold; he does not average down into the base.",
         "Price undercut the breakout bar's low."
       ],
-      "sentence": "AFCONS was flagged under Failed Breakout. Urgency: sell."
+      "sentence": "AFCONS was flagged under Failed Breakout. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -61%, sales -12%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -0.6083916083916083,
+      "sales_growth": -0.11817065376339764,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "APLAPOLLO",
@@ -638,7 +663,12 @@
         "The 200-day is declining and price is below it.",
         "It spent 73 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "APLAPOLLO was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "APLAPOLLO was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +25%, sales +34%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.2541436464088398,
+      "sales_growth": 0.34485142999827123,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "AUBANK",
@@ -656,7 +686,12 @@
         "The 200-day is declining and price is below it.",
         "It spent 76 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "AUBANK was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "AUBANK was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +52%, sales +24%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.5212765957446808,
+      "sales_growth": 0.24394969236024422,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -673,7 +708,12 @@
         "Price 10150.00 is under the 150-day (10739.28) and 200-day (10427.17).",
         "It spent 95 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "BAJAJ-AUTO was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "BAJAJ-AUTO was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +64%, sales +60%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.6394736842105262,
+      "sales_growth": 0.5968207927172613,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "BAJAJFINSV",
@@ -691,7 +731,12 @@
         "The 200-day is declining and price is below it.",
         "It spent 47 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "BAJAJFINSV was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "BAJAJFINSV was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings clear the 20% area many growth managers use as a minimum. Not a full leadership profile. quarterly earnings +22%, sales +16%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.22127659574468073,
+      "sales_growth": 0.16075532050563957,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "BHARTIHEXA",
@@ -713,7 +758,12 @@
         "3 of the last 3 closes are under the 50-day.",
         "A clear 50-day violation after a run is a standard sell / tighten trigger."
       ],
-      "sentence": "BHARTIHEXA was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell."
+      "sentence": "BHARTIHEXA was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +34%, sales +11%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.3444180522565321,
+      "sales_growth": 0.11414145773098006,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "BSOFT",
@@ -734,7 +784,12 @@
         "A clear 50-day violation after a run is a standard sell / tighten trigger.",
         "Relative-strength line is down 14% over the last month."
       ],
-      "sentence": "BSOFT was flagged under 50-Day Breakdown. Urgency: sell."
+      "sentence": "BSOFT was flagged under 50-Day Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +36%, sales +7%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.36298076923076916,
+      "sales_growth": 0.06569102485282974,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "CEMPRO",
@@ -753,7 +808,12 @@
         "A clear 50-day violation after a run is a standard sell / tighten trigger.",
         "Relative-strength line is down 9% over the last month."
       ],
-      "sentence": "CEMPRO was flagged under 50-Day Breakdown. Urgency: sell."
+      "sentence": "CEMPRO was flagged under 50-Day Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings clear the 20% area many growth managers use as a minimum. Not a full leadership profile. quarterly earnings +21%, sales +26%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.21212121212121215,
+      "sales_growth": 0.2634857155990715,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "CGCL",
@@ -770,7 +830,12 @@
         "Price 215.41 is under the 150-day (231.71) and 200-day (217.01).",
         "It spent 119 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "CGCL was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "CGCL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +78%, sales +59%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.7755102040816324,
+      "sales_growth": 0.5923281685430832,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "CIEINDIA",
@@ -788,7 +853,12 @@
         "A failed breakout is sold; he does not average down into the base.",
         "Price undercut the breakout bar's low."
       ],
-      "sentence": "CIEINDIA was flagged under Failed Breakout. Urgency: sell."
+      "sentence": "CIEINDIA was flagged under Failed Breakout. Urgency: sell.",
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings +14%, sales +11%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.1400709219858156,
+      "sales_growth": 0.11018262583879879,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ELGIEQUIP",
@@ -805,7 +875,12 @@
         "Price 562.95 is under the 150-day (581.72) and 200-day (564.66).",
         "It spent 93 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "ELGIEQUIP was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "ELGIEQUIP was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings +6%, sales +17%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.05714285714285716,
+      "sales_growth": 0.17179752066115705,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ENDURANCE",
@@ -822,7 +897,12 @@
         "Price 2505.40 is under the 150-day (2640.71) and 200-day (2581.92).",
         "It spent 74 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "ENDURANCE was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "ENDURANCE was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings clear the 20% area many growth managers use as a minimum. Not a full leadership profile. quarterly earnings +21%, sales +34%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.20668316831683176,
+      "sales_growth": 0.33586951060896175,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ENRIN",
@@ -840,7 +920,12 @@
         "A failed breakout is sold; he does not average down into the base.",
         "Price undercut the breakout bar's low."
       ],
-      "sentence": "ENRIN was flagged under Failed Breakout. Urgency: sell."
+      "sentence": "ENRIN was flagged under Failed Breakout. Urgency: sell.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +81%, sales +30%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.8148514851485147,
+      "sales_growth": 0.3049854480855727,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ESCORTS",
@@ -858,7 +943,12 @@
         "A failed breakout is sold; he does not average down into the base.",
         "Price undercut the breakout bar's low."
       ],
-      "sentence": "ESCORTS was flagged under Failed Breakout. Urgency: sell."
+      "sentence": "ESCORTS was flagged under Failed Breakout. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -21%, sales +16%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -0.21369294605809142,
+      "sales_growth": 0.16186290103024836,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "EXIDEIND",
@@ -875,7 +965,12 @@
         "Price 369.25 is under the 150-day (402.05) and 200-day (382.19).",
         "It spent 92 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "EXIDEIND was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "EXIDEIND was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +67%, sales +21%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.6683168316831682,
+      "sales_growth": 0.21247746024181402,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "GMRAIRPORT",
@@ -892,7 +987,12 @@
         "Price 98.64 is under the 150-day (100.37) and 200-day (98.99).",
         "It spent 65 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "GMRAIRPORT was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "GMRAIRPORT was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -75%, sales +12%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -0.75,
+      "sales_growth": 0.11592674639440426,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "GODREJPROP",
@@ -909,7 +1009,12 @@
         "Price 1791.00 is under the 150-day (1840.86) and 200-day (1805.64).",
         "It spent 66 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "GODREJPROP was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "GODREJPROP was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -62%, sales +161%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.6193308550185873,
+      "sales_growth": 1.6137523974175423,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "GVT&D",
@@ -926,7 +1031,12 @@
         "Price 4145.00 is under the 150-day (4429.99) and 200-day (4293.78).",
         "It spent 72 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "GVT&D was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "GVT&D was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +44%, sales +32%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.4393162393162393,
+      "sales_growth": 0.3175383175383175,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "HBLENGINE",
@@ -943,7 +1053,12 @@
         "Price 735.55 is under the 150-day (760.13) and 200-day (748.23).",
         "It spent 44 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "HBLENGINE was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "HBLENGINE was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -64%, sales -52%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.6365062761506276,
+      "sales_growth": -0.5223465064915848,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "HYUNDAI",
@@ -961,7 +1076,12 @@
         "The 200-day is declining and price is below it.",
         "It spent 57 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "HYUNDAI was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "HYUNDAI was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -24%, sales +19%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -0.23927648578811367,
+      "sales_growth": 0.1852853204734577,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "IIFL",
@@ -978,7 +1098,12 @@
         "Price 540.75 is under the 150-day (568.09) and 200-day (543.69).",
         "It spent 108 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "IIFL was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "IIFL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +103%, sales +28%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 1.0316027088036117,
+      "sales_growth": 0.28481351604031335,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "JINDALSAW",
@@ -995,7 +1120,12 @@
         "Price 235.89 is under the 150-day (261.67) and 200-day (245.88).",
         "It spent 97 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "JINDALSAW was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "JINDALSAW was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -69%, sales +6%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -0.6890756302521008,
+      "sales_growth": 0.05626181027966748,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "JINDALSTEL",
@@ -1013,7 +1143,12 @@
         "The 50-day is under the 150-day, which is under the 200-day.",
         "It spent 26 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "JINDALSTEL was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "JINDALSTEL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings clear the 20% area many growth managers use as a minimum. Not a full leadership profile. quarterly earnings +21%, sales +43%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.21178343949044587,
+      "sales_growth": 0.42723868463479,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "KAJARIACER",
@@ -1031,7 +1166,12 @@
         "A failed breakout is sold; he does not average down into the base.",
         "Price undercut the breakout bar's low."
       ],
-      "sentence": "KAJARIACER was flagged under Failed Breakout. Urgency: sell."
+      "sentence": "KAJARIACER was flagged under Failed Breakout. Urgency: sell.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +44%, sales +24%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.4395209580838324,
+      "sales_growth": 0.23798281633375762,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "KARURVYSYA",
@@ -1051,7 +1191,12 @@
         "A clear 50-day violation after a run is a standard sell / tighten trigger.",
         "Relative-strength line is down 9% over the last month."
       ],
-      "sentence": "KARURVYSYA was flagged under 50-Day Breakdown. Urgency: sell."
+      "sentence": "KARURVYSYA was flagged under 50-Day Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +37%, sales +15%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.37205387205387197,
+      "sales_growth": 0.15222028725378123,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "KIRLOSENG",
@@ -1073,7 +1218,12 @@
         "Closed under the 10-day (1748.63) after riding it higher.",
         "Price has pulled back into the 50-day zone (1889.92)."
       ],
-      "sentence": "KIRLOSENG was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell."
+      "sentence": "KIRLOSENG was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -19%, sales +17%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.19141323792486586,
+      "sales_growth": 0.1722764553115923,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "LINDEINDIA",
@@ -1091,7 +1241,12 @@
         "The 50-day is under the 150-day, which is under the 200-day.",
         "It spent 53 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "LINDEINDIA was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "LINDEINDIA was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -31%, sales +12%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.30523690773067336,
+      "sales_growth": 0.12264026464118682,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "LUPIN",
@@ -1109,7 +1264,12 @@
         "A failed breakout is sold; he does not average down into the base.",
         "Price undercut the breakout bar's low."
       ],
-      "sentence": "LUPIN was flagged under Failed Breakout. Urgency: sell."
+      "sentence": "LUPIN was flagged under Failed Breakout. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -22%, sales +11%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.21909765142150806,
+      "sales_growth": 0.11064191466205786,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "MGL",
@@ -1126,7 +1286,12 @@
         "Price 1069.10 is under the 150-day (1097.38) and 200-day (1090.73).",
         "It spent 32 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "MGL was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "MGL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -29%, sales +23%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -0.29117191533298914,
+      "sales_growth": 0.23120867237497555,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "MRPL",
@@ -1148,7 +1313,12 @@
         "A clear 50-day violation after a run is a standard sell / tighten trigger.",
         "Relative-strength line is down 11% over the last month."
       ],
-      "sentence": "MRPL was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell."
+      "sentence": "MRPL was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +203%, sales +37%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 2.03072625698324,
+      "sales_growth": 0.3713436705051527,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ONESOURCE",
@@ -1168,7 +1338,12 @@
         "A clear 50-day violation after a run is a standard sell / tighten trigger.",
         "Relative-strength line is down 14% over the last month."
       ],
-      "sentence": "ONESOURCE was flagged under 50-Day Breakdown. Urgency: sell."
+      "sentence": "ONESOURCE was flagged under 50-Day Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +682%, sales +157%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 6.815217391304348,
+      "sales_growth": 1.5688133211625415,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "PIRAMALFIN",
@@ -1185,7 +1360,12 @@
         "Price 1825.70 is under the 150-day (2055.95) and 200-day (1989.02).",
         "It spent 38 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "PIRAMALFIN was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "PIRAMALFIN was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings n/a, sales +25%, source Yahoo.",
+      "earnings_growth": null,
+      "sales_growth": 0.25022796661165936,
+      "leadership": false,
+      "fund_source": "Yahoo"
     },
     {
       "symbol": "POWERINDIA",
@@ -1206,7 +1386,12 @@
         "Base count is 8. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "POWERINDIA was flagged under Failed Breakout, Late-Stage Base. Urgency: sell."
+      "sentence": "POWERINDIA was flagged under Failed Breakout, Late-Stage Base. Urgency: sell.",
+      "fundamentals": "Earnings clear the 20% area many growth managers use as a minimum. Not a full leadership profile. quarterly earnings +20%, sales +64%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.20485584218512876,
+      "sales_growth": 0.6351586586996263,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "SHREECEM",
@@ -1225,7 +1410,12 @@
         "The 200-day is declining and price is below it.",
         "It spent 45 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "SHREECEM was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "SHREECEM was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -15%, sales +24%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.151345029239766,
+      "sales_growth": 0.23848420628136102,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "SOLARINDS",
@@ -1243,7 +1433,12 @@
         "A failed breakout is sold; he does not average down into the base.",
         "Price undercut the breakout bar's low."
       ],
-      "sentence": "SOLARINDS was flagged under Failed Breakout. Urgency: sell."
+      "sentence": "SOLARINDS was flagged under Failed Breakout. Urgency: sell.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +79%, sales +69%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.7888247639034629,
+      "sales_growth": 0.6899847278385569,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "TATACAP",
@@ -1261,7 +1456,12 @@
         "The 200-day is declining and price is below it.",
         "It spent 53 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "TATACAP was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "TATACAP was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +43%, sales +21%, source NSE filings.",
+      "earnings_growth": 0.43223443223443225,
+      "sales_growth": 0.20739209893010124,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "TECHM",
@@ -1283,7 +1483,12 @@
         "It had been as much as 16% above the 50-day before the break.",
         "The break printed on 3.3x the 50-day average volume."
       ],
-      "sentence": "TECHM was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell."
+      "sentence": "TECHM was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +33%, sales +16%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.32640949554896137,
+      "sales_growth": 0.15614974026252426,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "TITAGARH",
@@ -1301,7 +1506,12 @@
         "A failed breakout is sold; he does not average down into the base.",
         "Price undercut the breakout bar's low."
       ],
-      "sentence": "TITAGARH was flagged under Failed Breakout. Urgency: sell."
+      "sentence": "TITAGARH was flagged under Failed Breakout. Urgency: sell.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +72%, sales -1%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.7179487179487181,
+      "sales_growth": -0.008097317998072673,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "TMCV",
@@ -1318,7 +1528,12 @@
         "The 200-day is declining and price is below it.",
         "It spent 32 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks."
       ],
-      "sentence": "TMCV was flagged under Stage 3/4 Breakdown. Urgency: sell."
+      "sentence": "TMCV was flagged under Stage 3/4 Breakdown. Urgency: sell.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -245%, sales +36%, source NSE filings.",
+      "earnings_growth": -2.451063829787234,
+      "sales_growth": 0.3633575464083938,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "WELSPUNLIV",
@@ -1336,7 +1551,12 @@
         "A failed breakout is sold; he does not average down into the base.",
         "Price undercut the breakout bar's low."
       ],
-      "sentence": "WELSPUNLIV was flagged under Failed Breakout. Urgency: sell."
+      "sentence": "WELSPUNLIV was flagged under Failed Breakout. Urgency: sell.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +1331%, sales +16%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 13.307692307692308,
+      "sales_growth": 0.16273029321031918,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ACUTAAS",
@@ -1353,7 +1573,12 @@
         "Base count is 5. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "ACUTAAS was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "ACUTAAS was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +73%, sales +43%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.7335600907029476,
+      "sales_growth": 0.42691833134223267,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "AETHER",
@@ -1370,7 +1595,12 @@
         "Base count is 5. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "AETHER was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "AETHER was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +26%, sales +26%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.25798525798525795,
+      "sales_growth": 0.2621555797891675,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "BBOX",
@@ -1389,7 +1619,12 @@
         "Straight-up thrust of 19% in a week into the climax \u2014 sell into that strength.",
         "Climax tops are sold into strength, often with partial profits first."
       ],
-      "sentence": "BBOX was flagged under Climax Top. Urgency: trim."
+      "sentence": "BBOX was flagged under Climax Top. Urgency: trim.",
+      "fundamentals": "Earnings clear the 20% area many growth managers use as a minimum. Not a full leadership profile. quarterly earnings +25%, sales +22%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.24695121951219523,
+      "sales_growth": 0.2219564682346853,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "BHEL",
@@ -1406,7 +1641,12 @@
         "Base count is 5. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "BHEL was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "BHEL was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +119%, sales +24%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 1.1851851851851851,
+      "sales_growth": 0.23809872467318094,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "BSE",
@@ -1423,7 +1663,12 @@
         "Base count is 8. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "BSE was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "BSE was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +45%, sales +34%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.44837758112094384,
+      "sales_growth": 0.3409522739823472,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "CRAFTSMAN",
@@ -1440,7 +1685,12 @@
         "Base count is 5. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "CRAFTSMAN was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "CRAFTSMAN was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +54%, sales +47%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.5376739301653977,
+      "sales_growth": 0.47143021298068044,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "CUB",
@@ -1457,7 +1707,12 @@
         "Base count is 5. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "CUB was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "CUB was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -5%, sales +27%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.05191873589164775,
+      "sales_growth": 0.2656321512148907,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "CYIENT",
@@ -1476,7 +1731,12 @@
         "Straight-up thrust of 15% in a week into the climax \u2014 sell into that strength.",
         "Climax tops are sold into strength, often with partial profits first."
       ],
-      "sentence": "CYIENT was flagged under Climax Top. Urgency: trim."
+      "sentence": "CYIENT was flagged under Climax Top. Urgency: trim.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -0%, sales +25%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -0.0008658008658010141,
+      "sales_growth": 0.25491297024143744,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "EMCURE",
@@ -1493,7 +1753,12 @@
         "Base count is 6. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "EMCURE was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "EMCURE was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +34%, sales +24%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.3354085603112842,
+      "sales_growth": 0.24259567490314216,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "GRAPHITE",
@@ -1510,7 +1775,12 @@
         "Base count is 7. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "GRAPHITE was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "GRAPHITE was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +25%, sales +13%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.2506393861892582,
+      "sales_growth": 0.1330589849108368,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "HEGAM",
@@ -1529,7 +1799,12 @@
         "Straight-up thrust of 32% in a week into the climax \u2014 sell into that strength.",
         "Climax tops are sold into strength, often with partial profits first."
       ],
-      "sentence": "HEGAM was flagged under Climax Top. Urgency: trim."
+      "sentence": "HEGAM was flagged under Climax Top. Urgency: trim.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +31%, sales -39%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.3095558546433379,
+      "sales_growth": -0.385114842252796,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "IPCALAB",
@@ -1546,7 +1821,12 @@
         "Base count is 5. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "IPCALAB was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "IPCALAB was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +33%, sales +14%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.32764811490125667,
+      "sales_growth": 0.13825151574418149,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "LAURUSLABS",
@@ -1563,7 +1843,12 @@
         "Base count is 10. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "LAURUSLABS was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "LAURUSLABS was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +126%, sales +33%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 1.263157894736842,
+      "sales_growth": 0.3343876816634108,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "MCX",
@@ -1580,7 +1865,12 @@
         "Base count is 9. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "MCX was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "MCX was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings n/a, sales +114%, source Yahoo.",
+      "earnings_growth": null,
+      "sales_growth": 1.142654269714102,
+      "leadership": false,
+      "fund_source": "Yahoo"
     },
     {
       "symbol": "MTARTECH",
@@ -1599,7 +1889,12 @@
         "Closed in the lower third of the bar after the surge.",
         "Climax tops are sold into strength, often with partial profits first."
       ],
-      "sentence": "MTARTECH was flagged under Climax Top. Urgency: trim."
+      "sentence": "MTARTECH was flagged under Climax Top. Urgency: trim.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +2493%, sales +466%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 24.927536231884062,
+      "sales_growth": 4.6602184478549775,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "NAVINFLUOR",
@@ -1616,7 +1911,12 @@
         "Base count is 5. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "NAVINFLUOR was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "NAVINFLUOR was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +81%, sales +57%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.8059187887130075,
+      "sales_growth": 0.5700271617309669,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "PRIVISCL",
@@ -1633,7 +1933,12 @@
         "Base count is 5. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "PRIVISCL was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "PRIVISCL was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "Earnings clear the 20% area many growth managers use as a minimum. Not a full leadership profile. quarterly earnings +25%, sales +12%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.24625623960066556,
+      "sales_growth": 0.12042975962050595,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "TDPOWERSYS",
@@ -1650,7 +1955,12 @@
         "Base count is 5. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
         "Late-stage advances fail more often; treat this as a trim / exit warning."
       ],
-      "sentence": "TDPOWERSYS was flagged under Late-Stage Base. Urgency: trim."
+      "sentence": "TDPOWERSYS was flagged under Late-Stage Base. Urgency: trim.",
+      "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings +3%, sales +86%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.02857142857142847,
+      "sales_growth": 0.8594102444076386,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ANANTRAJ",
@@ -1669,7 +1979,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 8% over the last month."
       ],
-      "sentence": "ANANTRAJ was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "ANANTRAJ was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings +8%, sales +5%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.08457711442786087,
+      "sales_growth": 0.04873254173338193,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "APTUS",
@@ -1688,7 +2003,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 7% over the last month."
       ],
-      "sentence": "APTUS was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "APTUS was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings +18%, sales +15%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.17621145374449343,
+      "sales_growth": 0.14620240449099087,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ATHERENERG",
@@ -1706,7 +2026,12 @@
         "Closed under the 10-day (1941.50) after riding it higher.",
         "After a large gain, a hard break of the short trend is where he tightens or banks profits."
       ],
-      "sentence": "ATHERENERG was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "ATHERENERG was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -101%, sales +63%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -1.0075,
+      "sales_growth": 0.6289242407386806,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "CARTRADE",
@@ -1725,7 +2050,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 8% over the last month."
       ],
-      "sentence": "CARTRADE was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "CARTRADE was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -2%, sales +10%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.0207006369426751,
+      "sales_growth": 0.10174724914509192,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "COCHINSHIP",
@@ -1744,7 +2074,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 13% over the last month."
       ],
-      "sentence": "COCHINSHIP was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "COCHINSHIP was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -50%, sales +12%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.5012224938875305,
+      "sales_growth": 0.11675782779901533,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "CONCORDBIO",
@@ -1763,7 +2098,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 22% over the last month."
       ],
-      "sentence": "CONCORDBIO was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "CONCORDBIO was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings +10%, sales +25%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.10281923714759533,
+      "sales_growth": 0.251005130384627,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "CREDITACC",
@@ -1782,7 +2122,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 20% over the last month."
       ],
-      "sentence": "CREDITACC was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "CREDITACC was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +297%, sales +26%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 2.9733163913595932,
+      "sales_growth": 0.2621341200649716,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "EMMVEE",
@@ -1801,7 +2146,12 @@
         "Price has pulled back into the 50-day zone (272.61).",
         "After a large gain, a hard break of the short trend is where he tightens or banks profits."
       ],
-      "sentence": "EMMVEE was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "EMMVEE was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +38%, sales +39%, source NSE filings.",
+      "earnings_growth": 0.3765586034912718,
+      "sales_growth": 0.39379504272209,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "HDBFS",
@@ -1820,7 +2170,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 11% over the last month."
       ],
-      "sentence": "HDBFS was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "HDBFS was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +34%, sales +10%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.3395149786019973,
+      "sales_growth": 0.10118603684172323,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "IFCI",
@@ -1839,7 +2194,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 16% over the last month."
       ],
-      "sentence": "IFCI was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "IFCI was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings +4%, sales +0%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.037735849056603765,
+      "sales_growth": 0.0010378543726443645,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "INOXWIND",
@@ -1858,7 +2218,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 26% over the last month."
       ],
-      "sentence": "INOXWIND was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "INOXWIND was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -51%, sales +21%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.5142857142857142,
+      "sales_growth": 0.2100823817437767,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "KSB",
@@ -1877,7 +2242,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 6% over the last month."
       ],
-      "sentence": "KSB was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "KSB was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -10%, sales +19%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -0.1030927835051546,
+      "sales_growth": 0.18950123152709364,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "NIACL",
@@ -1896,7 +2266,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 13% over the last month."
       ],
-      "sentence": "NIACL was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "NIACL was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +2%, source Yahoo.",
+      "earnings_growth": null,
+      "sales_growth": 0.019847050797367594,
+      "leadership": false,
+      "fund_source": "Yahoo"
     },
     {
       "symbol": "PFOCUS",
@@ -1915,7 +2290,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 24% over the last month."
       ],
-      "sentence": "PFOCUS was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "PFOCUS was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +520%, sales +35%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 5.199999999999999,
+      "sales_growth": 0.3473591730837493,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "PRESTIGE",
@@ -1933,7 +2313,12 @@
         "Closed under the 10-day (1783.43) after riding it higher.",
         "After a large gain, a hard break of the short trend is where he tightens or banks profits."
       ],
-      "sentence": "PRESTIGE was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "PRESTIGE was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -48%, sales -15%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.47947947947947944,
+      "sales_growth": -0.1527737796603199,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "RRKABEL",
@@ -1952,7 +2337,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 22% over the last month."
       ],
-      "sentence": "RRKABEL was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "RRKABEL was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +55%, sales +52%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.5535019455252921,
+      "sales_growth": 0.5177206128688936,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "SUMICHEM",
@@ -1970,7 +2360,12 @@
         "Price has pulled back into the 50-day zone (368.04).",
         "After a large gain, a hard break of the short trend is where he tightens or banks profits."
       ],
-      "sentence": "SUMICHEM was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "SUMICHEM was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -12%, sales -2%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.1179775280898876,
+      "sales_growth": -0.024204814936304553,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "SWIGGY",
@@ -1989,7 +2384,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 12% over the last month."
       ],
-      "sentence": "SWIGGY was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "SWIGGY was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -25%, sales +36%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -0.24836601307189532,
+      "sales_growth": 0.3614457831325302,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "TEGA",
@@ -2008,7 +2408,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 14% over the last month."
       ],
-      "sentence": "TEGA was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "TEGA was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -194%, sales +949%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -1.9362962962962964,
+      "sales_growth": 9.494617050775371,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "TEJASNET",
@@ -2028,7 +2433,12 @@
         "After a large gain, a hard break of the short trend is where he tightens or banks profits.",
         "Relative-strength line is down 8% over the last month."
       ],
-      "sentence": "TEJASNET was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "TEJASNET was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -33%, sales +55%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.33141542002301494,
+      "sales_growth": 0.5494614620731801,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "YESBANK",
@@ -2046,7 +2456,12 @@
         "Price has pulled back into the 50-day zone (18.12).",
         "After a large gain, a hard break of the short trend is where he tightens or banks profits."
       ],
-      "sentence": "YESBANK was flagged under Trailing Give-Back. Urgency: tighten."
+      "sentence": "YESBANK was flagged under Trailing Give-Back. Urgency: tighten.",
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +67%, sales +17%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.6666666666666665,
+      "sales_growth": 0.1706364405345966,
+      "leadership": false,
+      "fund_source": "NSE filings"
     }
   ],
   "excluded_buys": [
