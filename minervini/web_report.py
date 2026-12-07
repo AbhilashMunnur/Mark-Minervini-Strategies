@@ -7,8 +7,18 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+from minervini.company_info import load_blurbs
 from minervini.report import StockReport, _is_buy, _is_excluded_buy, classify, classify_sell
 from minervini.taxonomy import classify_symbol
+
+
+def _attach_about(cards: list[dict]) -> list[dict]:
+    if not cards:
+        return cards
+    blurbs = load_blurbs([card["symbol"] for card in cards])
+    for card in cards:
+        card["about"] = blurbs.get(str(card["symbol"]).upper(), "") or ""
+    return cards
 
 
 def _esc(value: object) -> str:
@@ -175,8 +185,8 @@ def build_payload(
 ) -> dict:
     as_of = max((r.as_of for r in reports), default="")
     history = history or {}
-    buys = _buy_cards(reports, history=history)
-    sells = _sell_cards(reports)
+    buys = _attach_about(_buy_cards(reports, history=history))
+    sells = _attach_about(_sell_cards(reports))
     excluded = [r.symbol for r in reports if _is_excluded_buy(r)]
     breakouts = sum(1 for b in buys if b["signal"] == "breakout")
     setups = sum(1 for b in buys if b["signal"] == "setup")
@@ -337,9 +347,16 @@ def render_html(payload: dict) -> str:
     .sym {{ font-size: 1.08rem; font-weight: 700; letter-spacing: 0.02em; }}
     .sym-wrap {{ display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }}
     .company {{
+      color: var(--text);
+      font-size: 0.86rem;
+      margin: 0.25rem 0 0.1rem;
+      font-weight: 560;
+    }}
+    .about {{
       color: var(--muted);
-      font-size: 0.84rem;
-      margin: 0.2rem 0 0.15rem;
+      font-size: 0.82rem;
+      margin: 0 0 0.35rem;
+      line-height: 1.35;
     }}
     .px {{ color: var(--muted); font-variant-numeric: tabular-nums; }}
     .chips {{ display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0; }}
@@ -509,9 +526,13 @@ def render_html(payload: dict) -> str:
     }}
 
     function companyLine(item) {{
-      return item.company
+      const name = item.company
         ? `<div class="company">${{escapeHtml(item.company)}}</div>`
         : '';
+      const about = item.about
+        ? `<div class="about">${{escapeHtml(item.about)}}</div>`
+        : '';
+      return name + about;
     }}
 
     function buyCard(item) {{

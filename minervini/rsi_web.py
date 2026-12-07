@@ -6,6 +6,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+from minervini.company_info import load_blurbs
 from minervini.rsi import DAILY_THRESHOLD, WEEKLY_THRESHOLD
 from minervini.rsi_scan import RsiReport
 from minervini.taxonomy import classify_symbol
@@ -39,6 +40,9 @@ def _cards(reports: list[RsiReport]) -> list[dict]:
                 "fund_source": fund.source if fund else "",
             }
         )
+    blurbs = load_blurbs([card["symbol"] for card in cards])
+    for card in cards:
+        card["about"] = blurbs.get(str(card["symbol"]).upper(), "") or ""
     return cards
 
 
@@ -174,9 +178,16 @@ def render_html(payload: dict) -> str:
     }}
     .sym {{ font-size: 1.08rem; font-weight: 700; letter-spacing: 0.02em; }}
     .company {{
+      color: var(--text);
+      font-size: 0.86rem;
+      margin: 0.25rem 0 0.1rem;
+      font-weight: 560;
+    }}
+    .about {{
       color: var(--muted);
-      font-size: 0.84rem;
-      margin: 0.2rem 0 0.15rem;
+      font-size: 0.82rem;
+      margin: 0 0 0.35rem;
+      line-height: 1.35;
     }}
     .px {{ color: var(--muted); font-variant-numeric: tabular-nums; }}
     .chips {{ display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0; }}
@@ -339,6 +350,9 @@ def render_html(payload: dict) -> str:
       const company = item.company
         ? `<div class="company">${{escapeHtml(item.company)}}</div>`
         : '';
+      const about = item.about
+        ? `<div class="about">${{escapeHtml(item.about)}}</div>`
+        : '';
       return `
         <article class="card">
           <div class="row">
@@ -346,6 +360,7 @@ def render_html(payload: dict) -> str:
             <div class="px">${{money(item.price)}}</div>
           </div>
           ${{company}}
+          ${{about}}
           <div class="chips">
             ${{categoryChips(item)}}
             ${{badge}}
