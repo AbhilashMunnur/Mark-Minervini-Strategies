@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Run the India scan and write a mobile GitHub Pages site into site/."""
+"""Run the India scan and write a mobile GitHub Pages site.
+
+Writes into the output directory (default site/, CI uses docs/):
+
+- index.html
+- data.json
+- latest.csv (via --csv)
+"""
 
 from __future__ import annotations
 
