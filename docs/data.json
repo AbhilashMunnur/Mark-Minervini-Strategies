@@ -32,7 +32,11 @@
       "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -47%, sales -13%, earnings are not accelerating, source NSE filings.",
       "sentence": "NEULANDLAB was identified under VCP. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "breakout"
+      "signal": "breakout",
+      "earnings_growth": -0.46694926480328514,
+      "sales_growth": -0.1256456929207458,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ABCAPITAL",
@@ -55,7 +59,11 @@
       "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +44%, sales +32%, earnings are not accelerating, source NSE filings.",
       "sentence": "ABCAPITAL was identified under Cup with Handle. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "setup"
+      "signal": "setup",
+      "earnings_growth": 0.44036697247706424,
+      "sales_growth": 0.3216859714430258,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "BAJFINANCE",
@@ -78,7 +86,11 @@
       "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +28%, sales +22%, earnings are not accelerating, source NSE filings.",
       "sentence": "BAJFINANCE was identified under VCP. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "setup"
+      "signal": "setup",
+      "earnings_growth": 0.2828025477707008,
+      "sales_growth": 0.21643746685894683,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "CPPLUS",
@@ -101,7 +113,11 @@
       "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +151%, sales +90%, earnings are not accelerating, source NSE filings.",
       "sentence": "CPPLUS was identified under VCP. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "setup"
+      "signal": "setup",
+      "earnings_growth": 1.5112179487179485,
+      "sales_growth": 0.898564214537056,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "DIVISLAB",
@@ -124,7 +140,11 @@
       "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +64%, sales +35%, earnings are not accelerating, source NSE filings.",
       "sentence": "DIVISLAB was identified under Flat Base. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "setup"
+      "signal": "setup",
+      "earnings_growth": 0.6361185983827495,
+      "sales_growth": 0.3539594843462246,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "ENGINERSIN",
@@ -148,7 +168,11 @@
       "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +135%, sales -11%, earnings are not accelerating, source NSE filings.",
       "sentence": "ENGINERSIN was identified under VCP. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "setup"
+      "signal": "setup",
+      "earnings_growth": 1.348993288590604,
+      "sales_growth": -0.10538657192405732,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "PERSISTENT",
@@ -171,7 +195,11 @@
       "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -26%, sales +30%, earnings are not accelerating, source NSE filings.",
       "sentence": "PERSISTENT was identified under Cup with Handle. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "setup"
+      "signal": "setup",
+      "earnings_growth": -0.2603101286704057,
+      "sales_growth": 0.3025045242297639,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "PPLPHARMA",
@@ -194,7 +222,11 @@
       "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -105%, sales +28%, earnings are not accelerating, source NSE filings.",
       "sentence": "PPLPHARMA was identified under Flat Base. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "setup"
+      "signal": "setup",
+      "earnings_growth": -1.0533333333333332,
+      "sales_growth": 0.28053745131427,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "PWL",
@@ -217,7 +249,11 @@
       "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +75%, sales +18%, source NSE filings.",
       "sentence": "PWL was identified under VCP. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "setup"
+      "signal": "setup",
+      "earnings_growth": 0.7499999999999998,
+      "sales_growth": 0.1817137160447322,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "RBLBANK",
@@ -241,7 +277,11 @@
       "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings +2%, sales +23%, earnings are accelerating, source NSE filings.",
       "sentence": "RBLBANK was identified under VCP. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "setup"
+      "signal": "setup",
+      "earnings_growth": 0.022222222222222365,
+      "sales_growth": 0.2320976533102237,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "INOXINDIA",
@@ -264,7 +304,11 @@
       "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings +9%, sales +27%, earnings are accelerating, source NSE filings.",
       "sentence": "INOXINDIA was identified under Flat Base. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "watch"
+      "signal": "watch",
+      "earnings_growth": 0.09253731343283578,
+      "sales_growth": 0.2742978758803507,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "KALYANKJIL",
@@ -287,7 +331,11 @@
       "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +64%, sales +31%, earnings are accelerating, source NSE filings.",
       "sentence": "KALYANKJIL was identified under 3-C. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "watch"
+      "signal": "watch",
+      "earnings_growth": 0.6428571428571428,
+      "sales_growth": 0.3139742663784464,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "KPRMILL",
@@ -310,7 +358,11 @@
       "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +58%, sales +19%, earnings are accelerating, source NSE filings.",
       "sentence": "KPRMILL was identified under 3-C. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "watch"
+      "signal": "watch",
+      "earnings_growth": 0.5815047021943573,
+      "sales_growth": 0.18854432822926048,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "LENSKART",
@@ -333,7 +385,11 @@
       "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +115%, sales +36%, source NSE filings.",
       "sentence": "LENSKART was identified under 3-C. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "watch"
+      "signal": "watch",
+      "earnings_growth": 1.1475409836065573,
+      "sales_growth": 0.3572677462675531,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "MEDANTA",
@@ -356,7 +412,11 @@
       "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +39%, sales +34%, earnings are accelerating, source NSE filings.",
       "sentence": "MEDANTA was identified under Flat Base. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "watch"
+      "signal": "watch",
+      "earnings_growth": 0.39388794567062835,
+      "sales_growth": 0.3364388631231907,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "PNB",
@@ -379,7 +439,11 @@
       "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings +15%, sales +8%, earnings are not accelerating, source NSE filings.",
       "sentence": "PNB was identified under Flat Base. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "watch"
+      "signal": "watch",
+      "earnings_growth": 0.15022421524663665,
+      "sales_growth": 0.08471996840625029,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "AEGISLOG",
@@ -402,7 +466,11 @@
       "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +45%, sales -4%, earnings are not accelerating, source NSE filings.",
       "sentence": "AEGISLOG was identified under VCP. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "extended"
+      "signal": "extended",
+      "earnings_growth": 0.44921875,
+      "sales_growth": -0.03516549622713061,
+      "leadership": false,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "GLAXO",
@@ -425,7 +493,11 @@
       "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +32%, sales +21%, earnings are accelerating, source NSE filings.",
       "sentence": "GLAXO was identified under VCP. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "extended"
+      "signal": "extended",
+      "earnings_growth": 0.3158593231585931,
+      "sales_growth": 0.2077984366389778,
+      "leadership": true,
+      "fund_source": "NSE filings"
     },
     {
       "symbol": "SYRMA",
@@ -450,7 +522,11 @@
       "fundamentals": "SEPA leadership: earnings and sales both clear the 25% / 20% floor. quarterly earnings +77%, sales +74%, earnings are not accelerating, source NSE filings.",
       "sentence": "SYRMA was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "suggested_on": "2026-12-07",
-      "signal": "extended"
+      "signal": "extended",
+      "earnings_growth": 0.7674418604651163,
+      "sales_growth": 0.7363666748990083,
+      "leadership": true,
+      "fund_source": "NSE filings"
     }
   ],
   "sells": [

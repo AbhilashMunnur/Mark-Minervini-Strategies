@@ -117,6 +117,10 @@ def _buy_cards(reports: list[StockReport], history: dict[str, dict] | None = Non
                 "rs_rank": report.trend.rs_rank,
                 "details": setup.details[:6],
                 "fundamentals": report.fundamentals.summary if report.fundamentals else "",
+                "earnings_growth": report.fundamentals.earnings_growth if report.fundamentals else None,
+                "sales_growth": report.fundamentals.sales_growth if report.fundamentals else None,
+                "leadership": bool(report.fundamentals.leadership) if report.fundamentals else False,
+                "fund_source": report.fundamentals.source if report.fundamentals else "",
                 "sentence": classify(report),
             }
         )
@@ -322,6 +326,30 @@ def render_html(payload: dict) -> str:
       font-weight: 600;
       font-variant-numeric: tabular-nums;
     }}
+    .chip.eps, .chip.sales {{
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      font-size: 0.8rem;
+    }}
+    .chip.eps.up, .chip.sales.up {{ background: #1f6f4a; color: #eafff3; }}
+    .chip.eps.down, .chip.sales.down {{ background: #8f2f2f; color: #ffd6d6; }}
+    .chip.eps.na, .chip.sales.na {{ background: var(--chip); color: var(--muted); }}
+    .chip.sepa-pass {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
+    .chip.sepa-fail {{ background: #5a3a12; color: #ffe4b8; font-weight: 700; }}
+    .fund-box {{
+      margin-top: 0.55rem;
+      padding: 0.55rem 0.65rem;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #141c24;
+    }}
+    .fund-box .fund-title {{
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }}
     .meta {{ color: var(--muted); font-size: 0.86rem; margin: 0.2rem 0; }}
     .details {{ margin: 0.55rem 0 0; padding-left: 1.05rem; color: var(--muted); font-size: 0.84rem; }}
     .empty {{ color: var(--muted); padding: 1.2rem 0.2rem; }}
@@ -385,6 +413,35 @@ def render_html(payload: dict) -> str:
       watch: 'watch',
     }};
 
+    function growthChip(label, value, kind) {{
+      if (value === null || value === undefined || value === '') {{
+        return `<span class="chip ${{kind}} na">${{label}} n/a</span>`;
+      }}
+      const n = Number(value);
+      const cls = n >= 0 ? 'up' : 'down';
+      return `<span class="chip ${{kind}} ${{cls}}">${{label}} ${{pct(n)}}</span>`;
+    }}
+
+    function fundBlock(item) {{
+      const hasAny = item.fundamentals || item.earnings_growth != null || item.sales_growth != null;
+      if (!hasAny) return '';
+      const sepa = item.leadership
+        ? '<span class="chip sepa-pass">SEPA pass</span>'
+        : '<span class="chip sepa-fail">SEPA weak</span>';
+      const source = item.fund_source ? `<span class="chip">${{escapeHtml(item.fund_source)}}</span>` : '';
+      return `
+        <div class="fund-box">
+          <div class="fund-title">Fundamentals (YoY)</div>
+          <div class="chips">
+            ${{growthChip('EPS', item.earnings_growth, 'eps')}}
+            ${{growthChip('Sales', item.sales_growth, 'sales')}}
+            ${{sepa}}
+            ${{source}}
+          </div>
+          ${{item.fundamentals ? `<div class="meta" style="margin-top:0.4rem">${{escapeHtml(item.fundamentals)}}</div>` : ''}}
+        </div>`;
+    }}
+
     function buyCard(item) {{
       const details = (item.details || []).map(d => `<li>${{escapeHtml(d)}}</li>`).join('');
       const suggested = formatDate(item.suggested_on || item.as_of || '');
@@ -406,7 +463,7 @@ def render_html(payload: dict) -> str:
           <div class="meta">Pivot ${{money(item.pivot)}} · ${{pct(item.pct_from_pivot)}} · ${{escapeHtml(item.trend)}}</div>
           <div class="meta">${{escapeHtml(item.status || '')}}</div>
           <div class="meta">${{escapeHtml(item.volume || '')}}</div>
-          ${{item.fundamentals ? `<div class="meta">${{escapeHtml(item.fundamentals)}}</div>` : ''}}
+          ${{fundBlock(item)}}
           ${{details ? `<ul class="details">${{details}}</ul>` : ''}}
         </article>`;
     }}
