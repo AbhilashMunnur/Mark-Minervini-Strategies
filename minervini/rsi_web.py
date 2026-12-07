@@ -6,6 +6,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+from minervini.rsi import DAILY_THRESHOLD, WEEKLY_THRESHOLD
 from minervini.rsi_scan import RsiReport
 
 
@@ -22,7 +23,6 @@ def _cards(reports: list[RsiReport]) -> list[dict]:
                 "rsi_weekly": report.rsi.rsi_weekly,
                 "daily_oversold": report.rsi.daily_oversold,
                 "weekly_oversold": report.rsi.weekly_oversold,
-                "both": report.rsi.both_oversold,
                 "status": report.rsi.status,
                 "trend": report.trend.summary(),
                 "trend_passed": report.trend.passed,
@@ -39,17 +39,22 @@ def _cards(reports: list[RsiReport]) -> list[dict]:
 
 def build_payload(reports: list[RsiReport], note: str) -> dict:
     cards = _cards(reports)
-    both = sum(1 for c in cards if c["both"])
-    sepa = sum(1 for c in cards if c["leadership"])
+    daily_hits = [c for c in cards if c["daily_oversold"]]
+    weekly_hits = [c for c in cards if c["weekly_oversold"]]
     as_of = max((r.as_of for r in reports), default="")
     return {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "as_of": as_of,
         "note": note,
+        "thresholds": {
+            "daily": DAILY_THRESHOLD,
+            "weekly": WEEKLY_THRESHOLD,
+        },
         "counts": {
-            "hits": len(cards),
-            "both": both,
-            "sepa": sepa,
+            "daily": len(daily_hits),
+            "weekly": len(weekly_hits),
+            "sepa_daily": sum(1 for c in daily_hits if c["leadership"]),
+            "sepa_weekly": sum(1 for c in weekly_hits if c["leadership"]),
         },
         "hits": cards,
     }
@@ -116,7 +121,7 @@ def render_html(payload: dict) -> str:
     }}
     .stats {{
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 0.55rem;
       padding: 0.85rem 1rem 0;
     }}
@@ -129,6 +134,25 @@ def render_html(payload: dict) -> str:
     }}
     .stat b {{ display: block; font-size: 1.15rem; }}
     .stat span {{ color: var(--muted); font-size: 0.7rem; }}
+    .filters {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      padding: 0.85rem 1rem 0.35rem;
+    }}
+    .filters button {{
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 0.4rem 0.75rem;
+      font-size: 0.8rem;
+    }}
+    .filters button.active {{
+      background: #1d3a2c;
+      border-color: #2f6b4d;
+      color: #d7ffe9;
+    }}
     main {{ padding: 0.2rem 1rem 1.5rem; }}
     .card {{
       background: var(--panel);
@@ -159,11 +183,12 @@ def render_html(payload: dict) -> str:
       background: #8f2f2f;
       color: #ffd6d6;
     }}
-    .chip.rsi.ok {{
-      background: #5a3a12;
-      color: #ffe4b8;
+    .chip.rsi.muted {{
+      background: var(--chip);
+      color: var(--muted);
+      font-weight: 600;
     }}
-    .chip.both {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
+    .chip.hit {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
     .chip.trend-pass {{ background: #1f6f4a; color: #eafff3; }}
     .chip.trend-fail {{ background: var(--chip); color: var(--muted); }}
     .chip.eps, .chip.sales {{
@@ -209,14 +234,19 @@ def render_html(payload: dict) -> str:
     <a class="active" href="./rsi.html">RSI Oversold</a>
   </div>
   <div class="stats" id="stats"></div>
+  <div class="filters" id="filters">
+    <button type="button" class="active" data-filter="daily">Daily RSI &lt; 30</button>
+    <button type="button" data-filter="weekly">Weekly RSI &lt; 35</button>
+  </div>
   <main>
     <section id="hits"></section>
   </main>
   <footer>
-    Educational RSI + SEPA screen. Not investment advice.
+    Educational RSI + SEPA screen. Lists are separate — daily and weekly are never mixed. Not investment advice.
   </footer>
   <script>
     const DATA = {data};
+    const thresholds = DATA.thresholds || {{ daily: 30, weekly: 35 }};
 
     function money(v) {{
       return '₹' + Number(v).toLocaleString('en-IN', {{ maximumFractionDigits: 2 }});
@@ -264,10 +294,12 @@ def render_html(payload: dict) -> str:
         </div>`;
     }}
 
-    function hitCard(item) {{
-      const both = item.both
-        ? '<span class="chip both">daily + weekly &lt; 30</span>'
-        : '';
+    function hitCard(item, filter) {{
+      const dailyHot = !!item.daily_oversold;
+      const weeklyHot = !!item.weekly_oversold;
+      const badge = filter === 'daily'
+        ? `<span class="chip hit">Daily &lt; ${{thresholds.daily}}</span>`
+        : `<span class="chip hit">Weekly &lt; ${{thresholds.weekly}}</span>`;
       const trendChip = item.trend_passed
         ? '<span class="chip trend-pass">Stage 2 pass</span>'
         : '<span class="chip trend-fail">Stage 2 fail</span>';
@@ -278,9 +310,9 @@ def render_html(payload: dict) -> str:
             <div class="px">${{money(item.price)}}</div>
           </div>
           <div class="chips">
-            <span class="chip rsi">Daily RSI ${{Number(item.rsi_daily).toFixed(1)}}</span>
-            <span class="chip rsi">Weekly RSI ${{Number(item.rsi_weekly).toFixed(1)}}</span>
-            ${{both}}
+            ${{badge}}
+            <span class="chip rsi ${{dailyHot ? '' : 'muted'}}">Daily RSI ${{Number(item.rsi_daily).toFixed(1)}}</span>
+            <span class="chip rsi ${{weeklyHot ? '' : 'muted'}}">Weekly RSI ${{Number(item.rsi_weekly).toFixed(1)}}</span>
             ${{trendChip}}
           </div>
           <div class="meta">${{escapeHtml(item.status || '')}}</div>
@@ -289,19 +321,42 @@ def render_html(payload: dict) -> str:
         </article>`;
     }}
 
+    function renderHits(filter) {{
+      const all = DATA.hits || [];
+      const items = all
+        .filter(item => filter === 'daily' ? item.daily_oversold : item.weekly_oversold)
+        .sort((a, b) => {{
+          const key = filter === 'daily' ? 'rsi_daily' : 'rsi_weekly';
+          return Number(a[key]) - Number(b[key]);
+        }});
+      const root = document.getElementById('hits');
+      if (!items.length) {{
+        root.innerHTML = filter === 'daily'
+          ? `<div class="empty">No names with daily RSI under ${{thresholds.daily}} today.</div>`
+          : `<div class="empty">No names with weekly RSI under ${{thresholds.weekly}} today.</div>`;
+        return;
+      }}
+      root.innerHTML = items.map(item => hitCard(item, filter)).join('');
+    }}
+
     document.getElementById('subtitle').textContent =
       `As of ${{DATA.as_of || '—'}} · updated ${{DATA.generated_at || ''}}`;
 
     const counts = DATA.counts || {{}};
     document.getElementById('stats').innerHTML = `
-      <div class="stat"><b>${{counts.both || counts.hits || 0}}</b><span>Both &lt; 30</span></div>
-      <div class="stat"><b>${{counts.sepa || 0}}</b><span>SEPA pass</span></div>
-      <div class="stat"><b>${{counts.hits || 0}}</b><span>Listed</span></div>`;
+      <div class="stat"><b>${{counts.daily || 0}}</b><span>Daily RSI &lt; ${{thresholds.daily}}</span></div>
+      <div class="stat"><b>${{counts.weekly || 0}}</b><span>Weekly RSI &lt; ${{thresholds.weekly}}</span></div>`;
 
-    const hits = document.getElementById('hits');
-    hits.innerHTML = (DATA.hits || []).length
-      ? DATA.hits.map(hitCard).join('')
-      : '<div class="empty">No names with daily and weekly RSI under 30 today.</div>';
+    let filter = 'daily';
+    renderHits(filter);
+    document.querySelectorAll('#filters button').forEach(btn => {{
+      btn.addEventListener('click', () => {{
+        document.querySelectorAll('#filters button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        filter = btn.dataset.filter;
+        renderHits(filter);
+      }});
+    }});
   </script>
 </body>
 </html>

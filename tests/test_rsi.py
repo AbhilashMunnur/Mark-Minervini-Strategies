@@ -10,8 +10,7 @@ def test_wilder_rsi_bounds():
     assert 0 <= last <= 100
 
 
-def test_detect_rsi_both_oversold_on_falling_series():
-    # Steady decline creates low RSI on daily and weekly.
+def test_detect_rsi_marks_daily_and_weekly_separately():
     dates = pd.bdate_range("2023-01-01", periods=260)
     close = pd.Series([200 - i * 0.35 for i in range(260)], index=dates)
     frame = pd.DataFrame(
@@ -23,8 +22,9 @@ def test_detect_rsi_both_oversold_on_falling_series():
             "Volume": 1_000_000,
         }
     )
-    setup = detect_rsi(frame, threshold=30.0)
+    setup = detect_rsi(frame, daily_threshold=30.0, weekly_threshold=35.0)
     assert setup is not None
     assert setup.rsi_daily < 30
-    assert setup.rsi_weekly < 30
-    assert setup.both_oversold
+    assert setup.rsi_weekly < 35
+    assert setup.daily_oversold is True
+    assert setup.weekly_oversold is True

@@ -9,6 +9,9 @@ import pandas as pd
 
 from minervini.patterns import to_weekly
 
+DAILY_THRESHOLD = 30.0
+WEEKLY_THRESHOLD = 35.0
+
 
 @dataclass
 class RsiSetup:
@@ -17,10 +20,6 @@ class RsiSetup:
     daily_oversold: bool
     weekly_oversold: bool
     status: str
-
-    @property
-    def both_oversold(self) -> bool:
-        return self.daily_oversold and self.weekly_oversold
 
 
 def wilder_rsi(close: pd.Series, period: int = 14) -> pd.Series:
@@ -42,7 +41,8 @@ def detect_rsi(
     daily: pd.DataFrame,
     *,
     period: int = 14,
-    threshold: float = 30.0,
+    daily_threshold: float = DAILY_THRESHOLD,
+    weekly_threshold: float = WEEKLY_THRESHOLD,
 ) -> RsiSetup | None:
     """Return the latest RSI reading when enough history exists."""
     if daily is None or len(daily) < period + 5:
@@ -64,19 +64,13 @@ def detect_rsi(
     if not np.isfinite(rsi_w):
         return None
 
-    daily_os = rsi_d < threshold
-    weekly_os = rsi_w < threshold
-    if daily_os and weekly_os:
-        status = (
-            f"Both timeframes oversold: daily RSI {rsi_d:.1f} and weekly RSI {rsi_w:.1f} "
-            f"are under {threshold:.0f}."
-        )
-    elif daily_os:
-        status = f"Daily RSI {rsi_d:.1f} is under {threshold:.0f}; weekly RSI {rsi_w:.1f} is not."
-    elif weekly_os:
-        status = f"Weekly RSI {rsi_w:.1f} is under {threshold:.0f}; daily RSI {rsi_d:.1f} is not."
-    else:
-        status = f"Neither timeframe is oversold (daily {rsi_d:.1f}, weekly {rsi_w:.1f})."
+    daily_os = rsi_d < daily_threshold
+    weekly_os = rsi_w < weekly_threshold
+    parts = [
+        f"Daily RSI {rsi_d:.1f} ({'under' if daily_os else 'above'} {daily_threshold:.0f})",
+        f"Weekly RSI {rsi_w:.1f} ({'under' if weekly_os else 'above'} {weekly_threshold:.0f})",
+    ]
+    status = ". ".join(parts) + "."
 
     return RsiSetup(
         rsi_daily=rsi_d,

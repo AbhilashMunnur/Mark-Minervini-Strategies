@@ -7,7 +7,12 @@ from dataclasses import dataclass
 import pandas as pd
 
 from minervini.fundamentals import Fundamentals, load_fundamentals
-from minervini.rsi import RsiSetup, detect_rsi
+from minervini.rsi import (
+    DAILY_THRESHOLD,
+    WEEKLY_THRESHOLD,
+    RsiSetup,
+    detect_rsi,
+)
 from minervini.trend import TrendTemplate, evaluate_trend, percentile_ranks, relative_strength_score
 
 
@@ -29,9 +34,13 @@ def build_rsi_reports(
     with_fundamentals: bool = True,
     source: str = "angel",
     benchmark: str = "Nifty 50",
-    both_only: bool = True,
-    threshold: float = 30.0,
+    daily_threshold: float = DAILY_THRESHOLD,
+    weekly_threshold: float = WEEKLY_THRESHOLD,
 ) -> list[RsiReport]:
+    """Keep names that hit daily RSI < daily_threshold OR weekly RSI < weekly_threshold.
+
+    The two conditions are tracked separately and never required together.
+    """
     requested = symbols or list(frames.keys())
     requested = list(dict.fromkeys(s.upper().removesuffix(".NS").removesuffix(".BO") for s in requested))
     scores = {}
@@ -49,12 +58,14 @@ def build_rsi_reports(
         frame = frames.get(symbol)
         if frame is None:
             continue
-        setup = detect_rsi(frame, threshold=threshold)
+        setup = detect_rsi(
+            frame,
+            daily_threshold=daily_threshold,
+            weekly_threshold=weekly_threshold,
+        )
         if setup is None:
             continue
-        if both_only and not setup.both_oversold:
-            continue
-        if not both_only and not (setup.daily_oversold or setup.weekly_oversold):
+        if not (setup.daily_oversold or setup.weekly_oversold):
             continue
         trend = evaluate_trend(
             frame,
@@ -80,11 +91,5 @@ def build_rsi_reports(
                 fundamentals=fundamentals,
             )
         )
-    reports.sort(
-        key=lambda item: (
-            0 if item.rsi.both_oversold else 1,
-            item.rsi.rsi_daily,
-            item.symbol,
-        )
-    )
+    reports.sort(key=lambda item: (item.rsi.rsi_daily, item.symbol))
     return reports

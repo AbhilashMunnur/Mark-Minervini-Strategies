@@ -83,10 +83,9 @@ def main() -> int:
         symbols=symbols,
         with_fundamentals=not args.no_fundamentals,
         source="angel" if args.source == "angel" else "yahoo",
-        both_only=True,
     )
     rsi_note = (
-        f"Nifty 500 · daily RSI < 30 and weekly RSI < 30 · "
+        f"Nifty 500 · separate lists: daily RSI < 30, weekly RSI < 35 · "
         f"SEPA earnings/sales from NSE filings · {len(frames)} symbols with data. "
         "Educational scan only."
     )
