@@ -59,8 +59,8 @@ def shorten_blurb(text: str, limit: int = 180) -> str:
         )
     ) and not bool(
         re.search(
-            r"\b(radar|defence|defense|pharma|bank|cement|steel|software|auto|chemical|"
-            r"hospital|insurance|API|avionics|sonar|missile|telemetr)\b",
+            r"\b(radar|defence|defense|pharma|pharmaceutical|bank|cement|steel|software|auto|"
+            r"chemical|hospital|insurance|APIs?|avionics|sonar|missile|telemetr|active pharmaceutical)\b",
             blurb,
             flags=re.I,
         )
@@ -69,7 +69,15 @@ def shorten_blurb(text: str, limit: int = 180) -> str:
     if generic and len(parts) > 1:
         second = parts[1]
         lower = second.lower()
-        for prefix in ("the company offers ", "it offers ", "the company provides ", "it provides "):
+        for prefix in (
+            "the company offers ",
+            "it offers ",
+            "the company provides ",
+            "it provides ",
+            "it also provides ",
+            "the company also provides ",
+            "it also offers ",
+        ):
             if lower.startswith(prefix):
                 second = second[len(prefix) :].strip()
                 if second:
@@ -77,10 +85,14 @@ def shorten_blurb(text: str, limit: int = 180) -> str:
                 break
         # Lead with products when the opener is vague.
         if second:
-            name_match = re.match(r"^(.+?)\s+(designs?|develops?|manufactures?|assembles?|engages)\b", blurb, flags=re.I)
+            name_match = re.match(
+                r"^(.+?)\s+(designs?|develops?|manufactures?|assembles?|engages)\b",
+                blurb,
+                flags=re.I,
+            )
             name = name_match.group(1) if name_match else ""
             if name:
-                blurb = f"{name} offers {second[0].lower() + second[1:]}" if second else blurb
+                blurb = f"{name} offers {second[0].lower() + second[1:]}"
             else:
                 blurb = f"{blurb} {second}"
     elif len(blurb) < 100 and len(parts) > 1:
