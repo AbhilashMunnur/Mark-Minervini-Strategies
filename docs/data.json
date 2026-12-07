@@ -155,7 +155,7 @@
       "fund_source": "NSE filings",
       "sentence": "CYIENTDLM was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "DIVISLAB",
@@ -302,7 +302,7 @@
       "fund_source": "NSE filings",
       "sentence": "HIKAL was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "sector": "Healthcare",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "MARINE",
@@ -332,7 +332,7 @@
       "fund_source": "NSE filings",
       "sentence": "MARINE was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "NILKAMAL",
@@ -361,7 +361,7 @@
       "fund_source": "NSE filings",
       "sentence": "NILKAMAL was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Consumer Durables",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "OPTIEMUS",
@@ -391,7 +391,7 @@
       "fund_source": "NSE filings",
       "sentence": "OPTIEMUS was identified under Low Cheat, VCP. Stage 2 Trend Template passed.",
       "sector": "Telecom",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "PERSISTENT",
@@ -537,7 +537,7 @@
       "fund_source": "NSE filings",
       "sentence": "ROLEXRINGS was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Auto",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "ROSSTECH",
@@ -568,7 +568,7 @@
       "fund_source": "NSE filings",
       "sentence": "ROSSTECH was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SAREGAMA",
@@ -655,7 +655,7 @@
       "fund_source": "NSE filings",
       "sentence": "TALBROAUTO was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Auto",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "TI",
@@ -1123,7 +1123,7 @@
       "fund_source": "NSE filings",
       "sentence": "SETL was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SYRMA",
@@ -1307,7 +1307,7 @@
       "fund_source": "NSE filings",
       "sentence": "AGI was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "APLAPOLLO",
@@ -1356,7 +1356,7 @@
       "fund_source": "NSE filings",
       "sentence": "APOLLOPIPE was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "AQYLON",
@@ -1385,7 +1385,7 @@
       "fund_source": "NSE filings",
       "sentence": "AQYLON was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell.",
       "sector": "Media",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "ARVINDFASN",
@@ -1513,7 +1513,7 @@
       "fund_source": "NSE filings",
       "sentence": "BBL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "BHARTIHEXA",
@@ -1871,7 +1871,7 @@
       "fund_source": "NSE filings",
       "sentence": "FDC was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
       "sector": "Healthcare",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "FEDFINA",
@@ -1946,7 +1946,7 @@
       "fund_source": "NSE filings",
       "sentence": "GARFIBRES was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Textiles",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "GMRAIRPORT",
@@ -2097,7 +2097,7 @@
       "fund_source": "NSE filings",
       "sentence": "GULFOILLUB was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Oil & Gas",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "GVT&D",
@@ -2372,7 +2372,7 @@
       "fund_source": "NSE filings",
       "sentence": "LANDMARK was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "LINDEINDIA",
@@ -2501,7 +2501,7 @@
       "fund_source": "NSE filings",
       "sentence": "MANINFRA was flagged under Stage 3/4 Breakdown, Failed Breakout. Urgency: sell.",
       "sector": "Realty",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "MGL",
@@ -2605,7 +2605,7 @@
       "fund_source": "NSE filings",
       "sentence": "NPST was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "ONESOURCE",
@@ -2659,7 +2659,7 @@
       "fund_source": "NSE filings",
       "sentence": "ORIENTELEC was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Consumer Durables",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "PIRAMALFIN",
@@ -2737,7 +2737,7 @@
       "fund_source": "NSE filings",
       "sentence": "REPCOHOME was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "RESPONIND",
@@ -2820,7 +2820,7 @@
       "fund_source": "NSE filings",
       "sentence": "SANGHVIMOV was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell.",
       "sector": "Services",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SATIN",
@@ -2847,7 +2847,7 @@
       "fund_source": "NSE filings",
       "sentence": "SATIN was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SEAMECLTD",
@@ -2871,7 +2871,7 @@
       "fund_source": "NSE filings",
       "sentence": "SEAMECLTD was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Services",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SEDEMAC",
@@ -3005,7 +3005,7 @@
       "fund_source": "NSE filings",
       "sentence": "SPORTKING was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell.",
       "sector": "Textiles",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SSWL",
@@ -3032,7 +3032,7 @@
       "fund_source": "NSE filings",
       "sentence": "SSWL was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SUNTECK",
@@ -3313,7 +3313,7 @@
       "fund_source": "NSE filings",
       "sentence": "VADILALIND was flagged under Failed Breakout. Urgency: sell.",
       "sector": "FMCG",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "WELSPUNLIV",
@@ -3536,7 +3536,7 @@
       "fund_source": "NSE filings",
       "sentence": "CARRARO was flagged under Climax Top. Urgency: trim.",
       "sector": "Auto",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "CHEMPLASTS",
@@ -3562,7 +3562,7 @@
       "fund_source": "NSE filings",
       "sentence": "CHEMPLASTS was flagged under Climax Top. Urgency: trim.",
       "sector": "Chemicals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "CRAFTSMAN",
@@ -3710,7 +3710,7 @@
       "fund_source": "NSE filings",
       "sentence": "EMUDHRA was flagged under Climax Top. Urgency: trim.",
       "sector": "IT",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "GMMPFAUDLR",
@@ -3736,7 +3736,7 @@
       "fund_source": "NSE filings",
       "sentence": "GMMPFAUDLR was flagged under Climax Top. Urgency: trim.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "GRAPHITE",
@@ -4108,7 +4108,7 @@
       "fund_source": "NSE filings",
       "sentence": "SASKEN was flagged under Climax Top. Urgency: trim.",
       "sector": "IT",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SJS",
@@ -4156,7 +4156,7 @@
       "fund_source": "NSE filings",
       "sentence": "SMSPHARMA was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Healthcare",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SOUTHBANK",
@@ -4228,7 +4228,7 @@
       "fund_source": "NSE filings",
       "sentence": "WHEELS was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Auto",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "ADFFOODS",
@@ -4254,7 +4254,7 @@
       "fund_source": "NSE filings",
       "sentence": "ADFFOODS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "FMCG",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "ANANTRAJ",
@@ -4306,7 +4306,7 @@
       "fund_source": "NSE filings",
       "sentence": "ANTELOPUS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Oil & Gas",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "APTUS",
@@ -4412,7 +4412,7 @@
       "fund_source": "Yahoo",
       "sentence": "AYE was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "BLUESTONE",
@@ -4464,7 +4464,7 @@
       "fund_source": "Yahoo",
       "sentence": "BUILDPRO was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Services",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "CAMLINFINE",
@@ -4490,7 +4490,7 @@
       "fund_source": "NSE filings",
       "sentence": "CAMLINFINE was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "CAPACITE",
@@ -4516,7 +4516,7 @@
       "fund_source": "NSE filings",
       "sentence": "CAPACITE was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Construction",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "CARTRADE",
@@ -4619,7 +4619,7 @@
       "fund_source": "NSE filings",
       "sentence": "CONFIPET was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Oil & Gas",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "CREDITACC",
@@ -4671,7 +4671,7 @@
       "fund_source": "Yahoo",
       "sentence": "DECNGOLD was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Metals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "DEEDEV",
@@ -4697,7 +4697,7 @@
       "fund_source": "NSE filings",
       "sentence": "DEEDEV was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "DIVGIITTS",
@@ -4724,7 +4724,7 @@
       "fund_source": "NSE filings",
       "sentence": "DIVGIITTS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Auto",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "E2E",
@@ -4856,7 +4856,7 @@
       "fund_source": "NSE filings",
       "sentence": "EMSLIMITED was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Utilities",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "EXICOM",
@@ -4882,7 +4882,7 @@
       "fund_source": "NSE filings",
       "sentence": "EXICOM was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "FISCHER",
@@ -4908,7 +4908,7 @@
       "fund_source": "NSE filings",
       "sentence": "FISCHER was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Healthcare",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "GUJALKALI",
@@ -5013,7 +5013,7 @@
       "fund_source": "NSE filings",
       "sentence": "HIRECT was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "IFCI",
@@ -5065,7 +5065,7 @@
       "fund_source": "Yahoo",
       "sentence": "INA was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "INDIAGLYCO",
@@ -5118,7 +5118,7 @@
       "fund_source": "NSE filings",
       "sentence": "INDOTECH was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "INDOTHAI",
@@ -5144,7 +5144,7 @@
       "fund_source": "NSE filings",
       "sentence": "INDOTHAI was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "INOXWIND",
@@ -5222,7 +5222,7 @@
       "fund_source": "NSE filings",
       "sentence": "JINDWORLD was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Textiles",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "JSFB",
@@ -5299,7 +5299,7 @@
       "fund_source": "NSE filings",
       "sentence": "KPEL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Power",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "KRN",
@@ -5376,7 +5376,7 @@
       "fund_source": "NSE filings",
       "sentence": "MANINDS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "NIACL",
@@ -5427,7 +5427,7 @@
       "fund_source": "NSE filings",
       "sentence": "NIITMTS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Services",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "NILKAMAL",
@@ -5453,7 +5453,7 @@
       "fund_source": "NSE filings",
       "sentence": "NILKAMAL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Durables",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "NOCIL",
@@ -5479,7 +5479,7 @@
       "fund_source": "NSE filings",
       "sentence": "NOCIL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "PFOCUS",
@@ -5556,7 +5556,7 @@
       "fund_source": "NSE filings",
       "sentence": "PREMEXPLN was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "PRESTIGE",
@@ -5632,7 +5632,7 @@
       "fund_source": "NSE filings",
       "sentence": "RHETAN was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "RISHABH",
@@ -5658,7 +5658,7 @@
       "fund_source": "NSE filings",
       "sentence": "RISHABH was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "RRKABEL",
@@ -5735,7 +5735,7 @@
       "fund_source": "NSE filings",
       "sentence": "STALLION was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SUMICHEM",
@@ -5916,7 +5916,7 @@
       "fund_source": "NSE filings",
       "sentence": "TIRUMALCHM was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "TURTLEMINT",
@@ -5941,7 +5941,7 @@
       "fund_source": "Yahoo",
       "sentence": "TURTLEMINT was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "UNIVCABLES",
@@ -5967,7 +5967,7 @@
       "fund_source": "NSE filings",
       "sentence": "UNIVCABLES was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "UTKARSHBNK",
@@ -5993,7 +5993,7 @@
       "fund_source": "NSE filings",
       "sentence": "UTKARSHBNK was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Bank",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "V2RETAIL",
@@ -6045,7 +6045,7 @@
       "fund_source": "NSE filings",
       "sentence": "VENUSPIPES was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "WSTCSTPAPR",
@@ -6071,7 +6071,7 @@
       "fund_source": "NSE filings",
       "sentence": "WSTCSTPAPR was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Forest",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "YESBANK",

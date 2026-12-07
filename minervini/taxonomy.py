@@ -118,7 +118,8 @@ def _cap_for(symbol: str, buckets: dict[str, set[str]]) -> str:
         return "Small Cap"
     if symbol in buckets["micro"]:
         return "Micro Cap"
-    return "Other"
+    # Remaining Nifty 1000 names sit below the official Microcap 250 cut.
+    return "Micro Cap"
 
 
 def _load_fresh() -> dict[str, dict[str, str]]:

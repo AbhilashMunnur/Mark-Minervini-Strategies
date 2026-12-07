@@ -151,7 +151,7 @@
       "leadership": false,
       "fund_source": "Yahoo",
       "sector": "Services",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "TMB",
@@ -311,7 +311,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "FMCG",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "HDBFS",
@@ -471,7 +471,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "FMCG",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "VSTTILLERS",
@@ -491,7 +491,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "THANGAMAYL",
@@ -531,7 +531,7 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "IMFA",
@@ -571,7 +571,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Finance",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "CARYSIL",
@@ -591,7 +591,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "DBREALTY",
@@ -671,7 +671,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Bank",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SUZLON",
@@ -811,7 +811,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Services",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "ATUL",
@@ -851,7 +851,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Construction",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "HIRECT",
@@ -871,7 +871,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "VIPIND",
@@ -991,7 +991,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Metals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "RHETAN",
@@ -1011,7 +1011,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "JBMA",
@@ -1071,7 +1071,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "FMCG",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "HPL",
@@ -1091,7 +1091,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "SWIGGY",
@@ -1151,7 +1151,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Power",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "ASHAPURMIN",
@@ -1211,7 +1211,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Chemicals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "ABFRL",
@@ -1251,7 +1251,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "TIRUMALCHM",
@@ -1271,7 +1271,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Chemicals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "NLCINDIA",
@@ -1431,7 +1431,7 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "RPOWER",
@@ -1471,7 +1471,7 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "VESUVIUS",
@@ -1551,7 +1551,7 @@
       "leadership": false,
       "fund_source": "Yahoo",
       "sector": "Finance",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "IPL",
@@ -1571,7 +1571,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Chemicals",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "FISCHER",
@@ -1591,7 +1591,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Healthcare",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "RTNPOWER",
@@ -1731,7 +1731,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Other"
+      "cap": "Micro Cap"
     },
     {
       "symbol": "JSLL",
@@ -1771,7 +1771,7 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Media",
-      "cap": "Other"
+      "cap": "Micro Cap"
     }
   ]
 }
