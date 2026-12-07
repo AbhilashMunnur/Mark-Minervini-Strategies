@@ -53,29 +53,36 @@ def shorten_blurb(text: str, limit: int = 180) -> str:
     blurb = parts[0]
     generic = bool(
         re.search(
-            r"\b(designs?, develops?, manufactures?|engages in|provides?|offers?|operates)\b",
+            r"\b(designs?|develops?|manufactures?|assembles?|engages in|provides?|offers?|operates)\b",
             blurb,
             flags=re.I,
         )
     ) and not bool(
         re.search(
-            r"\b(radar|defence|defense|pharma|bank|cement|steel|software|auto|chemical|hospital|insurance|API|avionics)\b",
+            r"\b(radar|defence|defense|pharma|bank|cement|steel|software|auto|chemical|"
+            r"hospital|insurance|API|avionics|sonar|missile|telemetr)\b",
             blurb,
             flags=re.I,
         )
     )
-    # If the opener is generic, pull product/activity detail from the next sentence.
+    # If the opener is generic, prefer a product/activity sentence.
     if generic and len(parts) > 1:
         second = parts[1]
-        if second.lower().startswith("the company offers"):
-            second = second[len("The company offers") :].strip()
-            if second:
-                second = second[0].upper() + second[1:]
-        if second.lower().startswith("it offers"):
-            second = second[len("It offers") :].strip()
-            if second:
-                second = second[0].upper() + second[1:]
-        blurb = f"{blurb} {second}"
+        lower = second.lower()
+        for prefix in ("the company offers ", "it offers ", "the company provides ", "it provides "):
+            if lower.startswith(prefix):
+                second = second[len(prefix) :].strip()
+                if second:
+                    second = second[0].upper() + second[1:]
+                break
+        # Lead with products when the opener is vague.
+        if second:
+            name_match = re.match(r"^(.+?)\s+(designs?|develops?|manufactures?|assembles?|engages)\b", blurb, flags=re.I)
+            name = name_match.group(1) if name_match else ""
+            if name:
+                blurb = f"{name} offers {second[0].lower() + second[1:]}" if second else blurb
+            else:
+                blurb = f"{blurb} {second}"
     elif len(blurb) < 100 and len(parts) > 1:
         blurb = f"{blurb} {parts[1]}"
     blurb = blurb.rstrip(".")
