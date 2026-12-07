@@ -26,6 +26,7 @@ def _cards(reports: list[RsiReport]) -> list[dict]:
                 "daily_oversold": report.rsi.daily_oversold,
                 "weekly_oversold": report.rsi.weekly_oversold,
                 "status": report.rsi.status,
+                "company": tags.get("company") or "",
                 "sector": tags["sector"],
                 "cap": tags["cap"],
                 "trend": report.trend.summary(),
@@ -172,6 +173,11 @@ def render_html(payload: dict) -> str:
       align-items: baseline;
     }}
     .sym {{ font-size: 1.08rem; font-weight: 700; letter-spacing: 0.02em; }}
+    .company {{
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin: 0.2rem 0 0.15rem;
+    }}
     .px {{ color: var(--muted); font-variant-numeric: tabular-nums; }}
     .chips {{ display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0; }}
     .chip {{
@@ -330,12 +336,16 @@ def render_html(payload: dict) -> str:
       const trendChip = item.trend_passed
         ? '<span class="chip trend-pass">Stage 2 pass</span>'
         : '<span class="chip trend-fail">Stage 2 fail</span>';
+      const company = item.company
+        ? `<div class="company">${{escapeHtml(item.company)}}</div>`
+        : '';
       return `
         <article class="card">
           <div class="row">
             <div class="sym">${{escapeHtml(item.symbol)}}</div>
             <div class="px">${{money(item.price)}}</div>
           </div>
+          ${{company}}
           <div class="chips">
             ${{categoryChips(item)}}
             ${{badge}}

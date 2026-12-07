@@ -31,7 +31,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "IT",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Tech Mahindra Ltd."
     },
     {
       "symbol": "LLOYDSME",
@@ -51,7 +52,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Metals",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Lloyds Metals And Energy Ltd."
     },
     {
       "symbol": "IONEXCHANG",
@@ -71,7 +73,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Utilities",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Ion Exchange (India) Ltd."
     },
     {
       "symbol": "RRKABEL",
@@ -91,7 +94,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "R R Kabel Ltd."
     },
     {
       "symbol": "PICCADIL",
@@ -111,7 +115,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Piccadily Agro Industries Ltd."
     },
     {
       "symbol": "VAIBHAVGBL",
@@ -131,7 +136,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Vaibhav Global Ltd."
     },
     {
       "symbol": "BUILDPRO",
@@ -151,7 +157,8 @@
       "leadership": false,
       "fund_source": "Yahoo",
       "sector": "Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Shankara Buildpro Ltd."
     },
     {
       "symbol": "TMB",
@@ -171,7 +178,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Bank",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Tamilnad Mercantile Bank Ltd."
     },
     {
       "symbol": "EQUITASBNK",
@@ -191,7 +199,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Bank",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Equitas Small Finance Bank Ltd."
     },
     {
       "symbol": "FIVESTAR",
@@ -211,7 +220,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Five-Star Business Finance Ltd."
     },
     {
       "symbol": "HOMEFIRST",
@@ -231,7 +241,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Home First Finance Company India Ltd."
     },
     {
       "symbol": "CGCL",
@@ -251,7 +262,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Capri Global Capital Ltd."
     },
     {
       "symbol": "PNCINFRA",
@@ -271,7 +283,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Construction",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "PNC Infratech Ltd."
     },
     {
       "symbol": "FEDFINA",
@@ -291,7 +304,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Bank",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Fedbank Financial Services Ltd."
     },
     {
       "symbol": "GRMOVER",
@@ -311,7 +325,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "GRM Overseas Ltd."
     },
     {
       "symbol": "HDBFS",
@@ -331,7 +346,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Finance",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "HDB Financial Services Ltd."
     },
     {
       "symbol": "APLAPOLLO",
@@ -351,7 +367,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "APL Apollo Tubes Ltd."
     },
     {
       "symbol": "KEC",
@@ -371,7 +388,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Construction",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Kec International Ltd."
     },
     {
       "symbol": "CHENNPETRO",
@@ -391,7 +409,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Oil & Gas",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Chennai Petroleum Corporation Ltd."
     },
     {
       "symbol": "INOXWIND",
@@ -411,7 +430,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Inox Wind Ltd."
     },
     {
       "symbol": "RATEGAIN",
@@ -431,7 +451,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "IT",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Rategain Travel Technologies Ltd."
     },
     {
       "symbol": "CREDITACC",
@@ -451,7 +472,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "CreditAccess Grameen Ltd."
     },
     {
       "symbol": "TRUALT",
@@ -471,7 +493,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "TruAlt Bioenergy Ltd."
     },
     {
       "symbol": "VSTTILLERS",
@@ -491,7 +514,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "V.S.T Tillers Tractors Ltd."
     },
     {
       "symbol": "THANGAMAYL",
@@ -511,7 +535,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Thangamayil Jewellery Ltd."
     },
     {
       "symbol": "STOVEKRAFT",
@@ -531,7 +556,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Stove Kraft Ltd."
     },
     {
       "symbol": "IMFA",
@@ -551,7 +577,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Metals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Indian Metals & Ferro Alloys Ltd."
     },
     {
       "symbol": "INDOTHAI",
@@ -571,7 +598,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Finance",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Indo Thai Securities Ltd."
     },
     {
       "symbol": "CARYSIL",
@@ -591,7 +619,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Carysil Ltd."
     },
     {
       "symbol": "DBREALTY",
@@ -611,7 +640,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Realty",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "VALOR ESTATE Ltd."
     },
     {
       "symbol": "RALLIS",
@@ -631,7 +661,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Rallis India Ltd."
     },
     {
       "symbol": "CHAMBLFERT",
@@ -651,7 +682,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Chemicals",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Chambal Fertilizers & Chemicals Ltd."
     },
     {
       "symbol": "UTKARSHBNK",
@@ -671,7 +703,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Bank",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Utkarsh Small Finance Bank Ltd."
     },
     {
       "symbol": "SUZLON",
@@ -691,7 +724,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Suzlon Energy Ltd."
     },
     {
       "symbol": "APTUS",
@@ -711,7 +745,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Aptus Value Housing Finance India Ltd."
     },
     {
       "symbol": "AIAENG",
@@ -731,7 +766,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "AIA Engineering Ltd."
     },
     {
       "symbol": "AAVAS",
@@ -751,7 +787,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Aavas Financiers Ltd."
     },
     {
       "symbol": "PIIND",
@@ -771,7 +808,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Chemicals",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "PI Industries Ltd."
     },
     {
       "symbol": "INDIACEM",
@@ -791,7 +829,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Cement",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "India Cements Ltd."
     },
     {
       "symbol": "RTNINDIA",
@@ -811,7 +850,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "RattanIndia Enterprises Ltd."
     },
     {
       "symbol": "ATUL",
@@ -831,7 +871,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Chemicals",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Atul Ltd."
     },
     {
       "symbol": "GKENERGY",
@@ -851,7 +892,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Construction",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "GK Energy Ltd."
     },
     {
       "symbol": "HIRECT",
@@ -871,7 +913,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Hirect Ltd."
     },
     {
       "symbol": "VIPIND",
@@ -891,7 +934,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "V.I.P. Industries Ltd."
     },
     {
       "symbol": "BATAINDIA",
@@ -911,7 +955,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Bata India Ltd."
     },
     {
       "symbol": "ASTRAL",
@@ -931,7 +976,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Astral Ltd."
     },
     {
       "symbol": "CMRGREEN",
@@ -951,7 +997,8 @@
       "leadership": false,
       "fund_source": "Yahoo",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "CMR Green Technologies Ltd."
     },
     {
       "symbol": "HONAUT",
@@ -971,7 +1018,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Honeywell Automation India Ltd."
     },
     {
       "symbol": "POCL",
@@ -991,7 +1039,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Metals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Pondy Oxides & Chemicals Ltd."
     },
     {
       "symbol": "RHETAN",
@@ -1011,7 +1060,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Rhetan TMT Ltd."
     },
     {
       "symbol": "JBMA",
@@ -1031,7 +1081,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Auto",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "JBM Auto Ltd."
     },
     {
       "symbol": "KEI",
@@ -1051,7 +1102,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "KEI Industries Ltd."
     },
     {
       "symbol": "VSTIND",
@@ -1071,7 +1123,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "VST Industries Ltd."
     },
     {
       "symbol": "HPL",
@@ -1091,7 +1144,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "HPL Electric & Power Ltd."
     },
     {
       "symbol": "SWIGGY",
@@ -1111,7 +1165,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Services",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Swiggy Ltd."
     },
     {
       "symbol": "REFEX",
@@ -1131,7 +1186,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Utilities",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Refex Industries Ltd."
     },
     {
       "symbol": "KPEL",
@@ -1151,7 +1207,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Power",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "K.P. Energy Ltd."
     },
     {
       "symbol": "ASHAPURMIN",
@@ -1171,7 +1228,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Metals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Ashapura Minechem Ltd."
     },
     {
       "symbol": "KSB",
@@ -1191,7 +1249,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "KSB Ltd."
     },
     {
       "symbol": "CAMLINFINE",
@@ -1211,7 +1270,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Camlin Fine Sciences Ltd."
     },
     {
       "symbol": "ABFRL",
@@ -1231,7 +1291,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Aditya Birla Fashion and Retail Ltd."
     },
     {
       "symbol": "EPACK",
@@ -1251,7 +1312,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "EPACK Durable Ltd."
     },
     {
       "symbol": "TIRUMALCHM",
@@ -1271,7 +1333,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Thirumalai Chemicals Ltd."
     },
     {
       "symbol": "NLCINDIA",
@@ -1291,7 +1354,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Power",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "NLC India Ltd."
     },
     {
       "symbol": "INDIAGLYCO",
@@ -1311,7 +1375,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "India Glycols Ltd."
     },
     {
       "symbol": "INDIAMART",
@@ -1331,7 +1396,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Services",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Indiamart Intermesh Ltd."
     },
     {
       "symbol": "V2RETAIL",
@@ -1351,7 +1417,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "V2 Retail Ltd."
     },
     {
       "symbol": "THERMAX",
@@ -1371,7 +1438,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Thermax Ltd."
     },
     {
       "symbol": "RAYMONDLSL",
@@ -1391,7 +1459,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Textiles",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Raymond Lifestyle Ltd."
     },
     {
       "symbol": "TMPV",
@@ -1411,7 +1480,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Auto",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Tata Motors Passenger Vehicles Ltd."
     },
     {
       "symbol": "SERVOTECH",
@@ -1431,7 +1501,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Servotech Renewable Power System Ltd."
     },
     {
       "symbol": "RPOWER",
@@ -1451,7 +1522,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Power",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Reliance Power Ltd."
     },
     {
       "symbol": "SYMPHONY",
@@ -1471,7 +1543,8 @@
       "leadership": true,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Symphony Ltd."
     },
     {
       "symbol": "VESUVIUS",
@@ -1491,7 +1564,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Vesuvius India Ltd."
     },
     {
       "symbol": "SHILCTECH",
@@ -1511,7 +1585,8 @@
       "leadership": false,
       "fund_source": "Yahoo",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Shilchar Technologies Ltd."
     },
     {
       "symbol": "NMDC",
@@ -1531,7 +1606,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Metals",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "NMDC Ltd."
     },
     {
       "symbol": "TURTLEMINT",
@@ -1551,7 +1627,8 @@
       "leadership": false,
       "fund_source": "Yahoo",
       "sector": "Finance",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Turtlemint Fintech Solutions Ltd."
     },
     {
       "symbol": "IPL",
@@ -1571,7 +1648,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "India Pesticides Ltd."
     },
     {
       "symbol": "FISCHER",
@@ -1591,7 +1669,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Healthcare",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Fischer Medical Ventures Ltd."
     },
     {
       "symbol": "RTNPOWER",
@@ -1611,7 +1690,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Power",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "RattanIndia Power Ltd."
     },
     {
       "symbol": "MEDPLUS",
@@ -1631,7 +1711,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Medplus Health Services Ltd."
     },
     {
       "symbol": "CESC",
@@ -1651,7 +1732,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Power",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "CESC Ltd."
     },
     {
       "symbol": "AFCONS",
@@ -1671,7 +1753,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Construction",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Afcons Infrastructure Ltd."
     },
     {
       "symbol": "LATENTVIEW",
@@ -1691,7 +1774,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "IT",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Latent View Analytics Ltd."
     },
     {
       "symbol": "HGINFRA",
@@ -1711,7 +1795,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Construction",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "H.G. Infra Engineering Ltd."
     },
     {
       "symbol": "BAJAJELEC",
@@ -1731,7 +1816,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Bajaj Electricals Ltd"
     },
     {
       "symbol": "JSLL",
@@ -1751,7 +1837,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Jeena Sikho Lifecare Ltd."
     },
     {
       "symbol": "AQYLON",
@@ -1771,7 +1858,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "sector": "Media",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Aqylon Nexus Ltd."
     }
   ]
 }

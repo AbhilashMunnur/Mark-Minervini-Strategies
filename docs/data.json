@@ -38,7 +38,8 @@
       "fund_source": "NSE filings",
       "sentence": "NEULANDLAB was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Healthcare",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Neuland Laboratories Ltd."
     },
     {
       "symbol": "ABCAPITAL",
@@ -67,7 +68,8 @@
       "fund_source": "NSE filings",
       "sentence": "ABCAPITAL was identified under Cup with Handle. Stage 2 Trend Template passed.",
       "sector": "Finance",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Aditya Birla Capital Ltd."
     },
     {
       "symbol": "APOLLO",
@@ -96,7 +98,8 @@
       "fund_source": "NSE filings",
       "sentence": "APOLLO was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Apollo Micro Systems Ltd."
     },
     {
       "symbol": "CPPLUS",
@@ -125,7 +128,8 @@
       "fund_source": "NSE filings",
       "sentence": "CPPLUS was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Aditya Infotech Ltd."
     },
     {
       "symbol": "CYIENTDLM",
@@ -155,7 +159,8 @@
       "fund_source": "NSE filings",
       "sentence": "CYIENTDLM was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Cyient DLM Ltd."
     },
     {
       "symbol": "DIVISLAB",
@@ -184,7 +189,8 @@
       "fund_source": "NSE filings",
       "sentence": "DIVISLAB was identified under Flat Base. Stage 2 Trend Template passed.",
       "sector": "Healthcare",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Divi's Laboratories Ltd."
     },
     {
       "symbol": "ENGINERSIN",
@@ -214,7 +220,8 @@
       "fund_source": "NSE filings",
       "sentence": "ENGINERSIN was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Construction",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Engineers India Ltd."
     },
     {
       "symbol": "ENTERO",
@@ -243,7 +250,8 @@
       "fund_source": "NSE filings",
       "sentence": "ENTERO was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Entero Healthcare Solutions Ltd."
     },
     {
       "symbol": "GREAVESCOT",
@@ -272,7 +280,8 @@
       "fund_source": "NSE filings",
       "sentence": "GREAVESCOT was identified under Flat Base. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Greaves Cotton Ltd."
     },
     {
       "symbol": "HIKAL",
@@ -302,7 +311,8 @@
       "fund_source": "NSE filings",
       "sentence": "HIKAL was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "sector": "Healthcare",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Hikal Ltd."
     },
     {
       "symbol": "MARINE",
@@ -332,7 +342,8 @@
       "fund_source": "NSE filings",
       "sentence": "MARINE was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Marine Electricals (India) Ltd."
     },
     {
       "symbol": "NILKAMAL",
@@ -361,7 +372,8 @@
       "fund_source": "NSE filings",
       "sentence": "NILKAMAL was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Nilkamal Ltd."
     },
     {
       "symbol": "OPTIEMUS",
@@ -391,7 +403,8 @@
       "fund_source": "NSE filings",
       "sentence": "OPTIEMUS was identified under Low Cheat, VCP. Stage 2 Trend Template passed.",
       "sector": "Telecom",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Optiemus Infracom Ltd."
     },
     {
       "symbol": "PERSISTENT",
@@ -420,7 +433,8 @@
       "fund_source": "NSE filings",
       "sentence": "PERSISTENT was identified under Cup with Handle. Stage 2 Trend Template passed.",
       "sector": "IT",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Persistent Systems Ltd."
     },
     {
       "symbol": "PPLPHARMA",
@@ -449,7 +463,8 @@
       "fund_source": "NSE filings",
       "sentence": "PPLPHARMA was identified under Flat Base. Stage 2 Trend Template passed.",
       "sector": "Healthcare",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Piramal Pharma Ltd."
     },
     {
       "symbol": "PWL",
@@ -478,7 +493,8 @@
       "fund_source": "NSE filings",
       "sentence": "PWL was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Consumer Services",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Physicswallah Ltd."
     },
     {
       "symbol": "RBLBANK",
@@ -508,7 +524,8 @@
       "fund_source": "NSE filings",
       "sentence": "RBLBANK was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Bank",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "RBL Bank Ltd."
     },
     {
       "symbol": "ROLEXRINGS",
@@ -537,7 +554,8 @@
       "fund_source": "NSE filings",
       "sentence": "ROLEXRINGS was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Rolex Rings Ltd."
     },
     {
       "symbol": "ROSSTECH",
@@ -568,7 +586,8 @@
       "fund_source": "NSE filings",
       "sentence": "ROSSTECH was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Rossell Techsys Ltd."
     },
     {
       "symbol": "SAREGAMA",
@@ -597,7 +616,8 @@
       "fund_source": "NSE filings",
       "sentence": "SAREGAMA was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Media",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Saregama India Ltd"
     },
     {
       "symbol": "SHAILY",
@@ -626,7 +646,8 @@
       "fund_source": "NSE filings",
       "sentence": "SHAILY was identified under Cup with Handle. Stage 2 Trend Template passed.",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Shaily Engineering Plastics Ltd."
     },
     {
       "symbol": "TALBROAUTO",
@@ -655,7 +676,8 @@
       "fund_source": "NSE filings",
       "sentence": "TALBROAUTO was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Talbros Automotive Components Ltd."
     },
     {
       "symbol": "TI",
@@ -685,7 +707,8 @@
       "fund_source": "NSE filings",
       "sentence": "TI was identified under Cup with Handle, VCP. Stage 2 Trend Template passed.",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Tilaknagar Industries Ltd."
     },
     {
       "symbol": "TIPSMUSIC",
@@ -714,7 +737,8 @@
       "fund_source": "NSE filings",
       "sentence": "TIPSMUSIC was identified under Flat Base. Stage 2 Trend Template passed.",
       "sector": "Media",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Tips Music Ltd."
     },
     {
       "symbol": "UNIMECH",
@@ -744,7 +768,8 @@
       "fund_source": "NSE filings",
       "sentence": "UNIMECH was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Unimech Aerospace and Manufacturing Ltd."
     },
     {
       "symbol": "WESTLIFE",
@@ -774,7 +799,8 @@
       "fund_source": "NSE filings",
       "sentence": "WESTLIFE was identified under Low Cheat, VCP. Stage 2 Trend Template passed.",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Westlife Foodworld Ltd."
     },
     {
       "symbol": "WEWORK",
@@ -803,7 +829,8 @@
       "fund_source": "NSE filings",
       "sentence": "WEWORK was identified under 3-C. Stage 2 Trend Template passed.",
       "sector": "Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "WeWork India Management Ltd."
     },
     {
       "symbol": "YATHARTH",
@@ -833,7 +860,8 @@
       "fund_source": "NSE filings",
       "sentence": "YATHARTH was identified under Cup with Handle, VCP. Stage 2 Trend Template passed.",
       "sector": "Healthcare",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Yatharth Hospital & Trauma Care Services Ltd."
     },
     {
       "symbol": "DIACABS",
@@ -862,7 +890,8 @@
       "fund_source": "NSE filings",
       "sentence": "DIACABS was identified under Flat Base. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Diamond Power Infrastructure Ltd."
     },
     {
       "symbol": "INOXINDIA",
@@ -891,7 +920,8 @@
       "fund_source": "NSE filings",
       "sentence": "INOXINDIA was identified under Flat Base. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "INOX India Ltd."
     },
     {
       "symbol": "KALYANKJIL",
@@ -920,7 +950,8 @@
       "fund_source": "NSE filings",
       "sentence": "KALYANKJIL was identified under 3-C. Stage 2 Trend Template passed.",
       "sector": "Consumer Durables",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Kalyan Jewellers India Ltd."
     },
     {
       "symbol": "KPRMILL",
@@ -949,7 +980,8 @@
       "fund_source": "NSE filings",
       "sentence": "KPRMILL was identified under 3-C. Stage 2 Trend Template passed.",
       "sector": "Textiles",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "K.P.R. Mill Ltd."
     },
     {
       "symbol": "LENSKART",
@@ -978,7 +1010,8 @@
       "fund_source": "NSE filings",
       "sentence": "LENSKART was identified under 3-C. Stage 2 Trend Template passed.",
       "sector": "Consumer Services",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Lenskart Solutions Ltd."
     },
     {
       "symbol": "MEDANTA",
@@ -1007,7 +1040,8 @@
       "fund_source": "NSE filings",
       "sentence": "MEDANTA was identified under Flat Base. Stage 2 Trend Template passed.",
       "sector": "Healthcare",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Global Health Ltd."
     },
     {
       "symbol": "PNB",
@@ -1036,7 +1070,8 @@
       "fund_source": "NSE filings",
       "sentence": "PNB was identified under Flat Base. Stage 2 Trend Template passed.",
       "sector": "Bank",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Punjab National Bank"
     },
     {
       "symbol": "AEGISLOG",
@@ -1065,7 +1100,8 @@
       "fund_source": "NSE filings",
       "sentence": "AEGISLOG was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Oil & Gas",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Aegis Logistics Ltd."
     },
     {
       "symbol": "GLAXO",
@@ -1094,7 +1130,8 @@
       "fund_source": "NSE filings",
       "sentence": "GLAXO was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Healthcare",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Glaxosmithkline Pharmaceuticals Ltd."
     },
     {
       "symbol": "SETL",
@@ -1123,7 +1160,8 @@
       "fund_source": "NSE filings",
       "sentence": "SETL was identified under VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Standard Engineering Technology Ltd."
     },
     {
       "symbol": "SYRMA",
@@ -1154,7 +1192,8 @@
       "fund_source": "NSE filings",
       "sentence": "SYRMA was identified under 3-C, VCP. Stage 2 Trend Template passed.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Syrma SGS Technology Ltd."
     }
   ],
   "sells": [
@@ -1181,7 +1220,8 @@
       "fund_source": "NSE filings",
       "sentence": "ABREL was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Realty",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Aditya Birla Real Estate Ltd."
     },
     {
       "symbol": "ADANIENSOL",
@@ -1205,7 +1245,8 @@
       "fund_source": "NSE filings",
       "sentence": "ADANIENSOL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Power",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Adani Energy Solutions Ltd."
     },
     {
       "symbol": "ADANIGREEN",
@@ -1234,7 +1275,8 @@
       "fund_source": "NSE filings",
       "sentence": "ADANIGREEN was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
       "sector": "Power",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Adani Green Energy Ltd."
     },
     {
       "symbol": "ADANIPOWER",
@@ -1258,7 +1300,8 @@
       "fund_source": "NSE filings",
       "sentence": "ADANIPOWER was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Power",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Adani Power Ltd."
     },
     {
       "symbol": "AFCONS",
@@ -1283,7 +1326,8 @@
       "fund_source": "NSE filings",
       "sentence": "AFCONS was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Construction",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Afcons Infrastructure Ltd."
     },
     {
       "symbol": "AGI",
@@ -1307,7 +1351,8 @@
       "fund_source": "NSE filings",
       "sentence": "AGI was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "AGI Greenpac Ltd."
     },
     {
       "symbol": "APLAPOLLO",
@@ -1332,7 +1377,8 @@
       "fund_source": "NSE filings",
       "sentence": "APLAPOLLO was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "APL Apollo Tubes Ltd."
     },
     {
       "symbol": "APOLLOPIPE",
@@ -1356,7 +1402,8 @@
       "fund_source": "NSE filings",
       "sentence": "APOLLOPIPE was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Apollo Pipes Ltd."
     },
     {
       "symbol": "AQYLON",
@@ -1385,7 +1432,8 @@
       "fund_source": "NSE filings",
       "sentence": "AQYLON was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell.",
       "sector": "Media",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Aqylon Nexus Ltd."
     },
     {
       "symbol": "ARVINDFASN",
@@ -1414,7 +1462,8 @@
       "fund_source": "NSE filings",
       "sentence": "ARVINDFASN was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell.",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Arvind Fashions Ltd."
     },
     {
       "symbol": "AUBANK",
@@ -1439,7 +1488,8 @@
       "fund_source": "NSE filings",
       "sentence": "AUBANK was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Bank",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "AU Small Finance Bank Ltd."
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -1463,7 +1513,8 @@
       "fund_source": "NSE filings",
       "sentence": "BAJAJ-AUTO was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Bajaj Auto Ltd."
     },
     {
       "symbol": "BAJAJFINSV",
@@ -1488,7 +1539,8 @@
       "fund_source": "NSE filings",
       "sentence": "BAJAJFINSV was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Bajaj Finserv Ltd."
     },
     {
       "symbol": "BBL",
@@ -1513,7 +1565,8 @@
       "fund_source": "NSE filings",
       "sentence": "BBL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Bharat Bijlee Ltd."
     },
     {
       "symbol": "BHARTIHEXA",
@@ -1542,7 +1595,8 @@
       "fund_source": "NSE filings",
       "sentence": "BHARTIHEXA was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
       "sector": "Telecom",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Bharti Hexacom Ltd."
     },
     {
       "symbol": "BLUEJET",
@@ -1566,7 +1620,8 @@
       "fund_source": "NSE filings",
       "sentence": "BLUEJET was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Healthcare",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Blue Jet Healthcare Ltd."
     },
     {
       "symbol": "BSOFT",
@@ -1594,7 +1649,8 @@
       "fund_source": "NSE filings",
       "sentence": "BSOFT was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "IT",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Birlasoft Ltd."
     },
     {
       "symbol": "CEMPRO",
@@ -1620,7 +1676,8 @@
       "fund_source": "NSE filings",
       "sentence": "CEMPRO was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Construction",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Cemindia Projects Ltd."
     },
     {
       "symbol": "CGCL",
@@ -1644,7 +1701,8 @@
       "fund_source": "NSE filings",
       "sentence": "CGCL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Capri Global Capital Ltd."
     },
     {
       "symbol": "CIEINDIA",
@@ -1669,7 +1727,8 @@
       "fund_source": "NSE filings",
       "sentence": "CIEINDIA was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "CIE Automotive India Ltd."
     },
     {
       "symbol": "EDELWEISS",
@@ -1696,7 +1755,8 @@
       "fund_source": "NSE filings",
       "sentence": "EDELWEISS was flagged under Stage 3/4 Breakdown, Late-Stage Base. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Edelweiss Financial Services Ltd."
     },
     {
       "symbol": "ELGIEQUIP",
@@ -1720,7 +1780,8 @@
       "fund_source": "NSE filings",
       "sentence": "ELGIEQUIP was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Elgi Equipments Ltd."
     },
     {
       "symbol": "ENDURANCE",
@@ -1744,7 +1805,8 @@
       "fund_source": "NSE filings",
       "sentence": "ENDURANCE was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Endurance Technologies Ltd."
     },
     {
       "symbol": "ENRIN",
@@ -1769,7 +1831,8 @@
       "fund_source": "NSE filings",
       "sentence": "ENRIN was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Siemens Energy India Ltd."
     },
     {
       "symbol": "EPL",
@@ -1793,7 +1856,8 @@
       "fund_source": "NSE filings",
       "sentence": "EPL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "EPL Ltd."
     },
     {
       "symbol": "ESCORTS",
@@ -1818,7 +1882,8 @@
       "fund_source": "NSE filings",
       "sentence": "ESCORTS was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Escorts Kubota Ltd."
     },
     {
       "symbol": "EXIDEIND",
@@ -1842,7 +1907,8 @@
       "fund_source": "NSE filings",
       "sentence": "EXIDEIND was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Exide Industries Ltd."
     },
     {
       "symbol": "FDC",
@@ -1871,7 +1937,8 @@
       "fund_source": "NSE filings",
       "sentence": "FDC was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
       "sector": "Healthcare",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "FDC Ltd."
     },
     {
       "symbol": "FEDFINA",
@@ -1896,7 +1963,8 @@
       "fund_source": "NSE filings",
       "sentence": "FEDFINA was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Bank",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Fedbank Financial Services Ltd."
     },
     {
       "symbol": "FIEMIND",
@@ -1922,7 +1990,8 @@
       "fund_source": "NSE filings",
       "sentence": "FIEMIND was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Fiem Industries Ltd"
     },
     {
       "symbol": "GARFIBRES",
@@ -1946,7 +2015,8 @@
       "fund_source": "NSE filings",
       "sentence": "GARFIBRES was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Textiles",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Garware Technical Fibres Ltd."
     },
     {
       "symbol": "GMRAIRPORT",
@@ -1970,7 +2040,8 @@
       "fund_source": "NSE filings",
       "sentence": "GMRAIRPORT was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Services",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "GMR Airports Ltd."
     },
     {
       "symbol": "GODREJAGRO",
@@ -1994,7 +2065,8 @@
       "fund_source": "NSE filings",
       "sentence": "GODREJAGRO was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Godrej Agrovet Ltd."
     },
     {
       "symbol": "GODREJPROP",
@@ -2018,7 +2090,8 @@
       "fund_source": "NSE filings",
       "sentence": "GODREJPROP was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Realty",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Godrej Properties Ltd."
     },
     {
       "symbol": "GOKULAGRO",
@@ -2042,7 +2115,8 @@
       "fund_source": "NSE filings",
       "sentence": "GOKULAGRO was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Gokul Agro Resources Ltd."
     },
     {
       "symbol": "GRWRHITECH",
@@ -2071,7 +2145,8 @@
       "fund_source": "NSE filings",
       "sentence": "GRWRHITECH was flagged under 50-Day Breakdown, Climax Top. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Garware Hi-Tech Films Ltd."
     },
     {
       "symbol": "GULFOILLUB",
@@ -2097,7 +2172,8 @@
       "fund_source": "NSE filings",
       "sentence": "GULFOILLUB was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Oil & Gas",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Gulf Oil Lubricants India Ltd."
     },
     {
       "symbol": "GVT&D",
@@ -2121,7 +2197,8 @@
       "fund_source": "NSE filings",
       "sentence": "GVT&D was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "GE Vernova T&D India Ltd."
     },
     {
       "symbol": "HBLENGINE",
@@ -2145,7 +2222,8 @@
       "fund_source": "NSE filings",
       "sentence": "HBLENGINE was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "HBL Engineering Ltd."
     },
     {
       "symbol": "HYUNDAI",
@@ -2170,7 +2248,8 @@
       "fund_source": "NSE filings",
       "sentence": "HYUNDAI was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Hyundai Motor India Ltd."
     },
     {
       "symbol": "IIFL",
@@ -2194,7 +2273,8 @@
       "fund_source": "NSE filings",
       "sentence": "IIFL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "IIFL Finance Ltd."
     },
     {
       "symbol": "JAMNAAUTO",
@@ -2218,7 +2298,8 @@
       "fund_source": "NSE filings",
       "sentence": "JAMNAAUTO was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Jamna Auto Industries Ltd."
     },
     {
       "symbol": "JINDALSAW",
@@ -2242,7 +2323,8 @@
       "fund_source": "NSE filings",
       "sentence": "JINDALSAW was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Jindal Saw Ltd."
     },
     {
       "symbol": "JINDALSTEL",
@@ -2267,7 +2349,8 @@
       "fund_source": "NSE filings",
       "sentence": "JINDALSTEL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Metals",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Jindal Steel Ltd."
     },
     {
       "symbol": "KAJARIACER",
@@ -2292,7 +2375,8 @@
       "fund_source": "NSE filings",
       "sentence": "KAJARIACER was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Consumer Durables",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Kajaria Ceramics Ltd."
     },
     {
       "symbol": "KARURVYSYA",
@@ -2319,7 +2403,8 @@
       "fund_source": "NSE filings",
       "sentence": "KARURVYSYA was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Bank",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Karur Vysya Bank Ltd."
     },
     {
       "symbol": "KIRLOSENG",
@@ -2348,7 +2433,8 @@
       "fund_source": "NSE filings",
       "sentence": "KIRLOSENG was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Kirloskar Oil Eng Ltd."
     },
     {
       "symbol": "LANDMARK",
@@ -2372,7 +2458,8 @@
       "fund_source": "NSE filings",
       "sentence": "LANDMARK was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Landmark Cars Ltd."
     },
     {
       "symbol": "LINDEINDIA",
@@ -2397,7 +2484,8 @@
       "fund_source": "NSE filings",
       "sentence": "LINDEINDIA was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Chemicals",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Linde India Ltd."
     },
     {
       "symbol": "LOTUSDEV",
@@ -2423,7 +2511,8 @@
       "fund_source": "NSE filings",
       "sentence": "LOTUSDEV was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Realty",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "SRI LOTUS DEVELOPERS AND REALTY Ltd."
     },
     {
       "symbol": "LUMAXIND",
@@ -2447,7 +2536,8 @@
       "fund_source": "NSE filings",
       "sentence": "LUMAXIND was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Lumax Industries Ltd."
     },
     {
       "symbol": "LUPIN",
@@ -2472,7 +2562,8 @@
       "fund_source": "NSE filings",
       "sentence": "LUPIN was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Healthcare",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Lupin Ltd."
     },
     {
       "symbol": "MANINFRA",
@@ -2501,7 +2592,8 @@
       "fund_source": "NSE filings",
       "sentence": "MANINFRA was flagged under Stage 3/4 Breakdown, Failed Breakout. Urgency: sell.",
       "sector": "Realty",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Man Infraconstruction Ltd."
     },
     {
       "symbol": "MGL",
@@ -2525,7 +2617,8 @@
       "fund_source": "NSE filings",
       "sentence": "MGL was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Oil & Gas",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Mahanagar Gas Ltd."
     },
     {
       "symbol": "MRPL",
@@ -2554,7 +2647,8 @@
       "fund_source": "NSE filings",
       "sentence": "MRPL was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
       "sector": "Oil & Gas",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Mangalore Refinery & Petrochemicals Ltd."
     },
     {
       "symbol": "NAZARA",
@@ -2580,7 +2674,8 @@
       "fund_source": "NSE filings",
       "sentence": "NAZARA was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Media",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Nazara Technologies Ltd."
     },
     {
       "symbol": "NPST",
@@ -2605,7 +2700,8 @@
       "fund_source": "NSE filings",
       "sentence": "NPST was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Network People Services Technologies Ltd."
     },
     {
       "symbol": "ONESOURCE",
@@ -2632,7 +2728,8 @@
       "fund_source": "NSE filings",
       "sentence": "ONESOURCE was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Healthcare",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Onesource Specialty Pharma Ltd."
     },
     {
       "symbol": "ORIENTELEC",
@@ -2659,7 +2756,8 @@
       "fund_source": "NSE filings",
       "sentence": "ORIENTELEC was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Orient Electric Ltd."
     },
     {
       "symbol": "PIRAMALFIN",
@@ -2683,7 +2781,8 @@
       "fund_source": "Yahoo",
       "sentence": "PIRAMALFIN was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Piramal Finance Ltd."
     },
     {
       "symbol": "POWERINDIA",
@@ -2711,7 +2810,8 @@
       "fund_source": "NSE filings",
       "sentence": "POWERINDIA was flagged under Failed Breakout, Late-Stage Base. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Hitachi Energy India Ltd."
     },
     {
       "symbol": "REPCOHOME",
@@ -2737,7 +2837,8 @@
       "fund_source": "NSE filings",
       "sentence": "REPCOHOME was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Repco Home Finance Ltd."
     },
     {
       "symbol": "RESPONIND",
@@ -2762,7 +2863,8 @@
       "fund_source": "NSE filings",
       "sentence": "RESPONIND was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Responsive Industries Ltd."
     },
     {
       "symbol": "SAMHI",
@@ -2791,7 +2893,8 @@
       "fund_source": "NSE filings",
       "sentence": "SAMHI was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Samhi Hotels Ltd."
     },
     {
       "symbol": "SANGHVIMOV",
@@ -2820,7 +2923,8 @@
       "fund_source": "NSE filings",
       "sentence": "SANGHVIMOV was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell.",
       "sector": "Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Sanghvi Movers Ltd."
     },
     {
       "symbol": "SATIN",
@@ -2847,7 +2951,8 @@
       "fund_source": "NSE filings",
       "sentence": "SATIN was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Satin Creditcare Network Ltd."
     },
     {
       "symbol": "SEAMECLTD",
@@ -2871,7 +2976,8 @@
       "fund_source": "NSE filings",
       "sentence": "SEAMECLTD was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "SEAMEC Ltd."
     },
     {
       "symbol": "SEDEMAC",
@@ -2896,7 +3002,8 @@
       "fund_source": "Yahoo",
       "sentence": "SEDEMAC was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "SEDEMAC Mechatronics Ltd."
     },
     {
       "symbol": "SGMART",
@@ -2925,7 +3032,8 @@
       "fund_source": "NSE filings",
       "sentence": "SGMART was flagged under 50-Day Breakdown, Trailing Give-Back. Urgency: sell.",
       "sector": "Metals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "SG Mart Ltd."
     },
     {
       "symbol": "SHREECEM",
@@ -2951,7 +3059,8 @@
       "fund_source": "NSE filings",
       "sentence": "SHREECEM was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Cement",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Shree Cement Ltd."
     },
     {
       "symbol": "SOLARINDS",
@@ -2976,7 +3085,8 @@
       "fund_source": "NSE filings",
       "sentence": "SOLARINDS was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Chemicals",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Solar Industries India Ltd."
     },
     {
       "symbol": "SPORTKING",
@@ -3005,7 +3115,8 @@
       "fund_source": "NSE filings",
       "sentence": "SPORTKING was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell.",
       "sector": "Textiles",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Sportking India Ltd."
     },
     {
       "symbol": "SSWL",
@@ -3032,7 +3143,8 @@
       "fund_source": "NSE filings",
       "sentence": "SSWL was flagged under 50-Day Breakdown. Urgency: sell.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Steel Strips Wheels Ltd."
     },
     {
       "symbol": "SUNTECK",
@@ -3057,7 +3169,8 @@
       "fund_source": "NSE filings",
       "sentence": "SUNTECK was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Realty",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Sunteck Realty Ltd."
     },
     {
       "symbol": "TATACAP",
@@ -3082,7 +3195,8 @@
       "fund_source": "NSE filings",
       "sentence": "TATACAP was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Finance",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Tata Capital Ltd."
     },
     {
       "symbol": "TECHM",
@@ -3111,7 +3225,8 @@
       "fund_source": "NSE filings",
       "sentence": "TECHM was flagged under Stage 3/4 Breakdown, 50-Day Breakdown. Urgency: sell.",
       "sector": "IT",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Tech Mahindra Ltd."
     },
     {
       "symbol": "TEXRAIL",
@@ -3136,7 +3251,8 @@
       "fund_source": "NSE filings",
       "sentence": "TEXRAIL was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Texmaco Rail & Eng. Ltd."
     },
     {
       "symbol": "THELEELA",
@@ -3161,7 +3277,8 @@
       "fund_source": "NSE filings",
       "sentence": "THELEELA was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Leela Palaces Hotels & Resorts Ltd."
     },
     {
       "symbol": "TIMETECHNO",
@@ -3190,7 +3307,8 @@
       "fund_source": "NSE filings",
       "sentence": "TIMETECHNO was flagged under Failed Breakout, Trailing Give-Back. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Time Technoplast Ltd."
     },
     {
       "symbol": "TITAGARH",
@@ -3215,7 +3333,8 @@
       "fund_source": "NSE filings",
       "sentence": "TITAGARH was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Titagarh Rail Systems Ltd."
     },
     {
       "symbol": "TMB",
@@ -3239,7 +3358,8 @@
       "fund_source": "NSE filings",
       "sentence": "TMB was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Bank",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Tamilnad Mercantile Bank Ltd."
     },
     {
       "symbol": "TMCV",
@@ -3263,7 +3383,8 @@
       "fund_source": "NSE filings",
       "sentence": "TMCV was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Capital Goods",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "Tata Motors Ltd."
     },
     {
       "symbol": "TTKPRESTIG",
@@ -3288,7 +3409,8 @@
       "fund_source": "NSE filings",
       "sentence": "TTKPRESTIG was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "TTK Prestige Ltd."
     },
     {
       "symbol": "VADILALIND",
@@ -3313,7 +3435,8 @@
       "fund_source": "NSE filings",
       "sentence": "VADILALIND was flagged under Failed Breakout. Urgency: sell.",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Vadilal Industries Ltd."
     },
     {
       "symbol": "WELSPUNLIV",
@@ -3338,7 +3461,8 @@
       "fund_source": "NSE filings",
       "sentence": "WELSPUNLIV was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Textiles",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Welspun Living Ltd."
     },
     {
       "symbol": "YATHARTH",
@@ -3364,7 +3488,8 @@
       "fund_source": "NSE filings",
       "sentence": "YATHARTH was flagged under Failed Breakout. Urgency: sell.",
       "sector": "Healthcare",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Yatharth Hospital & Trauma Care Services Ltd."
     },
     {
       "symbol": "ACUTAAS",
@@ -3388,7 +3513,8 @@
       "fund_source": "NSE filings",
       "sentence": "ACUTAAS was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Healthcare",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Acutaas Chemicals Ltd."
     },
     {
       "symbol": "AEROFLEX",
@@ -3412,7 +3538,8 @@
       "fund_source": "NSE filings",
       "sentence": "AEROFLEX was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Aeroflex Industries Ltd."
     },
     {
       "symbol": "AETHER",
@@ -3436,7 +3563,8 @@
       "fund_source": "NSE filings",
       "sentence": "AETHER was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Chemicals",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Aether Industries Ltd."
     },
     {
       "symbol": "BBOX",
@@ -3462,7 +3590,8 @@
       "fund_source": "NSE filings",
       "sentence": "BBOX was flagged under Climax Top. Urgency: trim.",
       "sector": "IT",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Black Box Ltd."
     },
     {
       "symbol": "BHEL",
@@ -3486,7 +3615,8 @@
       "fund_source": "NSE filings",
       "sentence": "BHEL was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Bharat Heavy Electricals Ltd."
     },
     {
       "symbol": "BSE",
@@ -3510,7 +3640,8 @@
       "fund_source": "NSE filings",
       "sentence": "BSE was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Finance",
-      "cap": "Large Cap"
+      "cap": "Large Cap",
+      "company": "BSE Ltd."
     },
     {
       "symbol": "CARRARO",
@@ -3536,7 +3667,8 @@
       "fund_source": "NSE filings",
       "sentence": "CARRARO was flagged under Climax Top. Urgency: trim.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Carraro India Ltd."
     },
     {
       "symbol": "CHEMPLASTS",
@@ -3562,7 +3694,8 @@
       "fund_source": "NSE filings",
       "sentence": "CHEMPLASTS was flagged under Climax Top. Urgency: trim.",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Chemplast Sanmar Ltd."
     },
     {
       "symbol": "CRAFTSMAN",
@@ -3586,7 +3719,8 @@
       "fund_source": "NSE filings",
       "sentence": "CRAFTSMAN was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Auto",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Craftsman Automation Ltd."
     },
     {
       "symbol": "CUB",
@@ -3610,7 +3744,8 @@
       "fund_source": "NSE filings",
       "sentence": "CUB was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Bank",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "City Union Bank Ltd."
     },
     {
       "symbol": "CYIENT",
@@ -3636,7 +3771,8 @@
       "fund_source": "NSE filings",
       "sentence": "CYIENT was flagged under Climax Top. Urgency: trim.",
       "sector": "IT",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Cyient Ltd."
     },
     {
       "symbol": "DCBBANK",
@@ -3660,7 +3796,8 @@
       "fund_source": "NSE filings",
       "sentence": "DCBBANK was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Bank",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "DCB Bank Ltd."
     },
     {
       "symbol": "EMCURE",
@@ -3684,7 +3821,8 @@
       "fund_source": "NSE filings",
       "sentence": "EMCURE was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Healthcare",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Emcure Pharmaceuticals Ltd."
     },
     {
       "symbol": "EMUDHRA",
@@ -3710,7 +3848,8 @@
       "fund_source": "NSE filings",
       "sentence": "EMUDHRA was flagged under Climax Top. Urgency: trim.",
       "sector": "IT",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "eMudhra Ltd."
     },
     {
       "symbol": "GMMPFAUDLR",
@@ -3736,7 +3875,8 @@
       "fund_source": "NSE filings",
       "sentence": "GMMPFAUDLR was flagged under Climax Top. Urgency: trim.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "GMM Pfaudler Ltd."
     },
     {
       "symbol": "GRAPHITE",
@@ -3760,7 +3900,8 @@
       "fund_source": "NSE filings",
       "sentence": "GRAPHITE was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Graphite India Ltd."
     },
     {
       "symbol": "GREAVESCOT",
@@ -3785,7 +3926,8 @@
       "fund_source": "NSE filings",
       "sentence": "GREAVESCOT was flagged under Climax Top. Urgency: trim.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Greaves Cotton Ltd."
     },
     {
       "symbol": "HEGAM",
@@ -3811,7 +3953,8 @@
       "fund_source": "NSE filings",
       "sentence": "HEGAM was flagged under Climax Top. Urgency: trim.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "HEG Advanced Materials Ltd."
     },
     {
       "symbol": "IPCALAB",
@@ -3835,7 +3978,8 @@
       "fund_source": "NSE filings",
       "sentence": "IPCALAB was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Healthcare",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Ipca Laboratories Ltd."
     },
     {
       "symbol": "KITEX",
@@ -3861,7 +4005,8 @@
       "fund_source": "NSE filings",
       "sentence": "KITEX was flagged under Climax Top. Urgency: trim.",
       "sector": "Textiles",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Kitex Garments Ltd."
     },
     {
       "symbol": "LAURUSLABS",
@@ -3885,7 +4030,8 @@
       "fund_source": "NSE filings",
       "sentence": "LAURUSLABS was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Healthcare",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Laurus Labs Ltd."
     },
     {
       "symbol": "LUMAXTECH",
@@ -3909,7 +4055,8 @@
       "fund_source": "NSE filings",
       "sentence": "LUMAXTECH was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Lumax Auto Technologies Ltd."
     },
     {
       "symbol": "MBAPL",
@@ -3933,7 +4080,8 @@
       "fund_source": "NSE filings",
       "sentence": "MBAPL was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Madhya Bharat Agro Products Ltd."
     },
     {
       "symbol": "MCX",
@@ -3957,7 +4105,8 @@
       "fund_source": "Yahoo",
       "sentence": "MCX was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Finance",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Multi Commodity Exchange of India Ltd."
     },
     {
       "symbol": "MTARTECH",
@@ -3983,7 +4132,8 @@
       "fund_source": "NSE filings",
       "sentence": "MTARTECH was flagged under Climax Top. Urgency: trim.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "MTAR Technologies Ltd."
     },
     {
       "symbol": "NAVINFLUOR",
@@ -4007,7 +4157,8 @@
       "fund_source": "NSE filings",
       "sentence": "NAVINFLUOR was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Chemicals",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Navin Fluorine International Ltd."
     },
     {
       "symbol": "PARAS",
@@ -4033,7 +4184,8 @@
       "fund_source": "NSE filings",
       "sentence": "PARAS was flagged under Climax Top. Urgency: trim.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Paras Defence and Space Technologies Ltd."
     },
     {
       "symbol": "PDSL",
@@ -4058,7 +4210,8 @@
       "fund_source": "NSE filings",
       "sentence": "PDSL was flagged under Climax Top. Urgency: trim.",
       "sector": "Textiles",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "PDS Ltd."
     },
     {
       "symbol": "PRIVISCL",
@@ -4082,7 +4235,8 @@
       "fund_source": "NSE filings",
       "sentence": "PRIVISCL was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Chemicals",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Privi Speciality Chemicals Ltd."
     },
     {
       "symbol": "SASKEN",
@@ -4108,7 +4262,8 @@
       "fund_source": "NSE filings",
       "sentence": "SASKEN was flagged under Climax Top. Urgency: trim.",
       "sector": "IT",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Sasken Technologies Ltd."
     },
     {
       "symbol": "SJS",
@@ -4132,7 +4287,8 @@
       "fund_source": "NSE filings",
       "sentence": "SJS was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "S.J.S. Enterprises Ltd."
     },
     {
       "symbol": "SMSPHARMA",
@@ -4156,7 +4312,8 @@
       "fund_source": "NSE filings",
       "sentence": "SMSPHARMA was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Healthcare",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "SMS Pharmaceuticals Ltd."
     },
     {
       "symbol": "SOUTHBANK",
@@ -4180,7 +4337,8 @@
       "fund_source": "NSE filings",
       "sentence": "SOUTHBANK was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Bank",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "South Indian Bank Ltd."
     },
     {
       "symbol": "TDPOWERSYS",
@@ -4204,7 +4362,8 @@
       "fund_source": "NSE filings",
       "sentence": "TDPOWERSYS was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "TD Power Systems Ltd."
     },
     {
       "symbol": "WHEELS",
@@ -4228,7 +4387,8 @@
       "fund_source": "NSE filings",
       "sentence": "WHEELS was flagged under Late-Stage Base. Urgency: trim.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Wheels India Ltd."
     },
     {
       "symbol": "ADFFOODS",
@@ -4254,7 +4414,8 @@
       "fund_source": "NSE filings",
       "sentence": "ADFFOODS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "ADF Foods Ltd."
     },
     {
       "symbol": "ANANTRAJ",
@@ -4280,7 +4441,8 @@
       "fund_source": "NSE filings",
       "sentence": "ANANTRAJ was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Realty",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Anant Raj Ltd."
     },
     {
       "symbol": "ANTELOPUS",
@@ -4306,7 +4468,8 @@
       "fund_source": "NSE filings",
       "sentence": "ANTELOPUS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Oil & Gas",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Antelopus Selan Energy Ltd."
     },
     {
       "symbol": "APTUS",
@@ -4332,7 +4495,8 @@
       "fund_source": "NSE filings",
       "sentence": "APTUS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Aptus Value Housing Finance India Ltd."
     },
     {
       "symbol": "ATHERENERG",
@@ -4357,7 +4521,8 @@
       "fund_source": "NSE filings",
       "sentence": "ATHERENERG was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Auto",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Ather Energy Ltd."
     },
     {
       "symbol": "AXISCADES",
@@ -4386,7 +4551,8 @@
       "fund_source": "NSE filings",
       "sentence": "AXISCADES was flagged under Trailing Give-Back, Late-Stage Base. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "AXISCADES Technologies Ltd."
     },
     {
       "symbol": "AYE",
@@ -4412,7 +4578,8 @@
       "fund_source": "Yahoo",
       "sentence": "AYE was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Aye Finance Ltd."
     },
     {
       "symbol": "BLUESTONE",
@@ -4438,7 +4605,8 @@
       "fund_source": "NSE filings",
       "sentence": "BLUESTONE was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "BlueStone Jewellery and Lifestyle Ltd."
     },
     {
       "symbol": "BUILDPRO",
@@ -4464,7 +4632,8 @@
       "fund_source": "Yahoo",
       "sentence": "BUILDPRO was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Shankara Buildpro Ltd."
     },
     {
       "symbol": "CAMLINFINE",
@@ -4490,7 +4659,8 @@
       "fund_source": "NSE filings",
       "sentence": "CAMLINFINE was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Camlin Fine Sciences Ltd."
     },
     {
       "symbol": "CAPACITE",
@@ -4516,7 +4686,8 @@
       "fund_source": "NSE filings",
       "sentence": "CAPACITE was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Construction",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Capacite Infraprojects Ltd."
     },
     {
       "symbol": "CARTRADE",
@@ -4542,7 +4713,8 @@
       "fund_source": "NSE filings",
       "sentence": "CARTRADE was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Services",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Cartrade Tech Ltd."
     },
     {
       "symbol": "COCHINSHIP",
@@ -4568,7 +4740,8 @@
       "fund_source": "NSE filings",
       "sentence": "COCHINSHIP was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Cochin Shipyard Ltd."
     },
     {
       "symbol": "CONCORDBIO",
@@ -4594,7 +4767,8 @@
       "fund_source": "NSE filings",
       "sentence": "CONCORDBIO was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Healthcare",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Concord Biotech Ltd."
     },
     {
       "symbol": "CONFIPET",
@@ -4619,7 +4793,8 @@
       "fund_source": "NSE filings",
       "sentence": "CONFIPET was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Oil & Gas",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Confidence Petroleum India Ltd."
     },
     {
       "symbol": "CREDITACC",
@@ -4645,7 +4820,8 @@
       "fund_source": "NSE filings",
       "sentence": "CREDITACC was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "CreditAccess Grameen Ltd."
     },
     {
       "symbol": "DECNGOLD",
@@ -4671,7 +4847,8 @@
       "fund_source": "Yahoo",
       "sentence": "DECNGOLD was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Metals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Deccan Gold Mines Ltd."
     },
     {
       "symbol": "DEEDEV",
@@ -4697,7 +4874,8 @@
       "fund_source": "NSE filings",
       "sentence": "DEEDEV was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "DEE DEVELOPMENT ENGINEERS Ltd."
     },
     {
       "symbol": "DIVGIITTS",
@@ -4724,7 +4902,8 @@
       "fund_source": "NSE filings",
       "sentence": "DIVGIITTS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Auto",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Divgi Torqtransfer Systems Ltd."
     },
     {
       "symbol": "E2E",
@@ -4751,7 +4930,8 @@
       "fund_source": "NSE filings",
       "sentence": "E2E was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "IT",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "E2E NETWORKS Ltd."
     },
     {
       "symbol": "ELLEN",
@@ -4777,7 +4957,8 @@
       "fund_source": "NSE filings",
       "sentence": "ELLEN was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Ellenbarrie Industrial Gases Ltd."
     },
     {
       "symbol": "EMIL",
@@ -4804,7 +4985,8 @@
       "fund_source": "NSE filings",
       "sentence": "EMIL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Electronics Mart India Ltd."
     },
     {
       "symbol": "EMMVEE",
@@ -4830,7 +5012,8 @@
       "fund_source": "NSE filings",
       "sentence": "EMMVEE was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Emmvee Photovoltaic Power Ltd."
     },
     {
       "symbol": "EMSLIMITED",
@@ -4856,7 +5039,8 @@
       "fund_source": "NSE filings",
       "sentence": "EMSLIMITED was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Utilities",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "EMS Ltd."
     },
     {
       "symbol": "EXICOM",
@@ -4882,7 +5066,8 @@
       "fund_source": "NSE filings",
       "sentence": "EXICOM was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Exicom Tele-Systems Ltd."
     },
     {
       "symbol": "FISCHER",
@@ -4908,7 +5093,8 @@
       "fund_source": "NSE filings",
       "sentence": "FISCHER was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Healthcare",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Fischer Medical Ventures Ltd."
     },
     {
       "symbol": "GUJALKALI",
@@ -4934,7 +5120,8 @@
       "fund_source": "NSE filings",
       "sentence": "GUJALKALI was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Gujarat Alkalies & Chemicals Ltd."
     },
     {
       "symbol": "HCC",
@@ -4960,7 +5147,8 @@
       "fund_source": "NSE filings",
       "sentence": "HCC was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Construction",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Hindustan Construction Co. Ltd."
     },
     {
       "symbol": "HDBFS",
@@ -4986,7 +5174,8 @@
       "fund_source": "NSE filings",
       "sentence": "HDBFS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "HDB Financial Services Ltd."
     },
     {
       "symbol": "HIRECT",
@@ -5013,7 +5202,8 @@
       "fund_source": "NSE filings",
       "sentence": "HIRECT was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Hirect Ltd."
     },
     {
       "symbol": "IFCI",
@@ -5039,7 +5229,8 @@
       "fund_source": "NSE filings",
       "sentence": "IFCI was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "IFCI Ltd."
     },
     {
       "symbol": "INA",
@@ -5065,7 +5256,8 @@
       "fund_source": "Yahoo",
       "sentence": "INA was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Insolation Energy Ltd."
     },
     {
       "symbol": "INDIAGLYCO",
@@ -5092,7 +5284,8 @@
       "fund_source": "NSE filings",
       "sentence": "INDIAGLYCO was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "India Glycols Ltd."
     },
     {
       "symbol": "INDOTECH",
@@ -5118,7 +5311,8 @@
       "fund_source": "NSE filings",
       "sentence": "INDOTECH was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "INDO TECH TRANSFORMERS Ltd."
     },
     {
       "symbol": "INDOTHAI",
@@ -5144,7 +5338,8 @@
       "fund_source": "NSE filings",
       "sentence": "INDOTHAI was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Indo Thai Securities Ltd."
     },
     {
       "symbol": "INOXWIND",
@@ -5170,7 +5365,8 @@
       "fund_source": "NSE filings",
       "sentence": "INOXWIND was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Inox Wind Ltd."
     },
     {
       "symbol": "IONEXCHANG",
@@ -5196,7 +5392,8 @@
       "fund_source": "NSE filings",
       "sentence": "IONEXCHANG was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Utilities",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Ion Exchange (India) Ltd."
     },
     {
       "symbol": "JINDWORLD",
@@ -5222,7 +5419,8 @@
       "fund_source": "NSE filings",
       "sentence": "JINDWORLD was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Textiles",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Jindal Worldwide Ltd."
     },
     {
       "symbol": "JSFB",
@@ -5248,7 +5446,8 @@
       "fund_source": "NSE filings",
       "sentence": "JSFB was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Bank",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Jana Small Finance Bank Ltd."
     },
     {
       "symbol": "JSLL",
@@ -5273,7 +5472,8 @@
       "fund_source": "NSE filings",
       "sentence": "JSLL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Jeena Sikho Lifecare Ltd."
     },
     {
       "symbol": "KPEL",
@@ -5299,7 +5499,8 @@
       "fund_source": "NSE filings",
       "sentence": "KPEL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Power",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "K.P. Energy Ltd."
     },
     {
       "symbol": "KRN",
@@ -5324,7 +5525,8 @@
       "fund_source": "NSE filings",
       "sentence": "KRN was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "KRN HEAT EXCHANGER AND REFRIGERATION Ltd."
     },
     {
       "symbol": "KSB",
@@ -5350,7 +5552,8 @@
       "fund_source": "NSE filings",
       "sentence": "KSB was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "KSB Ltd."
     },
     {
       "symbol": "MANINDS",
@@ -5376,7 +5579,8 @@
       "fund_source": "NSE filings",
       "sentence": "MANINDS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Man Industries (India) Ltd."
     },
     {
       "symbol": "NIACL",
@@ -5402,7 +5606,8 @@
       "fund_source": "Yahoo",
       "sentence": "NIACL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "The New India Assurance Company Ltd."
     },
     {
       "symbol": "NIITMTS",
@@ -5427,7 +5632,8 @@
       "fund_source": "NSE filings",
       "sentence": "NIITMTS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "NIIT Learning Systems Ltd."
     },
     {
       "symbol": "NILKAMAL",
@@ -5453,7 +5659,8 @@
       "fund_source": "NSE filings",
       "sentence": "NILKAMAL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Durables",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Nilkamal Ltd."
     },
     {
       "symbol": "NOCIL",
@@ -5479,7 +5686,8 @@
       "fund_source": "NSE filings",
       "sentence": "NOCIL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "NOCIL Ltd."
     },
     {
       "symbol": "PFOCUS",
@@ -5505,7 +5713,8 @@
       "fund_source": "NSE filings",
       "sentence": "PFOCUS was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Media",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Prime Focus Ltd."
     },
     {
       "symbol": "PNCINFRA",
@@ -5531,7 +5740,8 @@
       "fund_source": "NSE filings",
       "sentence": "PNCINFRA was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Construction",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "PNC Infratech Ltd."
     },
     {
       "symbol": "PREMEXPLN",
@@ -5556,7 +5766,8 @@
       "fund_source": "NSE filings",
       "sentence": "PREMEXPLN was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Premier Explosives Ltd."
     },
     {
       "symbol": "PRESTIGE",
@@ -5581,7 +5792,8 @@
       "fund_source": "NSE filings",
       "sentence": "PRESTIGE was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Realty",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Prestige Estates Projects Ltd."
     },
     {
       "symbol": "RENUKA",
@@ -5606,7 +5818,8 @@
       "fund_source": "NSE filings",
       "sentence": "RENUKA was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "FMCG",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Shree Renuka Sugars Ltd."
     },
     {
       "symbol": "RHETAN",
@@ -5632,7 +5845,8 @@
       "fund_source": "NSE filings",
       "sentence": "RHETAN was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Rhetan TMT Ltd."
     },
     {
       "symbol": "RISHABH",
@@ -5658,7 +5872,8 @@
       "fund_source": "NSE filings",
       "sentence": "RISHABH was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Rishabh Instruments Ltd."
     },
     {
       "symbol": "RRKABEL",
@@ -5684,7 +5899,8 @@
       "fund_source": "NSE filings",
       "sentence": "RRKABEL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "R R Kabel Ltd."
     },
     {
       "symbol": "SHAKTIPUMP",
@@ -5709,7 +5925,8 @@
       "fund_source": "NSE filings",
       "sentence": "SHAKTIPUMP was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Shakti Pumps (India) Ltd."
     },
     {
       "symbol": "STALLION",
@@ -5735,7 +5952,8 @@
       "fund_source": "NSE filings",
       "sentence": "STALLION was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "STALLION INDIA FLUOROCHEMICALS Ltd."
     },
     {
       "symbol": "SUMICHEM",
@@ -5760,7 +5978,8 @@
       "fund_source": "NSE filings",
       "sentence": "SUMICHEM was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Sumitomo Chemical India Ltd."
     },
     {
       "symbol": "SUPRIYA",
@@ -5786,7 +6005,8 @@
       "fund_source": "NSE filings",
       "sentence": "SUPRIYA was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Healthcare",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Supriya Lifescience Ltd."
     },
     {
       "symbol": "SWIGGY",
@@ -5812,7 +6032,8 @@
       "fund_source": "NSE filings",
       "sentence": "SWIGGY was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Services",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Swiggy Ltd."
     },
     {
       "symbol": "TEGA",
@@ -5838,7 +6059,8 @@
       "fund_source": "NSE filings",
       "sentence": "TEGA was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Tega Industries Ltd."
     },
     {
       "symbol": "TEJASNET",
@@ -5865,7 +6087,8 @@
       "fund_source": "NSE filings",
       "sentence": "TEJASNET was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Telecom",
-      "cap": "Small Cap"
+      "cap": "Small Cap",
+      "company": "Tejas Networks Ltd."
     },
     {
       "symbol": "THOMASCOOK",
@@ -5890,7 +6113,8 @@
       "fund_source": "NSE filings",
       "sentence": "THOMASCOOK was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Thomas Cook (India) Ltd."
     },
     {
       "symbol": "TIRUMALCHM",
@@ -5916,7 +6140,8 @@
       "fund_source": "NSE filings",
       "sentence": "TIRUMALCHM was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Chemicals",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Thirumalai Chemicals Ltd."
     },
     {
       "symbol": "TURTLEMINT",
@@ -5941,7 +6166,8 @@
       "fund_source": "Yahoo",
       "sentence": "TURTLEMINT was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Finance",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Turtlemint Fintech Solutions Ltd."
     },
     {
       "symbol": "UNIVCABLES",
@@ -5967,7 +6193,8 @@
       "fund_source": "NSE filings",
       "sentence": "UNIVCABLES was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Universal Cables Ltd."
     },
     {
       "symbol": "UTKARSHBNK",
@@ -5993,7 +6220,8 @@
       "fund_source": "NSE filings",
       "sentence": "UTKARSHBNK was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Bank",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Utkarsh Small Finance Bank Ltd."
     },
     {
       "symbol": "V2RETAIL",
@@ -6019,7 +6247,8 @@
       "fund_source": "NSE filings",
       "sentence": "V2RETAIL was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Consumer Services",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "V2 Retail Ltd."
     },
     {
       "symbol": "VENUSPIPES",
@@ -6045,7 +6274,8 @@
       "fund_source": "NSE filings",
       "sentence": "VENUSPIPES was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Capital Goods",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "Venus Pipes & Tubes Ltd."
     },
     {
       "symbol": "WSTCSTPAPR",
@@ -6071,7 +6301,8 @@
       "fund_source": "NSE filings",
       "sentence": "WSTCSTPAPR was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Forest",
-      "cap": "Micro Cap"
+      "cap": "Micro Cap",
+      "company": "West Coast Paper Mills Ltd."
     },
     {
       "symbol": "YESBANK",
@@ -6096,7 +6327,8 @@
       "fund_source": "NSE filings",
       "sentence": "YESBANK was flagged under Trailing Give-Back. Urgency: tighten.",
       "sector": "Bank",
-      "cap": "Mid Cap"
+      "cap": "Mid Cap",
+      "company": "Yes Bank Ltd."
     }
   ],
   "excluded_buys": [

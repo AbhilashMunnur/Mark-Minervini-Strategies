@@ -115,6 +115,7 @@ def _buy_cards(reports: list[StockReport], history: dict[str, dict] | None = Non
                 "volume": setup.volume_note,
                 "actionable": setup.actionable,
                 "signal": signal,
+                "company": tags.get("company") or "",
                 "sector": tags["sector"],
                 "cap": tags["cap"],
                 "trend": report.trend.summary(),
@@ -150,6 +151,7 @@ def _sell_cards(reports: list[StockReport]) -> list[dict]:
                 "labels": sell.labels,
                 "urgency": sell.urgency,
                 "status": sell.status,
+                "company": tags.get("company") or "",
                 "sector": tags["sector"],
                 "cap": tags["cap"],
                 "trend": report.trend.summary(),
@@ -334,6 +336,11 @@ def render_html(payload: dict) -> str:
     }}
     .sym {{ font-size: 1.08rem; font-weight: 700; letter-spacing: 0.02em; }}
     .sym-wrap {{ display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }}
+    .company {{
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin: 0.2rem 0 0.15rem;
+    }}
     .px {{ color: var(--muted); font-variant-numeric: tabular-nums; }}
     .chips {{ display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0; }}
     .chip {{
@@ -501,6 +508,12 @@ def render_html(payload: dict) -> str:
         </div>`;
     }}
 
+    function companyLine(item) {{
+      return item.company
+        ? `<div class="company">${{escapeHtml(item.company)}}</div>`
+        : '';
+    }}
+
     function buyCard(item) {{
       const details = (item.details || []).map(d => `<li>${{escapeHtml(d)}}</li>`).join('');
       const suggested = formatDate(item.suggested_on || item.as_of || '');
@@ -514,6 +527,7 @@ def render_html(payload: dict) -> str:
             </div>
             <div class="px">${{money(item.price)}}</div>
           </div>
+          ${{companyLine(item)}}
           <div class="chips">
             ${{categoryChips(item)}}
             <span class="chip ${{signal}}">${{SIGNAL_LABEL[signal] || signal}}</span>
@@ -579,6 +593,7 @@ def render_html(payload: dict) -> str:
             <div class="sym">${{escapeHtml(item.symbol)}}</div>
             <div class="px">${{money(item.price)}}</div>
           </div>
+          ${{companyLine(item)}}
           <div class="chips">
             ${{categoryChips(item)}}
             <span class="chip ${{urgency}}">${{escapeHtml(urgency)}}</span>

@@ -207,8 +207,14 @@ def classify_symbol(symbol: str) -> dict[str, str]:
     meta = taxonomy.get(_bare(symbol))
     if meta:
         return {
+            "company": meta.get("company") or "",
             "sector": meta.get("sector") or "Unknown",
             "industry": meta.get("industry") or "Unknown",
             "cap": meta.get("cap") or "Other",
         }
-    return {"sector": "Unknown", "industry": "Unknown", "cap": "Other"}
+    return {
+        "company": "",
+        "sector": "Unknown",
+        "industry": "Unknown",
+        "cap": "Other",
+    }
