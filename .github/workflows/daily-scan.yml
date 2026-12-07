@@ -55,7 +55,7 @@ jobs:
       - name: Verify site artifacts exist
         run: |
           missing=0
-          for path in docs/index.html docs/data.json docs/latest.csv docs/buy_history.json; do
+          for path in docs/index.html docs/data.json docs/latest.csv docs/buy_history.json docs/rsi.html docs/rsi_data.json; do
             if [ ! -s "$path" ]; then
               echo "::error::Missing or empty publish artifact: $path"
               missing=1
@@ -73,7 +73,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Force-add all generated docs artifacts, including buy suggestion history.
-          git add -f docs/index.html docs/data.json docs/latest.csv docs/buy_history.json
+          git add -f docs/index.html docs/data.json docs/latest.csv docs/buy_history.json docs/rsi.html docs/rsi_data.json
           if git diff --cached --quiet; then
             echo "Site artifacts unchanged from the last publish; nothing new to commit."
             exit 0

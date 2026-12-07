@@ -1,0 +1,318 @@
+"""Mobile HTML page for the RSI oversold scanner."""
+
+from __future__ import annotations
+
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
+from minervini.rsi_scan import RsiReport
+
+
+def _cards(reports: list[RsiReport]) -> list[dict]:
+    cards = []
+    for report in reports:
+        fund = report.fundamentals
+        cards.append(
+            {
+                "symbol": report.symbol,
+                "price": report.price,
+                "as_of": report.as_of,
+                "rsi_daily": report.rsi.rsi_daily,
+                "rsi_weekly": report.rsi.rsi_weekly,
+                "daily_oversold": report.rsi.daily_oversold,
+                "weekly_oversold": report.rsi.weekly_oversold,
+                "both": report.rsi.both_oversold,
+                "status": report.rsi.status,
+                "trend": report.trend.summary(),
+                "trend_passed": report.trend.passed,
+                "rs_rank": report.trend.rs_rank,
+                "fundamentals": fund.summary if fund else "",
+                "earnings_growth": fund.earnings_growth if fund else None,
+                "sales_growth": fund.sales_growth if fund else None,
+                "leadership": bool(fund.leadership) if fund else False,
+                "fund_source": fund.source if fund else "",
+            }
+        )
+    return cards
+
+
+def build_payload(reports: list[RsiReport], note: str) -> dict:
+    cards = _cards(reports)
+    both = sum(1 for c in cards if c["both"])
+    sepa = sum(1 for c in cards if c["leadership"])
+    as_of = max((r.as_of for r in reports), default="")
+    return {
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "as_of": as_of,
+        "note": note,
+        "counts": {
+            "hits": len(cards),
+            "both": both,
+            "sepa": sepa,
+        },
+        "hits": cards,
+    }
+
+
+def render_html(payload: dict) -> str:
+    data = json.dumps(payload, ensure_ascii=True)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1419" />
+  <meta http-equiv="Cache-Control" content="no-cache" />
+  <title>RSI Oversold Scanner</title>
+  <style>
+    :root {{
+      --bg: #0f1419;
+      --panel: #182029;
+      --text: #e7eef5;
+      --muted: #93a4b5;
+      --line: #2a3745;
+      --buy: #1f6f4a;
+      --sell: #8f2f2f;
+      --chip: #243140;
+    }}
+    * {{ box-sizing: border-box; }}
+    body {{
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }}
+    header {{
+      padding: 1.1rem 1rem 0.8rem;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      background: rgba(15,20,25,0.96);
+      backdrop-filter: blur(8px);
+      z-index: 5;
+    }}
+    h1 {{ margin: 0; font-size: 1.25rem; font-weight: 650; }}
+    .sub {{ color: var(--muted); font-size: 0.86rem; margin-top: 0.25rem; }}
+    .site-nav {{
+      display: flex;
+      gap: 0.45rem;
+      padding: 0.65rem 1rem 0;
+      flex-wrap: wrap;
+    }}
+    .site-nav a {{
+      text-decoration: none;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.8rem;
+    }}
+    .site-nav a.active {{
+      background: #1d3a2c;
+      border-color: #2f6b4d;
+      color: #d7ffe9;
+    }}
+    .stats {{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.55rem;
+      padding: 0.85rem 1rem 0;
+    }}
+    .stat {{
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 0.7rem 0.45rem;
+      text-align: center;
+    }}
+    .stat b {{ display: block; font-size: 1.15rem; }}
+    .stat span {{ color: var(--muted); font-size: 0.7rem; }}
+    main {{ padding: 0.2rem 1rem 1.5rem; }}
+    .card {{
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 0.9rem;
+      margin: 0.7rem 0;
+    }}
+    .row {{
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      align-items: baseline;
+    }}
+    .sym {{ font-size: 1.08rem; font-weight: 700; letter-spacing: 0.02em; }}
+    .px {{ color: var(--muted); font-variant-numeric: tabular-nums; }}
+    .chips {{ display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0; }}
+    .chip {{
+      background: var(--chip);
+      border-radius: 999px;
+      padding: 0.2rem 0.55rem;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }}
+    .chip.rsi {{
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      background: #8f2f2f;
+      color: #ffd6d6;
+    }}
+    .chip.rsi.ok {{
+      background: #5a3a12;
+      color: #ffe4b8;
+    }}
+    .chip.both {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
+    .chip.trend-pass {{ background: #1f6f4a; color: #eafff3; }}
+    .chip.trend-fail {{ background: var(--chip); color: var(--muted); }}
+    .chip.eps, .chip.sales {{
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      font-size: 0.8rem;
+    }}
+    .chip.eps.up, .chip.sales.up {{ background: #1f6f4a; color: #eafff3; }}
+    .chip.eps.down, .chip.sales.down {{ background: #8f2f2f; color: #ffd6d6; }}
+    .chip.eps.na, .chip.sales.na {{ background: var(--chip); color: var(--muted); }}
+    .chip.sepa-pass {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
+    .chip.sepa-fail {{ background: #5a3a12; color: #ffe4b8; font-weight: 700; }}
+    .fund-box {{
+      margin-top: 0.55rem;
+      padding: 0.55rem 0.65rem;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #141c24;
+    }}
+    .fund-box .fund-title {{
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }}
+    .meta {{ color: var(--muted); font-size: 0.86rem; margin: 0.2rem 0; }}
+    .empty {{ color: var(--muted); padding: 1.2rem 0.2rem; }}
+    footer {{
+      color: var(--muted);
+      font-size: 0.78rem;
+      padding: 0 1rem 2rem;
+    }}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>RSI Oversold Scanner</h1>
+    <div class="sub" id="subtitle">Loading…</div>
+  </header>
+  <div class="site-nav">
+    <a href="./">Minervini</a>
+    <a class="active" href="./rsi.html">RSI Oversold</a>
+  </div>
+  <div class="stats" id="stats"></div>
+  <main>
+    <section id="hits"></section>
+  </main>
+  <footer>
+    Educational RSI + SEPA screen. Not investment advice.
+  </footer>
+  <script>
+    const DATA = {data};
+
+    function money(v) {{
+      return '₹' + Number(v).toLocaleString('en-IN', {{ maximumFractionDigits: 2 }});
+    }}
+
+    function pct(v) {{
+      const n = Number(v) * 100;
+      return (n >= 0 ? '+' : '') + n.toFixed(1) + '%';
+    }}
+
+    function escapeHtml(s) {{
+      return String(s)
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;');
+    }}
+
+    function growthChip(label, value, kind) {{
+      if (value === null || value === undefined || value === '') {{
+        return `<span class="chip ${{kind}} na">${{label}} n/a</span>`;
+      }}
+      const n = Number(value);
+      const cls = n >= 0 ? 'up' : 'down';
+      return `<span class="chip ${{kind}} ${{cls}}">${{label}} ${{pct(n)}}</span>`;
+    }}
+
+    function fundBlock(item) {{
+      const hasAny = item.fundamentals || item.earnings_growth != null || item.sales_growth != null;
+      if (!hasAny) return '';
+      const sepa = item.leadership
+        ? '<span class="chip sepa-pass">SEPA pass</span>'
+        : '<span class="chip sepa-fail">SEPA weak</span>';
+      const source = item.fund_source ? `<span class="chip">${{escapeHtml(item.fund_source)}}</span>` : '';
+      return `
+        <div class="fund-box">
+          <div class="fund-title">Fundamentals (YoY) · same SEPA rules</div>
+          <div class="chips">
+            ${{growthChip('EPS', item.earnings_growth, 'eps')}}
+            ${{growthChip('Sales', item.sales_growth, 'sales')}}
+            ${{sepa}}
+            ${{source}}
+          </div>
+          ${{item.fundamentals ? `<div class="meta" style="margin-top:0.4rem">${{escapeHtml(item.fundamentals)}}</div>` : ''}}
+        </div>`;
+    }}
+
+    function hitCard(item) {{
+      const both = item.both
+        ? '<span class="chip both">daily + weekly &lt; 30</span>'
+        : '';
+      const trendChip = item.trend_passed
+        ? '<span class="chip trend-pass">Stage 2 pass</span>'
+        : '<span class="chip trend-fail">Stage 2 fail</span>';
+      return `
+        <article class="card">
+          <div class="row">
+            <div class="sym">${{escapeHtml(item.symbol)}}</div>
+            <div class="px">${{money(item.price)}}</div>
+          </div>
+          <div class="chips">
+            <span class="chip rsi">Daily RSI ${{Number(item.rsi_daily).toFixed(1)}}</span>
+            <span class="chip rsi">Weekly RSI ${{Number(item.rsi_weekly).toFixed(1)}}</span>
+            ${{both}}
+            ${{trendChip}}
+          </div>
+          <div class="meta">${{escapeHtml(item.status || '')}}</div>
+          <div class="meta">${{escapeHtml(item.trend || '')}}</div>
+          ${{fundBlock(item)}}
+        </article>`;
+    }}
+
+    document.getElementById('subtitle').textContent =
+      `As of ${{DATA.as_of || '—'}} · updated ${{DATA.generated_at || ''}}`;
+
+    const counts = DATA.counts || {{}};
+    document.getElementById('stats').innerHTML = `
+      <div class="stat"><b>${{counts.both || counts.hits || 0}}</b><span>Both &lt; 30</span></div>
+      <div class="stat"><b>${{counts.sepa || 0}}</b><span>SEPA pass</span></div>
+      <div class="stat"><b>${{counts.hits || 0}}</b><span>Listed</span></div>`;
+
+    const hits = document.getElementById('hits');
+    hits.innerHTML = (DATA.hits || []).length
+      ? DATA.hits.map(hitCard).join('')
+      : '<div class="empty">No names with daily and weekly RSI under 30 today.</div>';
+  </script>
+</body>
+</html>
+"""
+
+
+def write_rsi_site(reports: list[RsiReport], note: str, out_dir: str | Path) -> Path:
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    payload = build_payload(reports, note)
+    (out / "rsi_data.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    path = out / "rsi.html"
+    path.write_text(render_html(payload), encoding="utf-8")
+    return path

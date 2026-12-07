@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-07 17:09 UTC",
+  "as_of": "2026-12-07",
+  "note": "Nifty 500 \u00b7 daily RSI < 30 and weekly RSI < 30 \u00b7 SEPA earnings/sales from NSE filings \u00b7 496 symbols with data. Educational scan only.",
+  "counts": {
+    "hits": 3,
+    "both": 3,
+    "sepa": 0
+  },
+  "hits": [
+    {
+      "symbol": "TECHM",
+      "price": 963.05,
+      "as_of": "2026-12-07",
+      "rsi_daily": 20.914569002720896,
+      "rsi_weekly": 28.85026497455145,
+      "daily_oversold": true,
+      "weekly_oversold": true,
+      "both": true,
+      "status": "Both timeframes oversold: daily RSI 20.9 and weekly RSI 28.9 are under 30.",
+      "trend": "Trend Template FAIL (2/8)",
+      "trend_passed": false,
+      "rs_rank": 2,
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +33%, sales +16%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.32640949554896137,
+      "sales_growth": 0.15614974026252426,
+      "leadership": false,
+      "fund_source": "NSE filings"
+    },
+    {
+      "symbol": "KEC",
+      "price": 283.75,
+      "as_of": "2026-12-07",
+      "rsi_daily": 28.028579528823755,
+      "rsi_weekly": 15.992249303034527,
+      "daily_oversold": true,
+      "weekly_oversold": true,
+      "both": true,
+      "status": "Both timeframes oversold: daily RSI 28.0 and weekly RSI 16.0 are under 30.",
+      "trend": "Trend Template FAIL (0/8)",
+      "trend_passed": false,
+      "rs_rank": 1,
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -81%, sales -10%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.814569536423841,
+      "sales_growth": -0.10241218998089163,
+      "leadership": false,
+      "fund_source": "NSE filings"
+    },
+    {
+      "symbol": "INOXWIND",
+      "price": 51.21,
+      "as_of": "2026-12-07",
+      "rsi_daily": 28.574199707898444,
+      "rsi_weekly": 27.647636704092193,
+      "daily_oversold": true,
+      "weekly_oversold": true,
+      "both": true,
+      "status": "Both timeframes oversold: daily RSI 28.6 and weekly RSI 27.6 are under 30.",
+      "trend": "Trend Template FAIL (0/8)",
+      "trend_passed": false,
+      "rs_rank": 1,
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -51%, sales +21%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.5142857142857142,
+      "sales_growth": 0.2100823817437767,
+      "leadership": false,
+      "fund_source": "NSE filings"
+    }
+  ]
+}

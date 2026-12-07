@@ -37,6 +37,25 @@
     }
     h1 { margin: 0; font-size: 1.25rem; font-weight: 650; }
     .sub { color: var(--muted); font-size: 0.86rem; margin-top: 0.25rem; }
+    .site-nav {
+      display: flex;
+      gap: 0.45rem;
+      padding: 0.65rem 1rem 0;
+      flex-wrap: wrap;
+    }
+    .site-nav a {
+      text-decoration: none;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.8rem;
+    }
+    .site-nav a.active {
+      background: #1d3a2c;
+      border-color: #2f6b4d;
+      color: #d7ffe9;
+    }
     .stats {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -178,6 +197,10 @@
     <h1>Minervini Scanner</h1>
     <div class="sub" id="subtitle">Loading…</div>
   </header>
+  <div class="site-nav">
+    <a class="active" href="./">Minervini</a>
+    <a href="./rsi.html">RSI Oversold</a>
+  </div>
   <div class="stats" id="stats"></div>
   <nav>
     <button type="button" class="active" data-tab="buys">Buys</button>
