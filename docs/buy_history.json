@@ -1,9 +1,9 @@
 {
-  "updated_as_of": "2026-12-07",
+  "updated_as_of": "2026-12-08",
   "buys": {
     "ABCAPITAL": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "ABDL": {
       "first_suggested": "2026-11-06",
@@ -12,6 +12,10 @@
     "AEGISLOG": {
       "first_suggested": "2026-12-07",
       "last_suggested": "2026-12-07"
+    },
+    "AEGISVOPAK": {
+      "first_suggested": "2026-12-08",
+      "last_suggested": "2026-12-08"
     },
     "ANTHEM": {
       "first_suggested": "2026-11-06",
@@ -35,7 +39,7 @@
     },
     "CPPLUS": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "CUB": {
       "first_suggested": "2026-11-12",
@@ -47,7 +51,7 @@
     },
     "CYIENTDLM": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "DIACABS": {
       "first_suggested": "2026-12-07",
@@ -59,11 +63,11 @@
     },
     "ENGINERSIN": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "ENTERO": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "FLUOROCHEM": {
       "first_suggested": "2026-11-06",
@@ -71,7 +75,7 @@
     },
     "GLAXO": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "GREAVESCOT": {
       "first_suggested": "2026-12-07",
@@ -80,6 +84,10 @@
     "HIKAL": {
       "first_suggested": "2026-12-07",
       "last_suggested": "2026-12-07"
+    },
+    "HINDOILEXP": {
+      "first_suggested": "2026-12-08",
+      "last_suggested": "2026-12-08"
     },
     "HONASA": {
       "first_suggested": "2026-11-12",
@@ -91,7 +99,7 @@
     },
     "KALYANKJIL": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "KARURVYSYA": {
       "first_suggested": "2026-11-06",
@@ -99,11 +107,11 @@
     },
     "KPRMILL": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "LENSKART": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "LODHA": {
       "first_suggested": "2026-11-12",
@@ -115,15 +123,15 @@
     },
     "MARINE": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "MEDANTA": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "NEULANDLAB": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "NILKAMAL": {
       "first_suggested": "2026-12-07",
@@ -143,7 +151,7 @@
     },
     "PHOENIXLTD": {
       "first_suggested": "2026-11-06",
-      "last_suggested": "2026-11-06"
+      "last_suggested": "2026-12-08"
     },
     "PNB": {
       "first_suggested": "2026-12-07",
@@ -161,13 +169,17 @@
       "first_suggested": "2026-12-07",
       "last_suggested": "2026-12-07"
     },
+    "RAYMONDREL": {
+      "first_suggested": "2026-12-08",
+      "last_suggested": "2026-12-08"
+    },
     "RBLBANK": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "ROLEXRINGS": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "ROSSTECH": {
       "first_suggested": "2026-12-07",
@@ -175,7 +187,11 @@
     },
     "SAREGAMA": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
+    },
+    "SATIN": {
+      "first_suggested": "2026-12-08",
+      "last_suggested": "2026-12-08"
     },
     "SETL": {
       "first_suggested": "2026-12-07",
@@ -183,15 +199,31 @@
     },
     "SHAILY": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
+    },
+    "SUDARSCHEM": {
+      "first_suggested": "2026-12-08",
+      "last_suggested": "2026-12-08"
     },
     "SYRMA": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "TALBROAUTO": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
+    },
+    "TANLA": {
+      "first_suggested": "2026-12-08",
+      "last_suggested": "2026-12-08"
+    },
+    "TATVA": {
+      "first_suggested": "2026-12-08",
+      "last_suggested": "2026-12-08"
+    },
+    "THOMASCOOK": {
+      "first_suggested": "2026-12-08",
+      "last_suggested": "2026-12-08"
     },
     "TI": {
       "first_suggested": "2026-12-07",
@@ -199,23 +231,23 @@
     },
     "TIPSMUSIC": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "UNIMECH": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "WESTLIFE": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "WEWORK": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     },
     "YATHARTH": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-08"
     }
   }
 }
