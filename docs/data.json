@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 12:11 UTC",
+  "generated_at": "2026-12-08 22:13 UTC",
   "as_of": "2026-12-08",
   "note": "nifty1000 \u00b7 prices from Angel One \u00b7 991 symbols with data. Educational scan only.",
   "counts": {
@@ -2517,9 +2517,9 @@
         "A clear 50-day violation after a run is a standard sell / tighten trigger.",
         "Relative-strength line is down 12% over the last month."
       ],
-      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +682%, sales +157%, earnings are accelerating, source NSE filings.",
-      "earnings_growth": 6.815217391304348,
-      "sales_growth": 1.5688133211625415,
+      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +445%, sales +37%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 4.445652173913043,
+      "sales_growth": 0.37385000652006717,
       "leadership": true,
       "fund_source": "NSE filings",
       "sentence": "ONESOURCE was flagged under 50-Day Breakdown. Urgency: sell.",
