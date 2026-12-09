@@ -2,8 +2,13 @@ name: Daily Minervini scan
 
 on:
   schedule:
-    # 15:45 IST = 10:15 UTC, Monday–Friday
+    # 15:45 IST = 10:15 UTC, Monday–Friday. GitHub cron is best-effort and can
+    # be delayed for hours, so later backup slots re-try; each one skips itself
+    # once today's scan is already published.
     - cron: "15 10 * * 1-5"
+    - cron: "47 10 * * 1-5"
+    - cron: "23 11 * * 1-5"
+    - cron: "53 12 * * 1-5"
   workflow_dispatch:
 
 # Pages is configured as legacy source: branch main, folder /docs.
@@ -24,18 +29,33 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Skip if today's scan is already published
+        id: guard
+        run: |
+          today=$(TZ=Asia/Kolkata date +%Y-%m-%d)
+          asof=$(python3 -c "import json; print(json.load(open('docs/data.json')).get('as_of', ''))" 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$asof" = "$today" ]; then
+            echo "Scan for $today already published; skipping this backup slot."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up Python
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install dependencies
+        if: steps.guard.outputs.skip != 'true'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Restore Angel candle cache
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/cache@v4
         with:
           path: .cache/angel
@@ -44,6 +64,7 @@ jobs:
             angel-candles-
 
       - name: Run scanner and build site
+        if: steps.guard.outputs.skip != 'true'
         env:
           ANGEL_API_KEY: ${{ secrets.ANGEL_API_KEY }}
           ANGEL_CLIENT_CODE: ${{ secrets.ANGEL_CLIENT_CODE }}
@@ -53,6 +74,7 @@ jobs:
           python publish_site.py --file nifty1000.txt --source angel --out docs --csv docs/latest.csv
 
       - name: Verify site artifacts exist
+        if: steps.guard.outputs.skip != 'true'
         run: |
           missing=0
           for path in docs/index.html docs/data.json docs/latest.csv docs/buy_history.json docs/rsi.html docs/rsi_data.json; do
@@ -69,6 +91,7 @@ jobs:
           fi
 
       - name: Publish docs to GitHub Pages folder
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
