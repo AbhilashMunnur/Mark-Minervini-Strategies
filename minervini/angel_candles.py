@@ -12,10 +12,19 @@ import os
 import time
 from datetime import datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 
 log = logging.getLogger(__name__)
+
+IST = ZoneInfo("Asia/Kolkata")
+
+
+def _now_ist() -> datetime:
+    """Naive IST wall-clock time. CI runners are on UTC; NSE sessions and Angel's
+    fromdate/todate are IST."""
+    return datetime.now(IST).replace(tzinfo=None)
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 OI_ROOT = Path("/Users/abhilashmunnur/OI with stocks")
@@ -182,7 +191,7 @@ class AngelCandles:
         raise AngelCandleError(last_message)
 
     def _history(self, token: str, exchange: str = "NSE") -> pd.DataFrame:
-        end = datetime.now()
+        end = _now_ist()
         start = end - timedelta(days=MAX_CALENDAR_DAYS)
         try:
             rows = self._candle_request(exchange, token, start, end)
@@ -210,7 +219,7 @@ class AngelCandles:
 
     @staticmethod
     def _latest_session(now: datetime | None = None):
-        now = now or datetime.now()
+        now = now or _now_ist()
         day = now.date()
         if day.weekday() < 5 and (now.hour, now.minute) < (15, 35):
             day -= timedelta(days=1)
@@ -224,7 +233,7 @@ class AngelCandles:
 
     def _merge(self, cached: pd.DataFrame, token: str, exchange: str = "NSE") -> pd.DataFrame:
         start = cached.index[-1].to_pydatetime().replace(tzinfo=None) - timedelta(days=5)
-        rows = self._candle_request(exchange, token, start, datetime.now())
+        rows = self._candle_request(exchange, token, start, _now_ist())
         fresh = _bars_to_frame(rows)
         if fresh.empty:
             return cached
