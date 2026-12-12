@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from minervini.company_info import load_blurbs
+from minervini.dcf import attach_dcf
 from minervini.rsi import DAILY_THRESHOLD, WEEKLY_THRESHOLD
 from minervini.rsi_scan import RsiReport
 from minervini.taxonomy import classify_symbol
@@ -43,7 +44,7 @@ def _cards(reports: list[RsiReport]) -> list[dict]:
     blurbs = load_blurbs([card["symbol"] for card in cards])
     for card in cards:
         card["about"] = blurbs.get(str(card["symbol"]).upper(), "") or ""
-    return cards
+    return attach_dcf(cards)
 
 
 def build_payload(reports: list[RsiReport], note: str) -> dict:
@@ -222,6 +223,10 @@ def render_html(payload: dict) -> str:
     .chip.eps.na, .chip.sales.na {{ background: var(--chip); color: var(--muted); }}
     .chip.sepa-pass {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
     .chip.sepa-fail {{ background: #5a3a12; color: #ffe4b8; font-weight: 700; }}
+    .chip.dcf-rich {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
+    .chip.dcf-fair {{ background: #2b3f55; color: #dcefff; font-weight: 700; }}
+    .chip.dcf-poor {{ background: #8f2f2f; color: #ffd6d6; font-weight: 700; }}
+    .chip.dcf-na {{ background: var(--chip); color: var(--muted); }}
     .chip.sector {{ background: #2b3f55; color: #dcefff; font-weight: 600; }}
     .chip.cap-large {{ background: #245b8a; color: #d4ecff; font-weight: 700; }}
     .chip.cap-mid {{ background: #3d5a2e; color: #e5ffcf; font-weight: 700; }}
@@ -269,7 +274,7 @@ def render_html(payload: dict) -> str:
     <section id="hits"></section>
   </main>
   <footer>
-    Educational RSI + SEPA screen. Lists are separate — daily and weekly are never mixed. Not investment advice.
+    Educational RSI + SEPA + DCF screen. DCF is FCFE value ÷ price for operating companies (about 1.0x is fair on this model; banks and NBFCs show n/a). Lists are separate — daily and weekly are never mixed. Not investment advice.
   </footer>
   <script>
     const DATA = {data};
@@ -318,8 +323,26 @@ def render_html(payload: dict) -> str:
       return sector + cap;
     }}
 
+    function dcfChip(item) {{
+      if (item.dcf_multiple == null || item.dcf_multiple === '') {{
+        return '<span class="chip dcf-na">DCF n/a</span>';
+      }}
+      const n = Number(item.dcf_multiple);
+      const cls = n >= 1.3 ? 'dcf-rich' : (n >= 0.9 ? 'dcf-fair' : 'dcf-poor');
+      const label = item.dcf_label || (n >= 10 ? n.toFixed(0) + 'x' : n.toFixed(1) + 'x');
+      return `<span class="chip ${{cls}}">DCF ${{escapeHtml(label)}}</span>`;
+    }}
+
+    function dcfLine(item) {{
+      if (item.dcf_multiple == null) {{
+        return item.dcf_note ? `<div class="meta">${{escapeHtml(item.dcf_note)}}</div>` : '';
+      }}
+      const iv = item.dcf_intrinsic != null ? money(item.dcf_intrinsic) : 'n/a';
+      return `<div class="meta">DCF intrinsic ${{iv}} vs price ${{money(item.price)}}. ${{escapeHtml(item.dcf_note || '')}}</div>`;
+    }}
+
     function fundBlock(item) {{
-      const hasAny = item.fundamentals || item.earnings_growth != null || item.sales_growth != null;
+      const hasAny = item.fundamentals || item.earnings_growth != null || item.sales_growth != null || item.dcf_multiple != null || item.dcf_note;
       if (!hasAny) return '';
       const sepa = item.leadership
         ? '<span class="chip sepa-pass">SEPA pass</span>'
@@ -327,13 +350,15 @@ def render_html(payload: dict) -> str:
       const source = item.fund_source ? `<span class="chip">${{escapeHtml(item.fund_source)}}</span>` : '';
       return `
         <div class="fund-box">
-          <div class="fund-title">Fundamentals (YoY) · same SEPA rules</div>
+          <div class="fund-title">SEPA + DCF</div>
           <div class="chips">
             ${{growthChip('EPS', item.earnings_growth, 'eps')}}
             ${{growthChip('Sales', item.sales_growth, 'sales')}}
             ${{sepa}}
+            ${{dcfChip(item)}}
             ${{source}}
           </div>
+          ${{dcfLine(item)}}
           ${{item.fundamentals ? `<div class="meta" style="margin-top:0.4rem">${{escapeHtml(item.fundamentals)}}</div>` : ''}}
         </div>`;
     }}
@@ -363,6 +388,7 @@ def render_html(payload: dict) -> str:
           ${{about}}
           <div class="chips">
             ${{categoryChips(item)}}
+            ${{dcfChip(item)}}
             ${{badge}}
             <span class="chip rsi ${{dailyHot ? '' : 'muted'}}">Daily RSI ${{Number(item.rsi_daily).toFixed(1)}}</span>
             <span class="chip rsi ${{weeklyHot ? '' : 'muted'}}">Weekly RSI ${{Number(item.rsi_weekly).toFixed(1)}}</span>

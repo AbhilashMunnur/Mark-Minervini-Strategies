@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from minervini.company_info import load_blurbs
+from minervini.dcf import attach_dcf
 from minervini.report import StockReport, _is_buy, _is_excluded_buy, classify, classify_sell
 from minervini.taxonomy import classify_symbol
 
@@ -185,8 +186,8 @@ def build_payload(
 ) -> dict:
     as_of = max((r.as_of for r in reports), default="")
     history = history or {}
-    buys = _attach_about(_buy_cards(reports, history=history))
-    sells = _attach_about(_sell_cards(reports))
+    buys = attach_dcf(_attach_about(_buy_cards(reports, history=history)))
+    sells = attach_dcf(_attach_about(_sell_cards(reports)))
     excluded = [r.symbol for r in reports if _is_excluded_buy(r)]
     breakouts = sum(1 for b in buys if b["signal"] == "breakout")
     setups = sum(1 for b in buys if b["signal"] == "setup")
@@ -392,6 +393,10 @@ def render_html(payload: dict) -> str:
     .chip.eps.na, .chip.sales.na {{ background: var(--chip); color: var(--muted); }}
     .chip.sepa-pass {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
     .chip.sepa-fail {{ background: #5a3a12; color: #ffe4b8; font-weight: 700; }}
+    .chip.dcf-rich {{ background: #1f6f4a; color: #eafff3; font-weight: 700; }}
+    .chip.dcf-fair {{ background: #2b3f55; color: #dcefff; font-weight: 700; }}
+    .chip.dcf-poor {{ background: #8f2f2f; color: #ffd6d6; font-weight: 700; }}
+    .chip.dcf-na {{ background: var(--chip); color: var(--muted); }}
     .chip.sector {{ background: #2b3f55; color: #dcefff; font-weight: 600; }}
     .chip.cap-large {{ background: #245b8a; color: #d4ecff; font-weight: 700; }}
     .chip.cap-mid {{ background: #3d5a2e; color: #e5ffcf; font-weight: 700; }}
@@ -505,8 +510,26 @@ def render_html(payload: dict) -> str:
       return sector + cap;
     }}
 
+    function dcfChip(item) {{
+      if (item.dcf_multiple == null || item.dcf_multiple === '') {{
+        return '<span class="chip dcf-na">DCF n/a</span>';
+      }}
+      const n = Number(item.dcf_multiple);
+      const cls = n >= 1.3 ? 'dcf-rich' : (n >= 0.9 ? 'dcf-fair' : 'dcf-poor');
+      const label = item.dcf_label || (n >= 10 ? n.toFixed(0) + 'x' : n.toFixed(1) + 'x');
+      return `<span class="chip ${{cls}}">DCF ${{escapeHtml(label)}}</span>`;
+    }}
+
+    function dcfLine(item) {{
+      if (item.dcf_multiple == null) {{
+        return item.dcf_note ? `<div class="meta">${{escapeHtml(item.dcf_note)}}</div>` : '';
+      }}
+      const iv = item.dcf_intrinsic != null ? money(item.dcf_intrinsic) : 'n/a';
+      return `<div class="meta">DCF intrinsic ${{iv}} vs price ${{money(item.price)}}. ${{escapeHtml(item.dcf_note || '')}}</div>`;
+    }}
+
     function fundBlock(item) {{
-      const hasAny = item.fundamentals || item.earnings_growth != null || item.sales_growth != null;
+      const hasAny = item.fundamentals || item.earnings_growth != null || item.sales_growth != null || item.dcf_multiple != null || item.dcf_note;
       if (!hasAny) return '';
       const sepa = item.leadership
         ? '<span class="chip sepa-pass">SEPA pass</span>'
@@ -514,13 +537,15 @@ def render_html(payload: dict) -> str:
       const source = item.fund_source ? `<span class="chip">${{escapeHtml(item.fund_source)}}</span>` : '';
       return `
         <div class="fund-box">
-          <div class="fund-title">Fundamentals (YoY)</div>
+          <div class="fund-title">SEPA + DCF</div>
           <div class="chips">
             ${{growthChip('EPS', item.earnings_growth, 'eps')}}
             ${{growthChip('Sales', item.sales_growth, 'sales')}}
             ${{sepa}}
+            ${{dcfChip(item)}}
             ${{source}}
           </div>
+          ${{dcfLine(item)}}
           ${{item.fundamentals ? `<div class="meta" style="margin-top:0.4rem">${{escapeHtml(item.fundamentals)}}</div>` : ''}}
         </div>`;
     }}
@@ -551,6 +576,7 @@ def render_html(payload: dict) -> str:
           ${{companyLine(item)}}
           <div class="chips">
             ${{categoryChips(item)}}
+            ${{dcfChip(item)}}
             <span class="chip ${{signal}}">${{SIGNAL_LABEL[signal] || signal}}</span>
             <span class="chip buy">${{escapeHtml(item.primary)}}</span>
             <span class="chip">${{escapeHtml(item.footprint || '')}}</span>
@@ -617,6 +643,7 @@ def render_html(payload: dict) -> str:
           ${{companyLine(item)}}
           <div class="chips">
             ${{categoryChips(item)}}
+            ${{dcfChip(item)}}
             <span class="chip ${{urgency}}">${{escapeHtml(urgency)}}</span>
             <span class="chip sell">${{escapeHtml(item.primary)}}</span>
           </div>
@@ -673,6 +700,10 @@ def render_html(payload: dict) -> str:
           <b>Under pivot</b> means the pattern is ready; wait for the break.
           India fundamentals use NSE Integrated Filing XBRL for quarterly earnings and sales YoY
           (SEPA looks for roughly 25%+ earnings with 20%+ sales confirming).
+          DCF is an FCFE model for operating companies: 3-year average free cash flow, growth capped at 15%,
+          12% cost of equity, cash added, debt not subtracted because cash flow is already after interest.
+          Banks, NBFCs, and insurers show DCF n/a. The chip is model value ÷ price — about 1.0x is fair on
+          this model, 2.0x is twice the market price, 0.7x is 70% of it. Educational only.
           Sell setups cover climax tops, failed breakouts, 50-day breaks, fresh Stage 3/4 damage,
           trailing give-backs, and late-stage bases.
         </div>
