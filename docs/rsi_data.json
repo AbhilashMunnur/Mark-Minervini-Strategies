@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 06:30 UTC",
+  "generated_at": "2026-12-12 13:59 UTC",
   "as_of": "2026-12-11",
   "note": "nifty1000 \u00b7 separate lists: daily RSI < 30, weekly RSI < 35 \u00b7 SEPA earnings/sales from NSE filings \u00b7 991 symbols with data. Educational scan only.",
   "thresholds": {
@@ -9,7 +9,7 @@
   "counts": {
     "daily": 25,
     "weekly": 89,
-    "sepa_daily": 4,
+    "sepa_daily": 3,
     "sepa_weekly": 10
   },
   "hits": [
@@ -33,7 +33,13 @@
       "sales_growth": 0.0582109879206818,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "S.P. Apparels Limited, together with its subsidiaries, manufactures and exports knitted garments for infant wear, children's apparel, and intimate wear in India and internationally"
+      "about": "S.P. Apparels Limited, together with its subsidiaries, manufactures and exports knitted garments for infant wear, children's apparel, and intimate wear in India and internationally",
+      "dcf_multiple": 0.323,
+      "dcf_intrinsic": 64.09,
+      "dcf_label": "0.3x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "TECHM",
@@ -55,7 +61,13 @@
       "sales_growth": 0.15614974026252426,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Tech Mahindra Limited provides information technology services and solutions in India, the Americas, Europe, and internationally. TechM AppGinieZ, a software development\u2026"
+      "about": "Tech Mahindra Limited provides information technology services and solutions in India, the Americas, Europe, and internationally. TechM AppGinieZ, a software development\u2026",
+      "dcf_multiple": 0.666,
+      "dcf_intrinsic": 631.84,
+      "dcf_label": "0.7x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.1157,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 12% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "PIIND",
@@ -77,7 +89,13 @@
       "sales_growth": -0.09106446616461039,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "PI Industries Limited, together with its subsidiaries, offers it operates through Agro Chemicals and Pharma segments"
+      "about": "PI Industries Limited, together with its subsidiaries, offers it operates through Agro Chemicals and Pharma segments",
+      "dcf_multiple": 0.42,
+      "dcf_intrinsic": 566.44,
+      "dcf_label": "0.4x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "TMB",
@@ -99,7 +117,13 @@
       "sales_growth": 0.2877974232165219,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "Tamilnad Mercantile Bank Limited provides banking and financial products and services in India. It operates through the Treasury, Corporate and Wholesale Banking, Retail Banking\u2026"
+      "about": "Tamilnad Mercantile Bank Limited provides banking and financial products and services in India. It operates through the Treasury, Corporate and Wholesale Banking, Retail Banking\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "FIVESTAR",
@@ -121,7 +145,13 @@
       "sales_growth": 0.07386326323093306,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Five-Star Business Finance Limited operates as a non-banking financial company in India. Business and other loans to small business owners and self-employed individuals, as well\u2026"
+      "about": "Five-Star Business Finance Limited operates as a non-banking financial company in India. Business and other loans to small business owners and self-employed individuals, as well\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "CHENNPETRO",
@@ -143,7 +173,13 @@
       "sales_growth": 0.10092185036952883,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Chennai Petroleum Corporation Limited produces and supplies petroleum products in India. The company provides liquefied petroleum gas, naphtha, motor gasoline and spirit\u2026"
+      "about": "Chennai Petroleum Corporation Limited produces and supplies petroleum products in India. The company provides liquefied petroleum gas, naphtha, motor gasoline and spirit\u2026",
+      "dcf_multiple": 2.271,
+      "dcf_intrinsic": 2667.52,
+      "dcf_label": "2.3x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "PATANJALI",
@@ -160,12 +196,18 @@
       "trend": "Trend Template FAIL (0/8)",
       "trend_passed": false,
       "rs_rank": 13,
-      "fundamentals": "SEPA leadership: strong and accelerating, with sales confirming. quarterly earnings +46%, sales +131%, earnings are accelerating, source NSE filings.",
-      "earnings_growth": 0.4610526315789474,
-      "sales_growth": 1.3125231462452858,
-      "leadership": true,
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -19%, sales +16%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": -0.18736842105263163,
+      "sales_growth": 0.1555028860317127,
+      "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Patanjali Foods Limited offers the company operates through three segments: FMCG; Edible Oils; and Wind Turbine Power Generation"
+      "about": "Patanjali Foods Limited offers the company operates through three segments: FMCG; Edible Oils; and Wind Turbine Power Generation",
+      "dcf_multiple": 0.061,
+      "dcf_intrinsic": 20.51,
+      "dcf_label": "0.06x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "PICCADIL",
@@ -187,7 +229,13 @@
       "sales_growth": 0.19419104148187882,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Piccadily Agro Industries Limited offers it operates in two segments, Sugar and Distillery"
+      "about": "Piccadily Agro Industries Limited offers it operates in two segments, Sugar and Distillery",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "IONEXCHANG",
@@ -209,7 +257,13 @@
       "sales_growth": -0.08067416955064444,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Ion Exchange (India) Limited, together with its subsidiaries, provides water and environmental management solutions in India and internationally. It operates through Engineering\u2026"
+      "about": "Ion Exchange (India) Limited, together with its subsidiaries, provides water and environmental management solutions in India and internationally. It operates through Engineering\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "INDOTHAI",
@@ -231,7 +285,13 @@
       "sales_growth": -0.6813131206645723,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Indo Thai Securities Limited offers the company operates through Equity, F&O, Currency Derivatives, Mutual Fund, Income from Depository Operations, and Commodity segments"
+      "about": "Indo Thai Securities Limited offers the company operates through Equity, F&O, Currency Derivatives, Mutual Fund, Income from Depository Operations, and Commodity segments",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "HOMEFIRST",
@@ -253,7 +313,13 @@
       "sales_growth": 0.18786767786809677,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Home First Finance Company India Limited operates as a housing finance company in India. Home, self-construction, renovation, mortgage, shop, and resale, as well as top-up loans"
+      "about": "Home First Finance Company India Limited operates as a housing finance company in India. Home, self-construction, renovation, mortgage, shop, and resale, as well as top-up loans",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "VSTTILLERS",
@@ -275,7 +341,13 @@
       "sales_growth": 0.020625099159130578,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "V.S.T. Tillers Tractors Limited manufactures and trades agricultural machinery in India and internationally"
+      "about": "V.S.T. Tillers Tractors Limited manufactures and trades agricultural machinery in India and internationally",
+      "dcf_multiple": 0.827,
+      "dcf_intrinsic": 2713.67,
+      "dcf_label": "0.8x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "INOXWIND",
@@ -297,7 +369,13 @@
       "sales_growth": 0.2100823817437767,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Inox Wind Limited offers rotor, generator, braking system, gear box, and towers"
+      "about": "Inox Wind Limited offers rotor, generator, braking system, gear box, and towers",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "UTKARSHBNK",
@@ -319,7 +397,13 @@
       "sales_growth": 0.08248587301577848,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Utkarsh Small Finance Bank Limited provides banking and financial services in India. It operates through Corporate/Wholesale Banking, Retail Banking, Treasury, and Other Banking\u2026"
+      "about": "Utkarsh Small Finance Bank Limited provides banking and financial services in India. It operates through Corporate/Wholesale Banking, Retail Banking, Treasury, and Other Banking\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "CRISIL",
@@ -341,7 +425,13 @@
       "sales_growth": 0.201834862385321,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "CRISIL Limited, an analytical company, provides ratings, research, and risk and policy consulting services in India, Europe, North America, and internationally. It operates\u2026"
+      "about": "CRISIL Limited, an analytical company, provides ratings, research, and risk and policy consulting services in India, Europe, North America, and internationally. It operates\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "GREENPLY",
@@ -358,12 +448,18 @@
       "trend": "Trend Template FAIL (3/8)",
       "trend_passed": false,
       "rs_rank": 39,
-      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +16%, source Yahoo.",
-      "earnings_growth": null,
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +167%, sales +16%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 1.671875,
       "sales_growth": 0.1613640231968989,
       "leadership": false,
-      "fund_source": "Yahoo",
-      "about": "Greenply Industries Limited, an interior infrastructure company, offers plywood, medium density fibreboard, WPC/PVC boards, frame and doors, flooring boards, pre-laminated\u2026"
+      "fund_source": "NSE filings",
+      "about": "Greenply Industries Limited, an interior infrastructure company, offers plywood, medium density fibreboard, WPC/PVC boards, frame and doors, flooring boards, pre-laminated\u2026",
+      "dcf_multiple": 0.534,
+      "dcf_intrinsic": 132.61,
+      "dcf_label": "0.5x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "STYL",
@@ -385,7 +481,13 @@
       "sales_growth": 0.1503259626327904,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Seshaasai Technologies Limited provides payment, communications and fulfilment, and IoT solutions in India. Smart cards comprising banking, smart ID payment, contact-based\u2026"
+      "about": "Seshaasai Technologies Limited provides payment, communications and fulfilment, and IoT solutions in India. Smart cards comprising banking, smart ID payment, contact-based\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "ADANIGREEN",
@@ -407,7 +509,13 @@
       "sales_growth": 0.41555851063829796,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Adani Green Energy Limited generates and supplies renewable energy to central and state government entities and government backed corporations in India"
+      "about": "Adani Green Energy Limited generates and supplies renewable energy to central and state government entities and government backed corporations in India",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "ADANIENT",
@@ -429,7 +537,13 @@
       "sales_growth": 0.7514461013972273,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Adani Enterprises Limited, together with its subsidiaries, operates in the new energy ecosystem, data center, airports, roads, copper and PVC, and other sectors in India and\u2026"
+      "about": "Adani Enterprises Limited, together with its subsidiaries, operates in the new energy ecosystem, data center, airports, roads, copper and PVC, and other sectors in India and\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "SUZLON",
@@ -451,7 +565,13 @@
       "sales_growth": 0.25961692475418396,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Suzlon Energy Limited, together with its subsidiaries, offers the company operates through the WTG, Foundry & Forging, O&M services, and Others segments"
+      "about": "Suzlon Energy Limited, together with its subsidiaries, offers the company operates through the WTG, Foundry & Forging, O&M services, and Others segments",
+      "dcf_multiple": 0.118,
+      "dcf_intrinsic": 4.0,
+      "dcf_label": "0.1x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "ORISSAMINE",
@@ -468,12 +588,18 @@
       "trend": "Trend Template FAIL (0/8)",
       "trend_passed": false,
       "rs_rank": 7,
-      "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings n/a, sales +48%, source Yahoo.",
-      "earnings_growth": null,
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -224%, sales +48%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -2.2392241379310347,
       "sales_growth": 0.4789187570662303,
       "leadership": false,
-      "fund_source": "Yahoo",
-      "about": "The Orissa Minerals Development Company Limited mines and markets iron ore and manganese ore in India"
+      "fund_source": "NSE filings",
+      "about": "The Orissa Minerals Development Company Limited mines and markets iron ore and manganese ore in India",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "RAMRAT",
@@ -490,12 +616,18 @@
       "trend": "Trend Template FAIL (4/8)",
       "trend_passed": false,
       "rs_rank": 79,
-      "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings n/a, sales +69%, source Yahoo.",
-      "earnings_growth": null,
+      "fundamentals": "Earnings are shrinking. That fails the SEPA fundamental test. quarterly earnings -18%, sales +69%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": -0.1794310722100657,
       "sales_growth": 0.6864051098811836,
       "leadership": false,
-      "fund_source": "Yahoo",
-      "about": "Ram Ratna Wires Limited, together with its subsidiaries, offers it operates through the Winding Wires and Strips, Copper Tubes and Pipes, and Other segments"
+      "fund_source": "NSE filings",
+      "about": "Ram Ratna Wires Limited, together with its subsidiaries, offers it operates through the Winding Wires and Strips, Copper Tubes and Pipes, and Other segments",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "HCC",
@@ -517,7 +649,13 @@
       "sales_growth": -0.06652163956949853,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Hindustan Construction Company Limited provides engineering and construction services in India and internationally. The company constructs roads, highways, expressways, bridges\u2026"
+      "about": "Hindustan Construction Company Limited provides engineering and construction services in India and internationally. The company constructs roads, highways, expressways, bridges\u2026",
+      "dcf_multiple": 2.211,
+      "dcf_intrinsic": 33.21,
+      "dcf_label": "2.2x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "FDC",
@@ -539,7 +677,13 @@
       "sales_growth": 0.20951520244380673,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "FDC Limited, together with its subsidiaries, manufactures and trades in pharmaceutical products in India, the United States, and internationally"
+      "about": "FDC Limited, together with its subsidiaries, manufactures and trades in pharmaceutical products in India, the United States, and internationally",
+      "dcf_multiple": 0.35,
+      "dcf_intrinsic": 120.74,
+      "dcf_label": "0.3x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "NORTHARC",
@@ -561,7 +705,13 @@
       "sales_growth": 0.38450783060158233,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "Northern Arc Capital Limited, a non-banking financial company, provides lending and allied services in India. It operates through Financing Activity, Investment Advisory\u2026"
+      "about": "Northern Arc Capital Limited, a non-banking financial company, provides lending and allied services in India. It operates through Financing Activity, Investment Advisory\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "JPPOWER",
@@ -583,7 +733,13 @@
       "sales_growth": 0.05132448028923031,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Jaiprakash Power Ventures Limited engages in the power generation and cement grinding businesses in India"
+      "about": "Jaiprakash Power Ventures Limited engages in the power generation and cement grinding businesses in India",
+      "dcf_multiple": 2.237,
+      "dcf_intrinsic": 28.0,
+      "dcf_label": "2.2x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "GRMOVER",
@@ -605,7 +761,13 @@
       "sales_growth": 0.24892012766153515,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "GRM Overseas Limited offers spices; and chakki fresh atta, as well as a ready-to-cook biryani kit"
+      "about": "GRM Overseas Limited offers spices; and chakki fresh atta, as well as a ready-to-cook biryani kit",
+      "dcf_multiple": 0.155,
+      "dcf_intrinsic": 11.42,
+      "dcf_label": "0.2x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "VMM",
@@ -627,7 +789,13 @@
       "sales_growth": 0.1398775174937874,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Vishal Mega Mart Limited offers apparel, including t-shirts, classics, fashion, lingerie, men's formal and casual, kids' wear, women's casual and ethnic, denims, athleisure\u2026"
+      "about": "Vishal Mega Mart Limited offers apparel, including t-shirts, classics, fashion, lingerie, men's formal and casual, kids' wear, women's casual and ethnic, denims, athleisure\u2026",
+      "dcf_multiple": 0.694,
+      "dcf_intrinsic": 57.5,
+      "dcf_label": "0.7x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "HGINFRA",
@@ -649,7 +817,13 @@
       "sales_growth": 0.0763778561265136,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "H.G. Infra Engineering Limited, together with its subsidiaries, engages in the provision of engineering, procurement, and construction (EPC) services in India"
+      "about": "H.G. Infra Engineering Limited, together with its subsidiaries, engages in the provision of engineering, procurement, and construction (EPC) services in India",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "APTUS",
@@ -671,7 +845,13 @@
       "sales_growth": 0.14620240449099087,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Aptus Value Housing Finance India Limited, together with its subsidiary, Aptus Finance India Private Limited, provides housing finance solutions against immovable properties in\u2026"
+      "about": "Aptus Value Housing Finance India Limited, together with its subsidiary, Aptus Finance India Private Limited, provides housing finance solutions against immovable properties in\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "TRUALT",
@@ -693,7 +873,13 @@
       "sales_growth": 6.061745098500144,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "TruAlt Bioenergy Limited produces and sells ethanol and other products derived from distillery processes and compressed biogas in India"
+      "about": "TruAlt Bioenergy Limited produces and sells ethanol and other products derived from distillery processes and compressed biogas in India",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "HIRECT",
@@ -715,7 +901,13 @@
       "sales_growth": 0.38978723029579965,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Hirect Limited offers traction and AUX transformers for railways, IGBT propulsion systems manufacturers and suppliers, auxillary converters and battery chargers, on-board AC to\u2026"
+      "about": "Hirect Limited offers traction and AUX transformers for railways, IGBT propulsion systems manufacturers and suppliers, auxillary converters and battery chargers, on-board AC to\u2026",
+      "dcf_multiple": 0.049,
+      "dcf_intrinsic": 39.49,
+      "dcf_label": "0.05x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "VAIBHAVGBL",
@@ -737,7 +929,13 @@
       "sales_growth": 0.06959145056154781,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Vaibhav Global Limited, together with its subsidiaries, offers fashion jewelry; gemstones; and lifestyle products, such as home d\u00e9cor, hair care, beauty care, apparel, and\u2026"
+      "about": "Vaibhav Global Limited, together with its subsidiaries, offers fashion jewelry; gemstones; and lifestyle products, such as home d\u00e9cor, hair care, beauty care, apparel, and\u2026",
+      "dcf_multiple": 1.229,
+      "dcf_intrinsic": 181.93,
+      "dcf_label": "1.2x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0308,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 3% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "INDIACEM",
@@ -759,7 +957,13 @@
       "sales_growth": 0.02237162500895229,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "The India Cements Limited manufactures and sells cement and cement-related products in India. The company offers grey and white cement, ready mix concrete, and clinkers"
+      "about": "The India Cements Limited manufactures and sells cement and cement-related products in India. The company offers grey and white cement, ready mix concrete, and clinkers",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "EQUITASBNK",
@@ -781,7 +985,13 @@
       "sales_growth": 0.27739894026347134,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "Equitas Small Finance Bank Limited provides various banking products and services to individuals and corporates, and micro, small, and medium enterprises in India"
+      "about": "Equitas Small Finance Bank Limited provides various banking products and services to individuals and corporates, and micro, small, and medium enterprises in India",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "THANGAMAYL",
@@ -803,7 +1013,13 @@
       "sales_growth": 0.3967323712307873,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Thangamayil Jewellery Limited operates a chain of retail jewelry stores in India. Gold, diamond, silver, precious stones, and platinum jewelries, as well as silver articles and\u2026"
+      "about": "Thangamayil Jewellery Limited operates a chain of retail jewelry stores in India. Gold, diamond, silver, precious stones, and platinum jewelries, as well as silver articles and\u2026",
+      "dcf_multiple": 0.061,
+      "dcf_intrinsic": 220.49,
+      "dcf_label": "0.06x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0637,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 6% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "RRKABEL",
@@ -825,7 +1041,13 @@
       "sales_growth": 0.5177206128688936,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "R R Kabel Limited offers house wires, industrial wires, low and medium voltage power cables, solar, and special cables"
+      "about": "R R Kabel Limited offers house wires, industrial wires, low and medium voltage power cables, solar, and special cables",
+      "dcf_multiple": 0.057,
+      "dcf_intrinsic": 94.24,
+      "dcf_label": "0.06x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "IMFA",
@@ -847,7 +1069,13 @@
       "sales_growth": 0.34720656787031245,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "Indian Metals and Ferro Alloys Limited offers it operates through Ferro Alloys, Power, and Mining segments"
+      "about": "Indian Metals and Ferro Alloys Limited offers it operates through Ferro Alloys, Power, and Mining segments",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "RPOWER",
@@ -869,7 +1097,13 @@
       "sales_growth": -0.07294215386797565,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Reliance Power Limited, together with its subsidiaries, offers its portfolio of power projects is based on coal, gas, hydro, wind, and solar energy"
+      "about": "Reliance Power Limited, together with its subsidiaries, offers its portfolio of power projects is based on coal, gas, hydro, wind, and solar energy",
+      "dcf_multiple": 4.405,
+      "dcf_intrinsic": 72.51,
+      "dcf_label": "4.4x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "RELAXO",
@@ -891,7 +1125,13 @@
       "sales_growth": 0.11626944983612808,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Relaxo Footwears Limited offers casual, running, athleisure, walking, sneakers, formal, sports, school, and training and gym shoes; and slippers, sandals, flip-flops, slides\u2026"
+      "about": "Relaxo Footwears Limited offers casual, running, athleisure, walking, sneakers, formal, sports, school, and training and gym shoes; and slippers, sandals, flip-flops, slides\u2026",
+      "dcf_multiple": 0.435,
+      "dcf_intrinsic": 110.79,
+      "dcf_label": "0.4x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.065,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 6% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "VIPIND",
@@ -913,7 +1153,13 @@
       "sales_growth": 0.1520401634099522,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "V.I.P. Industries Limited manufactures and retails luggage, backpacks, handbags, and accessories in India and internationally"
+      "about": "V.I.P. Industries Limited manufactures and retails luggage, backpacks, handbags, and accessories in India and internationally",
+      "dcf_multiple": 0.217,
+      "dcf_intrinsic": 49.24,
+      "dcf_label": "0.2x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "AIAENG",
@@ -935,7 +1181,13 @@
       "sales_growth": 0.06204345635085762,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "AIA Engineering Limited offers lining systems, DE assemblies, fasteners, and ceramic composite alloys; diaphragms, shell liners, grinding media, mill liners, FLS, pfeiffer\u2026"
+      "about": "AIA Engineering Limited offers lining systems, DE assemblies, fasteners, and ceramic composite alloys; diaphragms, shell liners, grinding media, mill liners, FLS, pfeiffer\u2026",
+      "dcf_multiple": 0.45,
+      "dcf_intrinsic": 1399.41,
+      "dcf_label": "0.5x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "REFEX",
@@ -957,7 +1209,13 @@
       "sales_growth": 0.7835563685330842,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "Refex Industries Limited offers the company engages in solar power generation and related activities; coal trading; and providing coal yard management services and solar module\u2026"
+      "about": "Refex Industries Limited offers the company engages in solar power generation and related activities; coal trading; and providing coal yard management services and solar module\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "ABFRL",
@@ -979,7 +1237,13 @@
       "sales_growth": 0.02440882896157759,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Aditya Birla Fashion and Retail Limited offers it operates through Pantaloons and Ethnic & Others segments"
+      "about": "Aditya Birla Fashion and Retail Limited offers it operates through Pantaloons and Ethnic & Others segments",
+      "dcf_multiple": 2.62,
+      "dcf_intrinsic": 95.17,
+      "dcf_label": "2.6x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "CHAMBLFERT",
@@ -1001,7 +1265,13 @@
       "sales_growth": 0.09148946787342727,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Chambal Fertilisers and Chemicals Limited, together with its subsidiaries, produces and sells fertilizers primarily in India"
+      "about": "Chambal Fertilisers and Chemicals Limited, together with its subsidiaries, produces and sells fertilizers primarily in India",
+      "dcf_multiple": 0.886,
+      "dcf_intrinsic": 308.45,
+      "dcf_label": "0.9x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0328,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 3% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "POCL",
@@ -1023,7 +1293,13 @@
       "sales_growth": 0.10636074754942348,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Pondy Oxides And Chemicals Limited produces and sells lead, lead alloys, and plastic additives in India"
+      "about": "Pondy Oxides And Chemicals Limited produces and sells lead, lead alloys, and plastic additives in India",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "RALLIS",
@@ -1045,7 +1321,13 @@
       "sales_growth": -0.0034843205574912606,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Rallis India Limited offers crop protection products, including insecticides, herbicides, fungicides, and bio pesticide; organic and micronutrient fertilizers, and plant growth\u2026"
+      "about": "Rallis India Limited offers crop protection products, including insecticides, herbicides, fungicides, and bio pesticide; organic and micronutrient fertilizers, and plant growth\u2026",
+      "dcf_multiple": 0.615,
+      "dcf_intrinsic": 110.87,
+      "dcf_label": "0.6x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "VSTIND",
@@ -1067,7 +1349,13 @@
       "sales_growth": 0.8741479228190154,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "VST Industries Limited offers it sells unmanufactured tobacco"
+      "about": "VST Industries Limited offers it sells unmanufactured tobacco",
+      "dcf_multiple": 1.206,
+      "dcf_intrinsic": 229.49,
+      "dcf_label": "1.2x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "CLEAN",
@@ -1084,12 +1372,18 @@
       "trend": "Trend Template FAIL (1/8)",
       "trend_passed": false,
       "rs_rank": 14,
-      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +2%, source Yahoo.",
-      "earnings_growth": null,
-      "sales_growth": 0.018010262322561532,
+      "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings +0%, sales +22%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.003831417624521105,
+      "sales_growth": 0.2239983646770236,
       "leadership": false,
-      "fund_source": "Yahoo",
-      "about": "Clean Science and Technology Limited, together with its subsidiaries, offers it operates through Performance Chemicals, FMCG Chemicals, and Pharma & Agro Intermediates segments"
+      "fund_source": "NSE filings",
+      "about": "Clean Science and Technology Limited, together with its subsidiaries, offers it operates through Performance Chemicals, FMCG Chemicals, and Pharma & Agro Intermediates segments",
+      "dcf_multiple": 0.227,
+      "dcf_intrinsic": 150.28,
+      "dcf_label": "0.2x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "GKENERGY",
@@ -1111,7 +1405,13 @@
       "sales_growth": 0.011407145243722772,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "GK Energy Limited offers solar agriculture pumps, solar photovoltaic modules, solar water pump controllers, and solar rooftops"
+      "about": "GK Energy Limited offers solar agriculture pumps, solar photovoltaic modules, solar water pump controllers, and solar rooftops",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "JBMA",
@@ -1133,7 +1433,13 @@
       "sales_growth": 0.21058440039759097,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "JBM Auto Limited engages in the manufacture and sale sheet metal components, tools, dies and moulds, and buses in India and internationally"
+      "about": "JBM Auto Limited engages in the manufacture and sale sheet metal components, tools, dies and moulds, and buses in India and internationally",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "HONAUT",
@@ -1155,7 +1461,13 @@
       "sales_growth": 0.06481642596137105,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Honeywell Automation India Limited offers environmental and combustion controls, sensing and control solutions, and engineering services"
+      "about": "Honeywell Automation India Limited offers environmental and combustion controls, sensing and control solutions, and engineering services",
+      "dcf_multiple": 0.424,
+      "dcf_intrinsic": 12244.07,
+      "dcf_label": "0.4x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0774,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 8% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "DCAL",
@@ -1177,7 +1489,13 @@
       "sales_growth": -0.22260016854362985,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Dishman Carbogen Amcis Limited provides contract development and manufacturing organization (CDMO) services for the pharmaceutical and healthcare industries worldwide"
+      "about": "Dishman Carbogen Amcis Limited provides contract development and manufacturing organization (CDMO) services for the pharmaceutical and healthcare industries worldwide",
+      "dcf_multiple": 1.592,
+      "dcf_intrinsic": 183.42,
+      "dcf_label": "1.6x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "CREDITACC",
@@ -1199,7 +1517,13 @@
       "sales_growth": 0.2621341200649716,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "CreditAccess Grameen Limited, a non-banking financial company, provides micro finance services for women from poor and low-income households in India. Microcredit loans for\u2026"
+      "about": "CreditAccess Grameen Limited, a non-banking financial company, provides micro finance services for women from poor and low-income households in India. Microcredit loans for\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "RTNINDIA",
@@ -1221,7 +1545,13 @@
       "sales_growth": -0.029310453605082665,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "RattanIndia Enterprises Limited, together with its subsidiaries, offers it operates through Retail-E-commerce Business, EV (E-Motorcycles), Investments, and Others segments"
+      "about": "RattanIndia Enterprises Limited, together with its subsidiaries, offers it operates through Retail-E-commerce Business, EV (E-Motorcycles), Investments, and Others segments",
+      "dcf_multiple": 0.538,
+      "dcf_intrinsic": 12.48,
+      "dcf_label": "0.5x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "KAYNES",
@@ -1243,7 +1573,13 @@
       "sales_growth": 0.05108814876773571,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Kaynes Technology India Limited offers conceptual design, process engineering, integrated manufacturing, and life cycle support for various industries including automotive\u2026"
+      "about": "Kaynes Technology India Limited offers conceptual design, process engineering, integrated manufacturing, and life cycle support for various industries including automotive\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "ASTRAL",
@@ -1265,7 +1601,13 @@
       "sales_growth": 0.26049194877646764,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Astral Limited offers the company operates in two segments, Plumbing, and Paints and Adhesives"
+      "about": "Astral Limited offers the company operates in two segments, Plumbing, and Paints and Adhesives",
+      "dcf_multiple": 0.266,
+      "dcf_intrinsic": 324.91,
+      "dcf_label": "0.3x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "DBREALTY",
@@ -1287,7 +1629,13 @@
       "sales_growth": 0.14297019487432805,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Valor Estate Limited, together with its subsidiaries, operates as a real estate development company in India. The company's portfolio consists of residential, commercial, retail\u2026"
+      "about": "Valor Estate Limited, together with its subsidiaries, operates as a real estate development company in India. The company's portfolio consists of residential, commercial, retail\u2026",
+      "dcf_multiple": 3.069,
+      "dcf_intrinsic": 236.93,
+      "dcf_label": "3.1x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "CARYSIL",
@@ -1309,7 +1657,13 @@
       "sales_growth": 0.14567665267794072,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Carysil Limited, together with its subsidiaries, manufactures and trades in quartz kitchen and stainless steel kitchen sinks, bath products, tiles, kitchen appliances, and\u2026"
+      "about": "Carysil Limited, together with its subsidiaries, manufactures and trades in quartz kitchen and stainless steel kitchen sinks, bath products, tiles, kitchen appliances, and\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "KPEL",
@@ -1331,7 +1685,13 @@
       "sales_growth": 0.7914757448031229,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "K.P. Energy Limited provides balance of plant solutions for renewable energy sector in India"
+      "about": "K.P. Energy Limited provides balance of plant solutions for renewable energy sector in India",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "THERMAX",
@@ -1353,7 +1713,13 @@
       "sales_growth": 0.11397792958486597,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Thermax Limited, together with its subsidiaries, provides energy and environment solutions in India and internationally. The company is involved in the manufacturing\u2026"
+      "about": "Thermax Limited, together with its subsidiaries, provides energy and environment solutions in India and internationally. The company is involved in the manufacturing\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "RHETAN",
@@ -1375,7 +1741,13 @@
       "sales_growth": -0.23666897870819936,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Rhetan TMT Limited offers tMT bars are used in building homes, multi-storeyed, bridges, flyovers, and other civil engineering structures, as well as construction industry; and\u2026"
+      "about": "Rhetan TMT Limited offers tMT bars are used in building homes, multi-storeyed, bridges, flyovers, and other civil engineering structures, as well as construction industry; and\u2026",
+      "dcf_multiple": 0.02,
+      "dcf_intrinsic": 0.25,
+      "dcf_label": "0.02x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "TATAPOWER",
@@ -1397,7 +1769,13 @@
       "sales_growth": 0.2631748913309888,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "The Tata Power Company Limited offers it operates through four segments: Thermal & Hydro, Transmission & Distribution, Renewables, and Others"
+      "about": "The Tata Power Company Limited offers it operates through four segments: Thermal & Hydro, Transmission & Distribution, Renewables, and Others",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "SJVN",
@@ -1419,7 +1797,13 @@
       "sales_growth": 1.173886090662534,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "SJVN Limited, together with its subsidiaries, offers the company is also involved in thermal power, hydro power, wind power, solar power, and power trading and transmission\u2026"
+      "about": "SJVN Limited, together with its subsidiaries, offers the company is also involved in thermal power, hydro power, wind power, solar power, and power trading and transmission\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "NMDC",
@@ -1441,7 +1825,13 @@
       "sales_growth": 0.0407832414304552,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "NMDC Limited, together with its subsidiaries, explores for and produces iron ore in India and internationally"
+      "about": "NMDC Limited, together with its subsidiaries, explores for and produces iron ore in India and internationally",
+      "dcf_multiple": 0.628,
+      "dcf_intrinsic": 41.93,
+      "dcf_label": "0.6x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "KNRCON",
@@ -1463,7 +1853,13 @@
       "sales_growth": -0.07162267008690426,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "KNR Constructions Limited, together with its subsidiaries, offers engineering, procurement, and construction services for roads, highways, bridges and flyovers, expressways\u2026"
+      "about": "KNR Constructions Limited, together with its subsidiaries, offers engineering, procurement, and construction services for roads, highways, bridges and flyovers, expressways\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "CMRGREEN",
@@ -1485,7 +1881,13 @@
       "sales_growth": 0.5921827420479142,
       "leadership": false,
       "fund_source": "Yahoo",
-      "about": "CMR Green Technologies Limited offers recycled aluminium alloy ingots, zinc alloy ingots, liquid and ingot aluminium alloy, aluminium billets, and stainless steel recycling, as\u2026"
+      "about": "CMR Green Technologies Limited offers recycled aluminium alloy ingots, zinc alloy ingots, liquid and ingot aluminium alloy, aluminium billets, and stainless steel recycling, as\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "NLCINDIA",
@@ -1507,7 +1909,13 @@
       "sales_growth": 0.13257195919021836,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "NLC India Limited offers it operates through three segments: Mining, Power\u0096Thermal, and Power \u0096 Renewab"
+      "about": "NLC India Limited offers it operates through three segments: Mining, Power\u0096Thermal, and Power \u0096 Renewab",
+      "dcf_multiple": 0.342,
+      "dcf_intrinsic": 76.69,
+      "dcf_label": "0.3x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "KSB",
@@ -1529,7 +1937,13 @@
       "sales_growth": 0.18950123152709364,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "KSB Limited offers it operates through Pumps and Valves segments"
+      "about": "KSB Limited offers it operates through Pumps and Valves segments",
+      "dcf_multiple": 0.072,
+      "dcf_intrinsic": 45.53,
+      "dcf_label": "0.07x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0432,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 4% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "FISCHER",
@@ -1551,7 +1965,13 @@
       "sales_growth": 0.24484243725472243,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Fischer Medical Ventures Limited offers its product portfolio includes magnetic resonance imaging (MRI) systems; preventive health kiosks; e-health access points; software\u2026"
+      "about": "Fischer Medical Ventures Limited offers its product portfolio includes magnetic resonance imaging (MRI) systems; preventive health kiosks; e-health access points; software\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "JSLL",
@@ -1573,7 +1993,13 @@
       "sales_growth": 0.23853130789259236,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Jeena Sikho Lifecare Limited trades in ayurvedic products in India and internationally. It operates through Ayurvedic products/medicine, Ayurvedic healthcare services, and others\u2026"
+      "about": "Jeena Sikho Lifecare Limited trades in ayurvedic products in India and internationally. It operates through Ayurvedic products/medicine, Ayurvedic healthcare services, and others\u2026",
+      "dcf_multiple": 0.666,
+      "dcf_intrinsic": 208.3,
+      "dcf_label": "0.7x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "V2RETAIL",
@@ -1595,7 +2021,13 @@
       "sales_growth": 0.2779475953878161,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "V2 Retail Limited, together with its subsidiary, V2 Smart Manufacturing Private Limited, offers it is involved in the retail sale of ready-made garments, hosiery goods, and other\u2026"
+      "about": "V2 Retail Limited, together with its subsidiary, V2 Smart Manufacturing Private Limited, offers it is involved in the retail sale of ready-made garments, hosiery goods, and other\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "TURTLEMINT",
@@ -1617,7 +2049,13 @@
       "sales_growth": 0.3533855402626167,
       "leadership": false,
       "fund_source": "Yahoo",
-      "about": "Turtlemint Fintech Solutions Limited operates as a tech-enabled insurance distribution platform that connects customers, insurance advisors and insurers in India"
+      "about": "Turtlemint Fintech Solutions Limited operates as a tech-enabled insurance distribution platform that connects customers, insurance advisors and insurers in India",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "PFC",
@@ -1639,7 +2077,13 @@
       "sales_growth": 0.0053388272302341555,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Power Finance Corporation Limited, a non-banking finance company, provides financial products and related advisory services to the power, logistics, and infrastructure sectors in\u2026"
+      "about": "Power Finance Corporation Limited, a non-banking finance company, provides financial products and related advisory services to the power, logistics, and infrastructure sectors in\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "SERVOTECH",
@@ -1661,7 +2105,13 @@
       "sales_growth": 0.5698060835180849,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "Servotech Renewable Power System Limited offers the company's products include EV chargers, solar products, such as solar inverter, servport, solar management unit, solar\u2026"
+      "about": "Servotech Renewable Power System Limited offers the company's products include EV chargers, solar products, such as solar inverter, servport, solar management unit, solar\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "ARVINDFASN",
@@ -1678,12 +2128,18 @@
       "trend": "Trend Template FAIL (0/8)",
       "trend_passed": false,
       "rs_rank": 8,
-      "fundamentals": "Sales look strong, but earnings are not yet showing the SEPA leadership profile. quarterly earnings n/a, sales +41%, source Yahoo.",
-      "earnings_growth": null,
-      "sales_growth": 0.4077629570761576,
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +29%, sales +10%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.29181494661921703,
+      "sales_growth": 0.09969594570761409,
       "leadership": false,
-      "fund_source": "Yahoo",
-      "about": "Arvind Fashions Limited offers a portfolio of owned and licensed international brands, such as US Polo, Arrow, Tommy Hilfiger, Flying Machine, Calvin Klein, and others"
+      "fund_source": "NSE filings",
+      "about": "Arvind Fashions Limited offers a portfolio of owned and licensed international brands, such as US Polo, Arrow, Tommy Hilfiger, Flying Machine, Calvin Klein, and others",
+      "dcf_multiple": 1.18,
+      "dcf_intrinsic": 406.56,
+      "dcf_label": "1.2x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0559,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 6% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "SYMPHONY",
@@ -1705,7 +2161,13 @@
       "sales_growth": 0.6871165644171779,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "Symphony Limited, together with its subsidiaries, offers household coolers, such as desert, room, personal, and spot; air cooler; industrial air coolers; portable cooler\u2026"
+      "about": "Symphony Limited, together with its subsidiaries, offers household coolers, such as desert, room, personal, and spot; air cooler; industrial air coolers; portable cooler\u2026",
+      "dcf_multiple": 0.758,
+      "dcf_intrinsic": 391.04,
+      "dcf_label": "0.8x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "ASHAPURMIN",
@@ -1727,7 +2189,13 @@
       "sales_growth": 0.11643044619422582,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Ashapura Minechem Limited is involved in the mining, manufacturing, and trading of various minerals and its derivative products in India and internationally"
+      "about": "Ashapura Minechem Limited is involved in the mining, manufacturing, and trading of various minerals and its derivative products in India and internationally",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "INDIAMART",
@@ -1749,7 +2217,13 @@
       "sales_growth": 0.0961636828644501,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "IndiaMART InterMESH Limited operates an online business-to-business (B2B) marketplace for business products and services in India and internationally. An online marketplace that\u2026"
+      "about": "IndiaMART InterMESH Limited operates an online business-to-business (B2B) marketplace for business products and services in India and internationally. An online marketplace that\u2026",
+      "dcf_multiple": 1.675,
+      "dcf_intrinsic": 2534.75,
+      "dcf_label": "1.7x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.1097,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 11% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "INDIAGLYCO",
@@ -1771,7 +2245,13 @@
       "sales_growth": -0.8497678660255348,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "India Glycols Limited offers it operates through Bio-based Specialities and Performance Chemicals, Potable Spirits, Ennature Biopharma, and Bio-Fuel segments"
+      "about": "India Glycols Limited offers it operates through Bio-based Specialities and Performance Chemicals, Potable Spirits, Ennature Biopharma, and Bio-Fuel segments",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "ATUL",
@@ -1793,7 +2273,13 @@
       "sales_growth": 0.2095498920643104,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Atul Ltd manufactures and sells chemicals and other chemical products worldwide. The company offers 2 nitro para cresol, 2-methylcyclohexyl acetate, allyl caproate and\u2026"
+      "about": "Atul Ltd manufactures and sells chemicals and other chemical products worldwide. The company offers 2 nitro para cresol, 2-methylcyclohexyl acetate, allyl caproate and\u2026",
+      "dcf_multiple": 0.874,
+      "dcf_intrinsic": 4419.41,
+      "dcf_label": "0.9x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "BUILDPRO",
@@ -1815,7 +2301,13 @@
       "sales_growth": 0.4541941408292627,
       "leadership": false,
       "fund_source": "Yahoo",
-      "about": "Shankara Buildpro Limited offers shankara Buildpro Limited was incorporated in 2023 and is based in Bengaluru, India"
+      "about": "Shankara Buildpro Limited offers shankara Buildpro Limited was incorporated in 2023 and is based in Bengaluru, India",
+      "dcf_multiple": 0.865,
+      "dcf_intrinsic": 142.9,
+      "dcf_label": "0.9x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "TIINDIA",
@@ -1837,7 +2329,13 @@
       "sales_growth": 0.327319904972984,
       "leadership": true,
       "fund_source": "NSE filings",
-      "about": "Tube Investments of India Limited, together with its subsidiaries, offers it operates through nine segments: Engineering, Metal Formed Products, Mobility, Gear and Gear Products\u2026"
+      "about": "Tube Investments of India Limited, together with its subsidiaries, offers it operates through nine segments: Engineering, Metal Formed Products, Mobility, Gear and Gear Products\u2026",
+      "dcf_multiple": 0.077,
+      "dcf_intrinsic": 168.77,
+      "dcf_label": "0.08x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "COCHINSHIP",
@@ -1859,7 +2357,13 @@
       "sales_growth": 0.11675782779901533,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Cochin Shipyard Limited, together with its subsidiaries, offers the company operates through two segments, Shipbuilding and Ship Repair"
+      "about": "Cochin Shipyard Limited, together with its subsidiaries, offers the company operates through two segments, Shipbuilding and Ship Repair",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "EPACK",
@@ -1881,7 +2385,13 @@
       "sales_growth": 1.060060695124227,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "EPACK Durable Limited offers window air conditioners, window inverter air conditioners, indoor units, and outdoor units; small domestic appliances, including induction cooktops\u2026"
+      "about": "EPACK Durable Limited offers window air conditioners, window inverter air conditioners, indoor units, and outdoor units; small domestic appliances, including induction cooktops\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "IPL",
@@ -1903,7 +2413,13 @@
       "sales_growth": -0.21232263397162143,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "India Pesticides Limited, together with its subsidiaries, offers formulations such as herbicides, fungicides, insecticides, acaricides, and growth regulators; and active\u2026"
+      "about": "India Pesticides Limited, together with its subsidiaries, offers formulations such as herbicides, fungicides, insecticides, acaricides, and growth regulators; and active\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "BAJAJELEC",
@@ -1925,7 +2441,13 @@
       "sales_growth": 0.014614231262532362,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Bajaj Electricals Limited provides consumer products and lighting solutions in India. Ceiling, table, pedestal, wall, personal, tower, lifestyle, and domestic exhaust fans\u2026"
+      "about": "Bajaj Electricals Limited provides consumer products and lighting solutions in India. Ceiling, table, pedestal, wall, personal, tower, lifestyle, and domestic exhaust fans\u2026",
+      "dcf_multiple": 2.824,
+      "dcf_intrinsic": 780.28,
+      "dcf_label": "2.8x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "CESC",
@@ -1947,7 +2469,13 @@
       "sales_growth": 0.06455287640022789,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "CESC Limited, an integrated electrical utility company, offers it owns and operates two thermal power plants, including Budge Budge generating station with a generating capacity\u2026"
+      "about": "CESC Limited, an integrated electrical utility company, offers it owns and operates two thermal power plants, including Budge Budge generating station with a generating capacity\u2026",
+      "dcf_multiple": 0.794,
+      "dcf_intrinsic": 99.08,
+      "dcf_label": "0.8x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "PNCINFRA",
@@ -1969,7 +2497,13 @@
       "sales_growth": 0.17277678805086616,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "PNC Infratech Limited, together with its subsidiaries, offers the company undertakes various infrastructure projects, including roads, highways, bridges, flyovers, power\u2026"
+      "about": "PNC Infratech Limited, together with its subsidiaries, offers the company undertakes various infrastructure projects, including roads, highways, bridges, flyovers, power\u2026",
+      "dcf_multiple": 5.556,
+      "dcf_intrinsic": 671.67,
+      "dcf_label": "5.6x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "TMPV",
@@ -1991,7 +2525,13 @@
       "sales_growth": 0.33961768649186586,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Tata Motors Passenger Vehicles Limited offers passenger and electric vehicles, as well as related spare parts and accessories"
+      "about": "Tata Motors Passenger Vehicles Limited offers passenger and electric vehicles, as well as related spare parts and accessories",
+      "dcf_multiple": 2.876,
+      "dcf_intrinsic": 750.16,
+      "dcf_label": "2.9x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.099,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 10% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "TIRUMALCHM",
@@ -2013,7 +2553,13 @@
       "sales_growth": 0.3392684734041358,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Thirumalai Chemicals Limited, together with its subsidiaries, offers phthalic anhydride, diethyl phthalate, malic acid, fumaric acid, and fine chemicals"
+      "about": "Thirumalai Chemicals Limited, together with its subsidiaries, offers phthalic anhydride, diethyl phthalate, malic acid, fumaric acid, and fine chemicals",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "AQYLON",
@@ -2035,7 +2581,13 @@
       "sales_growth": 0.8996960486322187,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Aqylon Nexus Limited provides AI data centers, semiconductors, and AI technology services in India and internationally. The company development and operation of ai-ready data\u2026"
+      "about": "Aqylon Nexus Limited provides AI data centers, semiconductors, and AI technology services in India and internationally. The company development and operation of ai-ready data\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "SHAKTIPUMP",
@@ -2057,7 +2609,13 @@
       "sales_growth": 0.11957679897951534,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Shakti Pumps (India) Limited, together with its subsidiaries, offers submersible, solar, vertical multistage centrifugal, monoblock end suction, pressure booster, waste water\u2026"
+      "about": "Shakti Pumps (India) Limited, together with its subsidiaries, offers submersible, solar, vertical multistage centrifugal, monoblock end suction, pressure booster, waste water\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "AFCONS",
@@ -2079,7 +2637,13 @@
       "sales_growth": -0.11817065376339764,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Afcons Infrastructure Limited, together with its subsidiaries, offers the company undertakes marine works, highways, bridges, metro works, power houses, tunnels, oil and gas\u2026"
+      "about": "Afcons Infrastructure Limited, together with its subsidiaries, offers the company undertakes marine works, highways, bridges, metro works, power houses, tunnels, oil and gas\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "VESUVIUS",
@@ -2101,7 +2665,13 @@
       "sales_growth": 0.03619479379935653,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Vesuvius India Limited offers engineered consumable ceramic products, systems, and robotics; molten metal handling solution; and foundry, aimed at improving casting quality and\u2026"
+      "about": "Vesuvius India Limited offers engineered consumable ceramic products, systems, and robotics; molten metal handling solution; and foundry, aimed at improving casting quality and\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "CMSINFO",
@@ -2118,12 +2688,18 @@
       "trend": "Trend Template FAIL (0/8)",
       "trend_passed": false,
       "rs_rank": 7,
-      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings n/a, sales +4%, source Yahoo.",
-      "earnings_growth": null,
-      "sales_growth": 0.035401375507048805,
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings +13%, sales +7%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 0.13228699551569512,
+      "sales_growth": 0.06735718944959168,
       "leadership": false,
-      "fund_source": "Yahoo",
-      "about": "CMS Info Systems Limited, together with its subsidiaries, provides cash management and managed services in India. It operates in three segments: Cash Management Services, Managed\u2026"
+      "fund_source": "NSE filings",
+      "about": "CMS Info Systems Limited, together with its subsidiaries, provides cash management and managed services in India. It operates in three segments: Cash Management Services, Managed\u2026",
+      "dcf_multiple": 1.296,
+      "dcf_intrinsic": 269.24,
+      "dcf_label": "1.3x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0998,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 10% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "LATENTVIEW",
@@ -2145,7 +2721,13 @@
       "sales_growth": 0.14182541100092405,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Latent View Analytics Limited provides business analytics, consulting services, data engineering, generative AI, and digital solutions in India, the United States, the\u2026"
+      "about": "Latent View Analytics Limited provides business analytics, consulting services, data engineering, generative AI, and digital solutions in India, the United States, the\u2026",
+      "dcf_multiple": 0.81,
+      "dcf_intrinsic": 161.04,
+      "dcf_label": "0.8x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.125,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 12% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "OSWALPUMPS",
@@ -2167,7 +2749,13 @@
       "sales_growth": -0.06178053354483393,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Oswal Pumps Limited offers solar-powered and grid-connected submersible and monoblock pumps, electric motors, accessories, pump control, control panel, and solar modules under\u2026"
+      "about": "Oswal Pumps Limited offers solar-powered and grid-connected submersible and monoblock pumps, electric motors, accessories, pump control, control panel, and solar modules under\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "RTNPOWER",
@@ -2189,7 +2777,13 @@
       "sales_growth": 0.07515450039772387,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "RattanIndia Power Limited, together with its subsidiary, Poena Power Development Limited, offers it generates electricity through coal-based thermal power plants with an\u2026"
+      "about": "RattanIndia Power Limited, together with its subsidiary, Poena Power Development Limited, offers it generates electricity through coal-based thermal power plants with an\u2026",
+      "dcf_multiple": 1.933,
+      "dcf_intrinsic": 12.51,
+      "dcf_label": "1.9x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "CAMLINFINE",
@@ -2211,7 +2805,13 @@
       "sales_growth": 0.06880436964431613,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "Camlin Fine Sciences Limited, together with its subsidiaries, research, offers shelf-life solutions, which include basic ingredients, such as tert-butylhydroquinone (TBHQ)\u2026"
+      "about": "Camlin Fine Sciences Limited, together with its subsidiaries, research, offers shelf-life solutions, which include basic ingredients, such as tert-butylhydroquinone (TBHQ)\u2026",
+      "dcf_multiple": 0.287,
+      "dcf_intrinsic": 21.54,
+      "dcf_label": "0.3x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0237,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 2% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "KEC",
@@ -2233,7 +2833,13 @@
       "sales_growth": -0.10241218998089163,
       "leadership": false,
       "fund_source": "NSE filings",
-      "about": "KEC International Limited offers it designs, manufactures, supplies, and erects transmission lines on turnkey basis; executes gas insulated transmission lines; undertakes EPC\u2026"
+      "about": "KEC International Limited offers it designs, manufactures, supplies, and erects transmission lines on turnkey basis; executes gas insulated transmission lines; undertakes EPC\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     }
   ]
 }
