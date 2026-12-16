@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15 12:25 UTC",
-  "as_of": "2026-12-15",
-  "note": "nifty1000 \u00b7 prices from Angel One \u00b7 981 symbols with data. Educational scan only.",
+  "generated_at": "2026-12-16 05:09 UTC",
+  "as_of": "2026-12-16",
+  "note": "nifty1000 \u00b7 prices from Angel One \u00b7 987 symbols with data. Educational scan only.",
   "counts": {
-    "symbols": 981,
+    "symbols": 987,
     "buys": 28,
     "breakouts": 0,
     "setups": 21,
-    "sells": 227,
+    "sells": 229,
     "excluded_buys": 9
   },
   "buys": [
@@ -850,7 +850,7 @@
       "sector": "Chemicals",
       "cap": "Mid Cap",
       "trend": "Trend Template PASS (8/8)",
-      "rs_rank": 90,
+      "rs_rank": 91,
       "details": [
         "Base count: base 2 (advancing, early).",
         "Flat base / Darvas box, 4 weeks and 10% deep, with no shrinking-T sequence required.",
@@ -2047,6 +2047,41 @@
       "dcf_basis": "fcfe",
       "dcf_growth": 0.15,
       "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
+    },
+    {
+      "symbol": "EDELWEISS",
+      "price": 113.5,
+      "as_of": "2026-12-16",
+      "primary": "Stage 3/4 Breakdown",
+      "labels": [
+        "Stage 3/4 Breakdown",
+        "Late-Stage Base"
+      ],
+      "urgency": "sell",
+      "status": "Sell signal. Cut or exit; do not average down.",
+      "company": "Edelweiss Financial Services Ltd.",
+      "sector": "Finance",
+      "cap": "Micro Cap",
+      "trend": "Trend Template FAIL (4/8)",
+      "details": [
+        "Price 113.50 is under the 150-day (123.30) and 200-day (120.81).",
+        "It spent 109 of the last 126 sessions above the 150- and 200-day, and lost that Stage 2 structure within the last 3 weeks.",
+        "Base count is 5. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
+        "Late-stage advances fail more often; treat this as a trim / exit warning."
+      ],
+      "fundamentals": "Fundamentals are not showing the strong earnings-and-sales profile. quarterly earnings +18%, sales +18%, earnings are not accelerating, source NSE filings.",
+      "earnings_growth": 0.17741935483870952,
+      "sales_growth": 0.18154411646165514,
+      "leadership": false,
+      "fund_source": "NSE filings",
+      "sentence": "EDELWEISS was flagged under Stage 3/4 Breakdown, Late-Stage Base. Urgency: sell.",
+      "about": "Edelweiss Financial Services Limited, an investment company, provides financial products and services to corporations, institutions, and individuals in India. Credit products\u2026",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a for banks, NBFCs, and insurers. Free-cash-flow DCF does not fit lenders."
     },
     {
       "symbol": "ENGINERSIN",
@@ -4961,6 +4996,38 @@
       "fund_source": "NSE filings",
       "sentence": "AGIIL was flagged under Climax Top. Urgency: trim.",
       "about": "Agi Infra Limited, together with its subsidiary, offers the company primarily constructs and develops commercial building and residential housing projects",
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
+    },
+    {
+      "symbol": "AXISCADES",
+      "price": 1816.0,
+      "as_of": "2026-12-16",
+      "primary": "Late-Stage Base",
+      "labels": [
+        "Late-Stage Base"
+      ],
+      "urgency": "trim",
+      "status": "Profit-taking / reduce signal. Bank partials into strength or into damage.",
+      "company": "AXISCADES Technologies Ltd.",
+      "sector": "Capital Goods",
+      "cap": "Micro Cap",
+      "trend": "Trend Template FAIL (6/8)",
+      "details": [
+        "Base count is 6. Bases 5 and 6 are where he looks to sell or sharply reduce, not to buy.",
+        "Late-stage advances fail more often; treat this as a trim / exit warning."
+      ],
+      "fundamentals": "Earnings are strong, but sales are not confirming them. He treats that as lower-quality earnings. quarterly earnings +105%, sales -35%, earnings are accelerating, source NSE filings.",
+      "earnings_growth": 1.0461254612546127,
+      "sales_growth": -0.34596228368391646,
+      "leadership": false,
+      "fund_source": "NSE filings",
+      "sentence": "AXISCADES was flagged under Late-Stage Base. Urgency: trim.",
+      "about": "AXISCADES Technologies Limited operates as an engineering solutions company in Europe, the United States, the Asia Pacific, and Canada. It operates through Technology Services\u2026",
       "dcf_multiple": null,
       "dcf_intrinsic": null,
       "dcf_label": "",
