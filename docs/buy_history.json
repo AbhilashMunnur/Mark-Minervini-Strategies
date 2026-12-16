@@ -7,7 +7,7 @@
     },
     "ABDL": {
       "first_suggested": "2026-11-06",
-      "last_suggested": "2026-11-06"
+      "last_suggested": "2026-12-16"
     },
     "AEGISLOG": {
       "first_suggested": "2026-12-07",
@@ -27,7 +27,11 @@
     },
     "ASTRAMICRO": {
       "first_suggested": "2026-12-09",
-      "last_suggested": "2026-12-11"
+      "last_suggested": "2026-12-16"
+    },
+    "AVALON": {
+      "first_suggested": "2026-12-16",
+      "last_suggested": "2026-12-16"
     },
     "AZAD": {
       "first_suggested": "2026-12-15",
@@ -35,7 +39,7 @@
     },
     "BAJFINANCE": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-07"
+      "last_suggested": "2026-12-16"
     },
     "BLSE": {
       "first_suggested": "2026-12-11",
@@ -93,6 +97,10 @@
       "first_suggested": "2026-11-06",
       "last_suggested": "2026-12-16"
     },
+    "GABRIEL": {
+      "first_suggested": "2026-12-16",
+      "last_suggested": "2026-12-16"
+    },
     "GLAXO": {
       "first_suggested": "2026-12-07",
       "last_suggested": "2026-12-11"
@@ -125,6 +133,10 @@
       "first_suggested": "2026-12-11",
       "last_suggested": "2026-12-16"
     },
+    "JUSTDIAL": {
+      "first_suggested": "2026-12-16",
+      "last_suggested": "2026-12-16"
+    },
     "KALYANKJIL": {
       "first_suggested": "2026-12-07",
       "last_suggested": "2026-12-16"
@@ -143,6 +155,10 @@
     },
     "LENSKART": {
       "first_suggested": "2026-12-07",
+      "last_suggested": "2026-12-16"
+    },
+    "LGEINDIA": {
+      "first_suggested": "2026-12-16",
       "last_suggested": "2026-12-16"
     },
     "LODHA": {
@@ -180,6 +196,10 @@
     "OPTIEMUS": {
       "first_suggested": "2026-12-07",
       "last_suggested": "2026-12-07"
+    },
+    "PARAS": {
+      "first_suggested": "2026-12-16",
+      "last_suggested": "2026-12-16"
     },
     "PERSISTENT": {
       "first_suggested": "2026-12-07",
@@ -252,6 +272,10 @@
     "SUDARSCHEM": {
       "first_suggested": "2026-12-08",
       "last_suggested": "2026-12-08"
+    },
+    "SUDEEPPHRM": {
+      "first_suggested": "2026-12-16",
+      "last_suggested": "2026-12-16"
     },
     "SYRMA": {
       "first_suggested": "2026-12-07",
