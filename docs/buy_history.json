@@ -1,5 +1,5 @@
 {
-  "updated_as_of": "2026-12-17",
+  "updated_as_of": "2026-12-18",
   "buys": {
     "ABCAPITAL": {
       "first_suggested": "2026-12-07",
@@ -7,7 +7,7 @@
     },
     "ABDL": {
       "first_suggested": "2026-11-06",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "AEGISLOG": {
       "first_suggested": "2026-12-07",
@@ -15,7 +15,7 @@
     },
     "AEGISVOPAK": {
       "first_suggested": "2026-12-08",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "ANTHEM": {
       "first_suggested": "2026-11-06",
@@ -27,15 +27,15 @@
     },
     "ASTRAMICRO": {
       "first_suggested": "2026-12-09",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "AVALON": {
       "first_suggested": "2026-12-16",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "AZAD": {
       "first_suggested": "2026-12-15",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "BAJFINANCE": {
       "first_suggested": "2026-12-07",
@@ -47,7 +47,7 @@
     },
     "BLUESTONE": {
       "first_suggested": "2026-12-15",
-      "last_suggested": "2026-12-16"
+      "last_suggested": "2026-12-18"
     },
     "BOSCHLTD": {
       "first_suggested": "2026-11-12",
@@ -57,9 +57,13 @@
       "first_suggested": "2026-11-12",
       "last_suggested": "2026-11-12"
     },
+    "CGCL": {
+      "first_suggested": "2026-12-18",
+      "last_suggested": "2026-12-18"
+    },
     "COHANCE": {
       "first_suggested": "2026-12-17",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "CPPLUS": {
       "first_suggested": "2026-12-07",
@@ -75,7 +79,7 @@
     },
     "CYIENTDLM": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-16"
+      "last_suggested": "2026-12-18"
     },
     "DIACABS": {
       "first_suggested": "2026-12-07",
@@ -99,11 +103,15 @@
     },
     "FLUOROCHEM": {
       "first_suggested": "2026-11-06",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
+    },
+    "FSL": {
+      "first_suggested": "2026-12-18",
+      "last_suggested": "2026-12-18"
     },
     "GABRIEL": {
       "first_suggested": "2026-12-16",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "GLAXO": {
       "first_suggested": "2026-12-07",
@@ -115,7 +123,7 @@
     },
     "HEGAM": {
       "first_suggested": "2026-12-15",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "HIKAL": {
       "first_suggested": "2026-12-07",
@@ -123,7 +131,7 @@
     },
     "HINDOILEXP": {
       "first_suggested": "2026-12-08",
-      "last_suggested": "2026-12-09"
+      "last_suggested": "2026-12-18"
     },
     "HONASA": {
       "first_suggested": "2026-11-12",
@@ -151,7 +159,7 @@
     },
     "KDDL": {
       "first_suggested": "2026-12-15",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "KPRMILL": {
       "first_suggested": "2026-12-07",
@@ -191,7 +199,7 @@
     },
     "NRBBEARING": {
       "first_suggested": "2026-12-15",
-      "last_suggested": "2026-12-16"
+      "last_suggested": "2026-12-18"
     },
     "NUVAMA": {
       "first_suggested": "2026-11-12",
@@ -201,9 +209,13 @@
       "first_suggested": "2026-12-07",
       "last_suggested": "2026-12-07"
     },
+    "ORCHPHARMA": {
+      "first_suggested": "2026-12-18",
+      "last_suggested": "2026-12-18"
+    },
     "PARAS": {
       "first_suggested": "2026-12-16",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "PERSISTENT": {
       "first_suggested": "2026-12-07",
@@ -211,7 +223,7 @@
     },
     "PHOENIXLTD": {
       "first_suggested": "2026-11-06",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "PNB": {
       "first_suggested": "2026-12-07",
@@ -231,7 +243,7 @@
     },
     "PWL": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-16"
+      "last_suggested": "2026-12-18"
     },
     "RAYMONDREL": {
       "first_suggested": "2026-12-08",
@@ -261,6 +273,10 @@
       "first_suggested": "2026-12-08",
       "last_suggested": "2026-12-08"
     },
+    "SBCL": {
+      "first_suggested": "2026-12-18",
+      "last_suggested": "2026-12-18"
+    },
     "SETL": {
       "first_suggested": "2026-12-07",
       "last_suggested": "2026-12-07"
@@ -273,13 +289,21 @@
       "first_suggested": "2026-12-17",
       "last_suggested": "2026-12-17"
     },
+    "SHRIPISTON": {
+      "first_suggested": "2026-12-18",
+      "last_suggested": "2026-12-18"
+    },
     "SIGMAADV": {
       "first_suggested": "2026-12-09",
       "last_suggested": "2026-12-09"
     },
+    "STARHEALTH": {
+      "first_suggested": "2026-12-18",
+      "last_suggested": "2026-12-18"
+    },
     "SUDARSCHEM": {
       "first_suggested": "2026-12-08",
-      "last_suggested": "2026-12-08"
+      "last_suggested": "2026-12-18"
     },
     "SUDEEPPHRM": {
       "first_suggested": "2026-12-16",
@@ -287,7 +311,7 @@
     },
     "SYRMA": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "TALBROAUTO": {
       "first_suggested": "2026-12-07",
@@ -299,11 +323,11 @@
     },
     "TATVA": {
       "first_suggested": "2026-12-08",
-      "last_suggested": "2026-12-08"
+      "last_suggested": "2026-12-18"
     },
     "TFCILTD": {
       "first_suggested": "2026-12-15",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     },
     "THELEELA": {
       "first_suggested": "2026-12-11",
@@ -333,6 +357,10 @@
       "first_suggested": "2026-12-15",
       "last_suggested": "2026-12-17"
     },
+    "VADILALIND": {
+      "first_suggested": "2026-12-18",
+      "last_suggested": "2026-12-18"
+    },
     "VMART": {
       "first_suggested": "2026-12-15",
       "last_suggested": "2026-12-16"
@@ -351,7 +379,7 @@
     },
     "YATHARTH": {
       "first_suggested": "2026-12-07",
-      "last_suggested": "2026-12-17"
+      "last_suggested": "2026-12-18"
     }
   }
 }
