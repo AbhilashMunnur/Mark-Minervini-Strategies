@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 18:36 UTC",
+  "generated_at": "2026-12-22 20:12 UTC",
   "as_of": "2026-12-22",
   "note": "nifty1000 \u00b7 separate lists: daily RSI < 30, weekly RSI < 35 \u00b7 SEPA earnings/sales from NSE filings \u00b7 991 symbols with data. Educational scan only.",
   "thresholds": {
@@ -1462,8 +1462,8 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "about": "Newgen Software Technologies Limited, a software company, engages in the business of software product development in India, Europe, the Middle East, Africa, the Asia Pacific\u2026",
-      "dcf_multiple": 0.677,
-      "dcf_intrinsic": 253.85,
+      "dcf_multiple": 0.678,
+      "dcf_intrinsic": 254.19,
       "dcf_label": "0.7x",
       "dcf_basis": "fcfe",
       "dcf_growth": 0.0,
@@ -5130,12 +5130,12 @@
       "leadership": false,
       "fund_source": "NSE filings",
       "about": "AIA Engineering Limited offers lining systems, DE assemblies, fasteners, and ceramic composite alloys; diaphragms, shell liners, grinding media, mill liners, FLS, pfeiffer\u2026",
-      "dcf_multiple": null,
-      "dcf_intrinsic": null,
-      "dcf_label": "",
-      "dcf_basis": "",
-      "dcf_growth": null,
-      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
+      "dcf_multiple": 0.45,
+      "dcf_intrinsic": 1399.41,
+      "dcf_label": "0.5x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.0,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 0% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "IMFA",
