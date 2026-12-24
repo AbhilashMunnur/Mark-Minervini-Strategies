@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 18:08 UTC",
+  "generated_at": "2026-12-24 19:43 UTC",
   "as_of": "2026-12-24",
   "note": "nifty1000 \u00b7 prices from Angel One \u00b7 987 symbols with data. Educational scan only.",
   "counts": {
@@ -1971,8 +1971,8 @@
       "fund_source": "NSE filings",
       "sentence": "ARVIND was flagged under Failed Breakout. Urgency: sell.",
       "about": "Arvind Limited, together with its subsidiaries, offers the company operates through Textiles, Advanced Material, and Others segments",
-      "dcf_multiple": 0.497,
-      "dcf_intrinsic": 270.36,
+      "dcf_multiple": 0.515,
+      "dcf_intrinsic": 280.57,
       "dcf_label": "0.5x",
       "dcf_basis": "fcfe",
       "dcf_growth": 0.1127,
@@ -2175,7 +2175,7 @@
       "sentence": "BAJAJ-AUTO was flagged under Stage 3/4 Breakdown. Urgency: sell.",
       "about": "Bajaj Auto Limited, together with its subsidiaries, engages in the development, manufacture, and distribution of automobiles in India and internationally",
       "dcf_multiple": 0.152,
-      "dcf_intrinsic": 1579.36,
+      "dcf_intrinsic": 1578.06,
       "dcf_label": "0.2x",
       "dcf_basis": "fcfe",
       "dcf_growth": 0.0926,
@@ -6903,12 +6903,12 @@
       "fund_source": "NSE filings",
       "sentence": "TCS was flagged under 50-Day Breakdown. Urgency: sell.",
       "about": "Tata Consultancy Services Limited provides information technology (IT) and IT enabled services. TCS ADD, a suite of AI powered life sciences platforms; TCS BaNCS, a financial\u2026",
-      "dcf_multiple": 1.007,
-      "dcf_intrinsic": 2492.28,
-      "dcf_label": "1.0x",
-      "dcf_basis": "fcfe",
-      "dcf_growth": 0.1019,
-      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 10% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
+      "dcf_multiple": null,
+      "dcf_intrinsic": null,
+      "dcf_label": "",
+      "dcf_basis": "",
+      "dcf_growth": null,
+      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
     },
     {
       "symbol": "TDPOWERSYS",
@@ -7107,12 +7107,12 @@
       "fund_source": "Yahoo",
       "sentence": "TIMEX was flagged under 50-Day Breakdown. Urgency: sell.",
       "about": "Timex Group India Limited offers wrist watches for men, women, and children under the Timex, Guess, Gc, Versace, Salvatore Ferragamo, Nautica, Ted Baker, Furla, Adidas Originals\u2026",
-      "dcf_multiple": null,
-      "dcf_intrinsic": null,
-      "dcf_label": "",
-      "dcf_basis": "",
-      "dcf_growth": null,
-      "dcf_note": "DCF n/a \u2014 normalized free cash flow is missing or not positive. Net income is not used as cash flow."
+      "dcf_multiple": 0.14,
+      "dcf_intrinsic": 99.0,
+      "dcf_label": "0.1x",
+      "dcf_basis": "fcfe",
+      "dcf_growth": 0.15,
+      "dcf_note": "FCFE DCF: 3-year average free cash flow, 12% cost of equity, 15% near-term growth fading to 4.5%. Debt is not subtracted because free cash flow is already after interest."
     },
     {
       "symbol": "TMCV",
